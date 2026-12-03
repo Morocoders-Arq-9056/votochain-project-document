@@ -6146,6 +6146,35 @@ La tabla reúne los métodos, parámetros y códigos HTTP declarados en los cont
 
 #### **7.2.2.8. Team Collaboration Insights during Sprint.**
 
+Se revisó la actividad registrada en GitHub para el periodo del Sprint 2, del **16/11/2026 al 03/12/2026** (hora de Lima). El historial de cada producto permite identificar la rama, la fecha y la cuenta autora del cambio. Para el informe, GitHub Pulse complementa el historial con los pull requests integrados. Se distinguen los aportes de implementación de los aportes de documentación e integración.
+
+| Autor registrado | Repositorio y rama de referencia | Aporte documentado | Evidencia |
+|---|---|---|---|
+| Héctor Ríos (`Khafna09`) | Landing · `main` | Incorporó el reproductor y el enlace de YouTube del About-the-Product en Recursos. | `db13ae3` — 02/12/2026 |
+| Ethan Aliaga (`MatFragg`) | Frontend · `develop` | Incorporó pantallas y adaptadores HTTP para padrón, propuestas y permisos, además de ajustes en acceso, OTP, examen documental y recibo. | `ac330f0` — 03/12/2026 |
+| Ethan Aliaga (`MatFragg`) | Backend · `main` | Ajustó los esquemas OpenAPI y el arranque de la API; corrigió la lectura del contrato y añadió pruebas del ABI. | `cc03987` — 03/12/2026 |
+| Mathias Bueno (`MathiasBueno`) | Informe · `feature/bueno` → `develop` | Incorporó la planificación, el backlog y la captura del tablero del Sprint 2. | `1627a3c` · PR #22 — 03/12/2026 |
+| Sebastián Rodríguez (`Shiftinnnnn` en la vista de GitHub) | Informe · `feature/rodriguez` → `develop` | Documentó la evidencia de desarrollo, pruebas y servicios del Sprint 2; añadió el sustento documental de la publicación de la landing y las conclusiones del TF. | `4f6b984`, `4a96d75` · PR #23 y #24 — 03/12/2026 |
+| Héctor Ríos (`Khafna09`) | Informe · `feat/rios` | Integró el trabajo de Sprint 2 procedente de `develop`, manteniendo las correcciones del TB2 y sus evidencias en Sprint 1. | `e1ae20a` — 03/12/2026 |
+
+![GitHub: historial de la landing con el commit db13ae3 del 02/12/2026](assets/sprint-02-colaboracion-landing.jpg)
+
+**Figura 7.2.2.8-1.** Historial de la landing en `main`: el commit del Sprint 2 muestra la incorporación del About-the-Product. Fuente: https://github.com/Morocoders-Arq-9056/votochain-web-landing/commit/db13ae3
+
+![GitHub: historial del frontend con el commit ac330f0 del 03/12/2026](assets/sprint-02-colaboracion-frontend.jpg)
+
+**Figura 7.2.2.8-2.** Historial del frontend en `develop`, filtrado al Sprint 2: commit `ac330f0` del 03/12/2026. Fuente: https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/ac330f0
+
+![GitHub: historial del backend con el commit cc03987 del 03/12/2026](assets/sprint-02-colaboracion-backend.jpg)
+
+**Figura 7.2.2.8-3.** Historial del backend en `main`: se identifica el commit de ajustes del 03/12. Fuente: https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/cc03987
+
+![Comparación de GitHub con siete commits del informe del 03/12/2026](assets/sprint-02-colaboracion-informe.jpg)
+
+**Figura 7.2.2.8-4.** Comparación entre `a5aa8b7` (base con las correcciones del TB2) y `e1ae20a` (integración del Sprint 2): siete commits del 03/12/2026 de tres colaboradores, incluidos los merges de los PR #22, #23 y #24. Fuente: https://github.com/Morocoders-Arq-9056/votochain-project-document/compare/a5aa8b7...e1ae20a
+
+En los repositorios de producto, los historiales identifican los cambios publicados en las ramas de referencia. En documentación, los PR #22, #23 y #24 incorporaron la planificación y las evidencias a `develop`; el merge `e1ae20a` integró ese trabajo en `feat/rios` sin mezclar las evidencias de los dos sprints. Las capturas y los identificadores documentan la actividad versionada; no se usan como medida de esfuerzo individual.
+
 ## **7.3. Validation Interviews.**
 
 ### **7.3.1. Diseño de Entrevistas.**

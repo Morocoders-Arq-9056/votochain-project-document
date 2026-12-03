@@ -6168,13 +6168,19 @@ Se ejecutaron dos archivos de backend en `cc03987` y seis de frontend en `ac330f
 
 El frontend aprobó **42 pruebas en 6 archivos (7,21 s)** y el backend aprobó **6 pruebas en 2 archivos (1,42 s)**. Los comandos, versiones y resultados por caso se conservan en el [registro de Vitest](assets/sprint-02-vitest.txt).
 
+La revisión del backend incluye [el commit `8b8c83b`](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/8b8c83b472df8214816b7b749571c62b1e112761), integrado en `main` mediante el [PR #2 del backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend/pull/2).
+
 ##### **Unit Tests**
+
+Las nuevas pruebas comprueban la configuración de arranque y el manejo de un puerto ocupado, el reintento de eventos del outbox y la reutilización de un voto previamente registrado al repetir la clave de idempotencia.
 
 ![Resumen de Vitest de las pruebas unitarias del backend](assets/unit-tests-sprint2.png)
 
 **Figura 7.2.2.4-1.** Backend con `pnpm test`: 21 archivos aprobados, 111 pruebas aprobadas y 1 omitida en 4,55 s.
 
 ##### **Integration Tests**
+
+Las nuevas aserciones verifican los esquemas OpenAPI de cambios de estado y de entregas, y comprueban que el registro abre un desafío de verificación de correo sin exponer el código. La suite simula la inicialización de la colección de Rekognition para ejecutar las pruebas locales.
 
 ![Resumen de Vitest de las pruebas de integración del backend](assets/integration-tests-sprint2.png)
 

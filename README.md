@@ -5140,7 +5140,7 @@ El prototipo interactivo de VotoChain permite recorrer las pantallas de escritor
 
 ![Panel de comunidad dentro del prototipo web](assets/applications_prototyping/pantallas/01-04-panel-comunidad.png)
 
-Los tres recorridos corresponden a una sola aplicación web. **Video del prototipo pendiente:** se cuenta con el archivo de Figma y las capturas, pero no con una grabación dedicada a estos recorridos en Microsoft Stream. El Video About-the-Product es una evidencia distinta.
+Los tres recorridos corresponden a una sola aplicación web. **Video del prototipo en Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318323_upc_edu_pe/IQCry4rUkzrVTYIeR6nOswjrASYDGEJAISL0yggopu-S_P8?e=Qfpi5Z&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
 | Flujo en Figma | Propósito | Pantalla inicial | Trazabilidad con User Stories |
 |---|---|---|---|
@@ -6339,10 +6339,10 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 
 | Elemento | Detalle |
 |---|---|
-| URL de YouTube | https://youtu.be/2r9c_2SZAds |
+| URL de YouTube | https://youtu.be/sBtRhKzsH-Q |
 | Reproductor en la Landing Page | https://morocoders-arq-9056.github.io/votochain-web-landing/#video-producto |
-| URL (Microsoft Stream) | Video About-the-Product — VotoChain — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318323_upc_edu_pe/IQCry4rUkzrVTYIeR6nOswjrASYDGEJAISL0yggopu-S_P8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KFR1Ho |
-| Duración de la versión privada documentada | 02:30 min |
+| URL (Microsoft Stream) | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQD4XRwn5MJIQI6EyjA2H92aAcqSh7wRQv0ZEDL3bMkqy_s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ZPdhK2 |
+| Duración | Por verificar para la versión actualizada con testimonio. |
 | Formato | .mp4, 1-3 min, orientación promocional según Anexo C |
 
 La copia privada se conserva como referencia y la captura ilustra el recorrido de demostración. GitHub Pages publicó la actualización de la landing el 02/12/2026. El 03/12/2026 se verificó que la página pública respondía con HTTP 200 y contenía el reproductor incrustado. Registro de publicación: https://github.com/Morocoders-Arq-9056/votochain-web-landing/actions/runs/47003398536.
@@ -6369,7 +6369,7 @@ La copia privada se conserva como referencia y la captura ilustra el recorrido d
 
 4.- Validación con usuarios y oportunidades de mejora: Las entrevistas de validación aportan observaciones sobre los flujos de registro, verificación y acceso, y permiten contrastar la experiencia propuesta con las necesidades identificadas. La evidencia reunida constituye una base para priorizar ajustes de usabilidad y continuar la evaluación de los prototipos.
 
-5.- Alcance de las evidencias del entregable: Se registraron pruebas BDD, la publicación de la landing y los videos About-the-Product y About-the-Team. El informe no acredita el despliegue integrado de la app y la API ni la confirmación del ledger en Amoy. El video del prototipo está pendiente.
+5.- Alcance de las evidencias del entregable: Se registraron pruebas BDD, la publicación de la landing y los videos del prototipo, About-the-Product y About-the-Team. El informe no acredita el despliegue integrado de la app y la API ni la confirmación del ledger en Amoy.
 
 ### Contraste con el problema y las hipótesis Lean UX
 

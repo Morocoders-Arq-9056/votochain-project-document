@@ -92,8 +92,8 @@
 | 0.18 | 14/11/2026 | Rodriguez Macedo, Sebastian | TB2: documentación de los tres flujos del prototipo interactivo (6.5) con sus capturas, registro de la entrevista de validación VAL-03 (7.3.2), corrección de errores y ajustes de formato. |
 | 0.19 | 14/11/2026 | Bueno Perales, Mathias Eduardo | TB2: documentación del Sprint Planning 1, Sprint Backlog 1 y Development Evidence for Sprint Review; registro formal de entrevista de validación con perfil del entrevistado, hallazgos y relación con hipótesis Lean UX. |
 | 0.20 | 13–14/11/2026 | Ríos Pacheco, Héctor Javier | TB2 — Sprint 1. **13/11:** documenté el entorno de desarrollo, GitFlow, convenciones y el diagrama de despliegue (7.1; `3f4516d`). **14/11:** registré VAL-01 con captura (7.3.2; `114dcf9`), los resultados y límites de pruebas y ejecución (7.2.1.4–7.2.1.5; `862870b`), las capturas de Swagger/OpenAPI (7.2.1.6; `2c67d90`) y las de la landing y la app en modo simulado (7.2.1.5; `ba83f0e`). Actualicé el Student Outcome (`f7214df`) y el registro (`75a80b8`). |
-| 0.21 | 02/12/2026 | Ríos Pacheco, Héctor Javier | TF1 — Sprint 2: revisión de la línea base del TB2, corrección de evidencias y trazabilidad, descripción de mock-ups y preparación del informe para exportación. No implica un nuevo incremento de software. |
-| 0.22 | 02/12/2026 | Ríos Pacheco, Héctor Javier | TF1 — Sprint 2: incorporación del Video About-the-Product en la Landing Page y registro de su URL de YouTube y una captura de la demostración. |
+| 0.21 | 02/12/2026 | Ríos Pacheco, Héctor Javier | Corrección posterior del informe TB2 según las observaciones del docente: formato, descripciones de mock-ups, trazabilidad y evidencias del Sprint 1. |
+| 0.22 | 02/12/2026 | Ríos Pacheco, Héctor Javier | Subsanación de la observación sobre el Video About-the-Product: incorporación del reproductor en la landing y registro de la URL de YouTube y una captura en 7.4. |
 
 
 
@@ -261,15 +261,6 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
       - 7.2.1.6. Services Documentation Evidence for Sprint Review.
       - 7.2.1.7. Software Deployment Evidence for Sprint Review.
       - 7.2.1.8. Team Collaboration Insights during Sprint.
-    - 7.2.2. Sprint 2
-      - 7.2.2.1. Sprint Planning 2.
-      - 7.2.2.2. Sprint Backlog 2.
-      - 7.2.2.3. Development Evidence for Sprint Review.
-      - 7.2.2.4. Testing Suite Evidence for Sprint Review.
-      - 7.2.2.5. Execution Evidence for Sprint Review.
-      - 7.2.2.6. Services Documentation Evidence for Sprint Review.
-      - 7.2.2.7. Software Deployment Evidence for Sprint Review.
-      - 7.2.2.8. Team Collaboration Insights during Sprint.
   - 7.3. Validation Interviews.
     - 7.3.1. Diseño de Entrevistas.
     - 7.3.2. Registro de Entrevistas.
@@ -5445,7 +5436,7 @@ Este procedimiento establece los pasos y condiciones de publicación de cada pro
 
 ## **7.2. Solution Implementation.**
 
-Alcance TF: sprints e implementación en roadmap del backend; esta sección se completa con planning/backlog/evidencias por sprint o se retira si excede el alcance.
+Alcance del TB2: esta sección documenta el Sprint 1 con corte al 14/11/2026: informe `01bd26f`, backend `b7d625b`, frontend `90a1d22` y landing `77f8a09`. Las comprobaciones posteriores sobre esas versiones se identifican con su fecha de ejecución.
 
 ### **7.2.1. Sprint 1**
 
@@ -5464,7 +5455,7 @@ A continuacion se encuentra el sprint planning orientado a nuestro primer sprint
 | Sprint 0 Review Summary | No aplica por ser este el primer sprint a trabajar. No existen resultador previos de producto ni feedback de Product Owner. La linea base es la arquitectura C4 aprobado. |
 | Sprint 0 Retrospective Summary | No aplica por ser el primer sprint. Como forma de trabajo se acordo **GitFlow + Convetional Commits + feeature branches + rebase antes de merge a main** como forma de trabajo |
 | **Sprint Goal & User Stories** |  |
-| Sprint 1 Goal | **Nuestro enfoque está en** lograr que un visitante se convierta en persona verificada por código y que una comunidad quede activa con politica para recibir miembros en el sprint 2 **Creemos que esto ofrece** una visión clara de las funciones esenciales de la aplicación, con la pagina web pública de acceso y con acceso directo al inicio de sesión de forma funcional  **Esto se confirmará cuando** el 100% de los Done Criteria S01 esten en verde en stagging, el flujo sign-up -> sign in -> answer OTP -> community + policy sea demostrable en video y Swagger responda en la URL pública. |
+| Sprint 1 Goal | **Nuestro enfoque está en** lograr que un visitante se convierta en una persona verificada por código y que una comunidad quede activa con una política para recibir miembros. **Esto se confirmará cuando** se cumplan los criterios S01 en staging, el flujo de registro, acceso, verificación y configuración de comunidad sea demostrable en video y Swagger responda en una URL pública. Estos son criterios de aceptación, no resultados acreditados. |
 | Sprint 1 Velocity | 38 Story Points.  |
 | Sum of Story Points | 38 Story Points correspondientes a US01-US08. Sin incluir aun las Technical Stories en la suma. |
 
@@ -5873,6 +5864,16 @@ Las capturas se tomaron localmente el 14/11/2026. El frontend se ejecutó con `U
 
 **Figura 7.2.1.5-6.** Landing tras seleccionar el idioma inglés.
 
+**Verificación posterior al TB2 (02/12/2026).** Se volvieron a capturar en Brave las vistas de acceso y registro del frontend `90a1d22`, ejecutado localmente con adaptadores simulados. Son evidencia complementaria de las vistas, no de integración con la API.
+
+![Inicio de sesión de la aplicación local en Brave](assets/sprint-02-brave-login.png)
+
+**Figura 7.2.1.5-7.** Inicio de sesión en modo simulado.
+
+![Registro de la aplicación local en Brave](assets/sprint-02-brave-registro.png)
+
+**Figura 7.2.1.5-8.** Registro y consentimiento en modo simulado.
+
 **Alcance del Sprint Review:** las capturas documentan la navegación de la landing y las vistas de registro e inicio de sesión de la app en modo simulado. No se registró un enlace a un video del recorrido integrado landing → registro → OTP → acceso → comunidad y política; estas capturas no acreditan el objetivo completo.
 
 #### **7.2.1.6. Services Documentation Evidence for Sprint Review.**
@@ -5944,57 +5945,41 @@ Las siguientes capturas del Swagger local muestran los grupos de operaciones doc
 ![Swagger: votos y biometría](assets/sprint-01-swagger-votes-biometric.jpg)
 ![Swagger: billeteras y entregas](assets/sprint-01-swagger-wallets-deliveries.jpg)
 
-**Interacciones aún pendientes:** usar “Try it out” con datos sintéticos para registrar evidencia de (1) alta y rechazo de correo duplicado, (2) login/logout, (3) creación/consulta/respuesta del desafío y (4) comunidad → política → activación. Cada captura debe mostrar método, URL, cuerpo, status y respuesta. Los ejemplos de esta sección son ilustrativos y no deben presentarse como respuestas capturadas. El arranque estándar también continúa condicionado por credenciales AWS; la verificación local del 14/11 utilizó un emulador limitado de `DescribeCollection`, sólo para inicializar Swagger.
+**Verificación posterior al TB2 (02/12/2026).** Se usó Swagger en Brave, con la misma revisión del backend del corte (`b7d625b`), PostgreSQL de prueba y una simulación limitada para iniciar Rekognition. Las capturas siguientes corresponden a solicitudes ejecutadas localmente con datos ficticios; no son evidencia de publicación ni se tomaron durante la entrega.
+
+| Operación | Datos enviados | Resultado observado |
+|---|---|---|
+| `GET /api/v1` | Sin parámetros. | HTTP 200; respuesta del endpoint raíz. |
+| `POST /api/v1/auth/sign-up` | Correo y contraseña ficticios en el cuerpo JSON. | HTTP 201; devuelve los identificadores de usuario y persona, estado `REGISTERED` y correo sin verificar. |
+| `POST /api/v1/communities` | Nombre, domicilio y contacto ficticios, más el identificador de la persona registrada. | HTTP 201; comunidad `REGISTERED`, todavía sin política. |
+
+![Solicitud y respuesta HTTP 200 del endpoint raíz en Swagger](assets/tb2-verificacion-swagger-raiz.png)
+
+![Detalle de la respuesta HTTP 200 desde Swagger en Brave](assets/sprint-02-swagger-brave-respuesta.png)
+
+![Solicitud de registro con datos ficticios preparada en Swagger](assets/sprint02-swagger-signup-solicitud.png)
+
+![Solicitud y respuesta HTTP 201 del registro de usuario en Swagger](assets/tb2-verificacion-swagger-registro.png)
+
+![Solicitud y respuesta HTTP 201 del registro de comunidad en Swagger](assets/tb2-verificacion-swagger-comunidad.png)
+
+Estas capturas no acreditan el rechazo por correo duplicado, el inicio y cierre de sesión, la respuesta al desafío ni la configuración y activación de la comunidad.
 
 #### **7.2.1.7. Software Deployment Evidence for Sprint Review.**
 
 La publicación histórica acreditada es la landing en GitHub Pages — https://morocoders-arq-9056.github.io/votochain-web-landing/, desde `main`. La ![captura del despliegue](assets/LandingPageDeploy.png) conserva el registro de las ejecuciones de Pages de octubre, y 7.1.4 describe su configuración. Los registros de frontend simulado y Swagger local no acreditan el despliegue de la aplicación web ni de los servicios. No consta en esta línea base una URL de staging de esos componentes ni una dirección verificada del contrato en Amoy.
 
+**Evidencia complementaria posterior al TB2 (02/12/2026).** La landing pública se verificó en Brave después de incorporar el Video About-the-Product. El flujo `pages build and deployment #4` del commit `db13ae3` terminó con estado **Success**: https://github.com/Morocoders-Arq-9056/votochain-web-landing/actions/runs/47003398536. Estas capturas documentan la actualización de la landing, no un despliegue público del frontend ni de la API.
+
+![Resultado exitoso del flujo de publicación en GitHub Pages](assets/sprint02-deploy-github-pages.png)
+
+![Landing de VotoChain publicada en GitHub Pages, capturada en Brave](assets/sprint02-deploy-landing-publica.png)
+
 #### **7.2.1.8. Team Collaboration Insights during Sprint.**
 
+La sección inicial **Project Report Collaboration Insights** reúne las capturas de Pulse y Contributors del informe, backend y frontend correspondientes al TB2.
+
 Las métricas y capturas del TB2 registran actividad de los repositorios, no el esfuerzo ni el cumplimiento individual. El backend integró las pruebas BDD en su PR #1 y el frontend incorporó el ajuste de acceso local. En el informe, Héctor Ríos registró la configuración y el diagrama de despliegue (`3f4516d`), la entrevista VAL-01 (`114dcf9`), y las evidencias de pruebas, Swagger y ejecución local (`862870b`, `2c67d90`, `ba83f0e`), además de actualizar el Student Outcome (`f7214df`) y el Registro de Versiones (`75a80b8`). Esta atribución es documental: no le atribuye la implementación de los escenarios Cucumber ni del frontend de otros integrantes.
-
-### **7.2.2. Sprint 2**
-
-**Línea base:** el trabajo ya versionado al 14/11/2026 corresponde al Sprint 1/TB2: informe `01bd26f`, backend `b7d625b` y frontend `90a1d22` en `develop`; landing `77f8a09` en `main`. Esta revisión documental del 02/12/2026 es posterior al corte. El alcance siguiente es una propuesta para TF1; no sustituye la planificación acordada por el equipo ni acredita ejecución.
-
-#### **7.2.2.1. Sprint Planning 2.**
-
-**Objetivo propuesto:** cerrar y demostrar en un entorno integrado el recorrido desde la landing hasta el acceso con correo verificado y la activación de una comunidad con política; después, validar el recorrido de votación verificable que el equipo comprometa. La retrospectiva técnica parte de la brecha entre vistas simuladas, pruebas aisladas y despliegue: el cierre exige evidencia enlazada por versión, entorno y flujo. No constan acuerdos de fechas, capacidad, velocidad, estimaciones ni responsables de Sprint 2 al corte.
-
-#### **7.2.2.2. Sprint Backlog 2.**
-
-| Prioridad propuesta | Trabajo | Condición de aceptación |
-|---|---|---|
-| 1 | Integrar acceso desde la landing, registro, OTP y sesión (US-01, US-04–US-07). | La landing abre la app publicada; un usuario de prueba registra su cuenta, recibe y confirma el código e inicia sesión, sin adaptadores simulados en el recorrido acreditado. |
-| 2 | Demostrar alta de comunidad y política (US-08). | Registrar una comunidad, mostrar el rechazo de activación sin requisitos y confirmar el estado activo con una política válida. |
-| 3 | Preparar regresión y despliegue (TS-03, TS-04). | Registrar versiones, URLs, resultados de pruebas en ambiente aislado y capturas OpenAPI con solicitudes y respuestas de muestra. |
-| 4 | Validar el alcance de votación verificable que se comprometa. | Registrar un resultado reproducible de autorización, emisión y verificación de recibo, distinguiendo lo local de lo confirmado en red de pruebas. |
-| 5 | Cerrar la documentación y validación de TF1. | Vincular evidencias nuevas, entrevistas por segmento, videos requeridos y notas de revisión, sin reutilizar evidencia histórica como resultado del sprint. |
-
-#### **7.2.2.3. Development Evidence for Sprint Review.**
-
-La revisión de Héctor Ríos corrige el informe y reorganiza los artefactos UX. La landing incorporó el reproductor de YouTube del Video About-the-Product en Recursos y conservó el espacio de About-the-Team como próximo. El commit `db13ae3` se publicó en `main`: https://github.com/Morocoders-Arq-9056/votochain-web-landing/commit/db13ae3. Las funcionalidades previas no se contabilizan como desarrollo del Sprint 2.
-
-#### **7.2.2.4. Testing Suite Evidence for Sprint Review.**
-
-Las pruebas de 7.2.1.4 son la base de regresión. Para la landing, en el commit `db13ae3` se verificó la sintaxis de JavaScript y, mediante una prueba de DOM, la URL del reproductor, el enlace alternativo, el cambio ES/EN y la apertura del diálogo del equipo. YouTube devolvió los metadatos del video mediante oEmbed. Estas comprobaciones no sustituyen las pruebas del recorrido integrado del Sprint 2.
-
-#### **7.2.2.5. Execution Evidence for Sprint Review.**
-
-Las capturas de 7.2.1.5 corresponden al Sprint 1. La sección 7.4 incorpora el Video About-the-Product y un cuadro ilustrativo del alta de comunidad. Es una demostración del producto y no sustituye la evidencia del recorrido integrado del Sprint 2 ni acredita persistencia o ejecución del backend.
-
-#### **7.2.2.6. Services Documentation Evidence for Sprint Review.**
-
-El inventario OpenAPI de 7.2.1.6 fue verificado localmente durante el Sprint 1. No se acredita una nueva versión desplegada de la API ni interacciones Swagger de Sprint 2 con datos de muestra.
-
-#### **7.2.2.7. Software Deployment Evidence for Sprint Review.**
-
-La publicación histórica de la landing se conserva en 7.2.1.7. El despliegue de GitHub Pages del commit `db13ae3` finalizó correctamente y se verificó que la página publicada contiene el reproductor. URL: https://morocoders-arq-9056.github.io/votochain-web-landing/#video-producto. No se acredita la publicación final de la app, la API o el contrato.
-
-#### **7.2.2.8. Team Collaboration Insights during Sprint.**
-
-Los aportes documentados en este corte son la revisión del informe y la incorporación del video en la landing por Héctor Ríos (versiones 0.21 y 0.22). No se registran todavía métricas, actas o revisiones de equipo que permitan evaluar la colaboración de todo el Sprint 2.
 
 ## **7.3. Validation Interviews.**
 

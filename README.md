@@ -1,4 +1,4 @@
-﻿
+
 <p align="center">
   <img src="./assets/upc-logo.png" alt="UPC Logo" width="200"/>
 </p>
@@ -61,11 +61,9 @@
 <br><br>
 
 <p align="center">
-  <strong>Septiembre, 2026</strong> <br>
+  <strong>Diciembre, 2026</strong> <br>
   <strong>URL del proyecto:</strong>
-  <a href="https://github.com/Morocoders-Arq-9056">
     https://github.com/Morocoders-Arq-9056
-  </a>
 </p>
 
 
@@ -82,10 +80,9 @@
 | 0.5 | 16/09/2026 | Aliaga Aguirre, Ethan Matias | Capítulo IV ADD (drivers D-01..D-22, QAS) y diagramas C4 Landscape/Context/Container/Deployment. |
 | 0.6 | 19/09/2026 | Rodriguez Macedo, Sebastian | Capítulo IV DDD: EventStorming, Candidate Discovery, Message Flows, Context Mapping. |
 | 0.7 | 02/10/2026 | Aliaga Aguirre, Ethan Matias | Correcciones forma TB1 + Student Outcome + control versiones GitFlow. |
-| 0.8 | 05-06/10/2026 | Ríos Pacheco, Héctor Javier | Capítulo VI UX: Information Architecture, wireframes/mock-ups landing desktop/mobile. |
+| 0.8 / 0.11 | 05-06/10/2026 | Ríos Pacheco, Héctor Javier | TP1, Capítulo VI: arquitectura de información y diseño de wireframes y mock-ups de la Landing Page para escritorio y pantallas móviles. Las dos versiones registraban el mismo aporte. |
 | 0.9 | 06/10/2026 | Aliaga Aguirre, Ethan Matias | Capítulo V para TP1: diseño táctico de la solución y documentación de sus componentes de software. |
 | 0.10 | 06/10/2026 | Rodriguez Macedo, Sebastian | Capítulo VI para TP1: elaboración de las guías de estilo de la aplicación. |
-| 0.11 | 06/10/2026 | Ríos Pacheco, Héctor Javier | Capítulo VI para TP1: arquitectura de información, wireframes y mock-ups de la landing page para escritorio y dispositivos móviles. |
 | 0.12 | 06/10/2026 | Paredes Santos, Fabrizio Alberto | Implementación de la Landing Page para TP1, integrada mediante la PR #8 (`feat/paredes`). |
 | 0.13 | 08/10/2026 | Aliaga Aguirre, Ethan Matias | Corrección de observaciones docentes: trazabilidad ENT→US, User Task Matrix As-Is, canvas, Domain Storytelling, granularidad de contextos, diagramas C4, conclusiones y anexos. |
 | 0.14 | 09/10/2026 | Aliaga Aguirre, Ethan Matias | Desarrollo del Capítulo V táctico (5.1–5.11): diagramas C4, clases, contratos REST, modelos de datos y componentes por bounded context. |
@@ -94,7 +91,9 @@
 | 0.17 | 14/11/2026 | Aliaga Aguirre, Ethan Matias | TB2: Diseño de las preguntas para las entrevistas de validación con nuestros usuarios enfoncandonos únicamente en lo desarrollado dentro del Sprint. |
 | 0.18 | 14/11/2026 | Rodriguez Macedo, Sebastian | TB2: documentación de los tres flujos del prototipo interactivo (6.5) con sus capturas, registro de la entrevista de validación VAL-03 (7.3.2), corrección de errores y ajustes de formato. |
 | 0.19 | 14/11/2026 | Bueno Perales, Mathias Eduardo | TB2: documentación del Sprint Planning 1, Sprint Backlog 1 y Development Evidence for Sprint Review; registro formal de entrevista de validación con perfil del entrevistado, hallazgos y relación con hipótesis Lean UX. |
-| 0.20 | 13-14/11/2026 | Ríos Pacheco, Héctor Javier | TB2: documentación de gestión de configuración del software (entorno, convenciones GitFlow y diagrama de despliegue); registro de evidencias de testing, ejecución local, capturas de Swagger/OpenAPI, Landing Page y aplicación del Sprint 1; registro de la entrevista de validación VAL-01 con captura de evidencia y actualización del Student Outcome. |
+| 0.20 | 13–14/11/2026 | Ríos Pacheco, Héctor Javier | TB2 — Sprint 1. **13/11:** documenté el entorno de desarrollo, GitFlow, convenciones y el diagrama de despliegue (7.1; `3f4516d`). **14/11:** registré VAL-01 con captura (7.3.2; `114dcf9`), los resultados y límites de pruebas y ejecución (7.2.1.4–7.2.1.5; `862870b`), las capturas de Swagger/OpenAPI (7.2.1.6; `2c67d90`) y las de la landing y la app en modo simulado (7.2.1.5; `ba83f0e`). Actualicé el Student Outcome (`f7214df`) y el registro (`75a80b8`). |
+| 0.21 | 02/12/2026 | Ríos Pacheco, Héctor Javier | TF1 — Sprint 2: revisión de la línea base del TB2, corrección de evidencias y trazabilidad, descripción de mock-ups y preparación del informe para exportación. No implica un nuevo incremento de software. |
+| 0.22 | 02/12/2026 | Ríos Pacheco, Héctor Javier | TF1 — Sprint 2: incorporación del Video About-the-Product en la Landing Page y registro de su URL de YouTube y una captura de la demostración. |
 
 
 
@@ -148,135 +147,138 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
 </p>
 
 
+
 | URL del repositorio del reporte |
 | :-----------------------------------: |
-| [https://github.com/Morocoders-Arq-9056/votochain-project-document](https://github.com/Morocoders-Arq-9056/votochain-project-document) |
+| https://github.com/Morocoders-Arq-9056/votochain-project-document |
 
 ## Contenido
 
 ### Tabla de contenidos
 
-- [Capítulo I: Introducción](#capítulo-i-introducción)
-  - [1.1. Startup Profile](#11-startup-profile)
-    - [1.1.1. Descripción de la Startup](#111-descripción-de-la-startup)
-    - [1.1.2. Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)
-  - [1.2. Solution Profile](#12-solution-profile)
-    - [1.2.1 Antecedentes y problemática](#121-antecedentes-y-problemática)
-    - [1.2.2 Lean UX Process.](#122-lean-ux-process)
-      - [1.2.2.1. Lean UX Problem Statements.](#1221-lean-ux-problem-statements)
-      - [1.2.2.2. Lean UX Assumptions.](#1222-lean-ux-assumptions)
-      - [1.2.2.3. Lean UX Hypothesis Statements.](#1223-lean-ux-hypothesis-statements)
-      - [1.2.2.4. Lean UX Canvas.](#1224-lean-ux-canvas)
-  - [1.3. Segmentos objetivo.](#13-segmentos-objetivo)
+- Capítulo I: Introducción
+  - 1.1. Startup Profile
+    - 1.1.1. Descripción de la Startup
+    - 1.1.2. Perfiles de integrantes del equipo
+  - 1.2. Solution Profile
+    - 1.2.1 Antecedentes y problemática
+    - 1.2.2 Lean UX Process.
+      - 1.2.2.1. Lean UX Problem Statements.
+      - 1.2.2.2. Lean UX Assumptions.
+      - 1.2.2.3. Lean UX Hypothesis Statements.
+      - 1.2.2.4. Lean UX Canvas.
+  - 1.3. Segmentos objetivo.
 
-- [Capítulo II: Requirements Elicitation & Analysis](#capítulo-ii-requirements-elicitation--analysis)
-  - [2.1. Competidores.](#21-competidores)
-    - [2.1.1. Análisis competitivo.](#211-análisis-competitivo)
-    - [2.1.2. Estrategias y tácticas frente a competidores.](#212-estrategias-y-tácticas-frente-a-competidores)
-  - [2.2. Entrevistas.](#22-entrevistas)
-    - [2.2.1. Diseño de entrevistas.](#221-diseño-de-entrevistas)
-    - [2.2.2. Registro de entrevistas.](#222-registro-de-entrevistas)
-    - [2.2.3. Análisis de entrevistas.](#223-análisis-de-entrevistas)
-  - [2.3. Needfinding.](#23-needfinding)
-    - [2.3.1. User Personas.](#231-user-personas)
-    - [2.3.2. User Task Matrix.](#232-user-task-matrix)
-    - [2.3.3. Empathy Mapping.](#233-empathy-mapping)
-    - [2.3.4. As-is Scenario Mapping.](#234-as-is-scenario-mapping)
-  - [2.4. Ubiquitous Language.](#24-ubiquitous-language)
+- Capítulo II: Requirements Elicitation & Analysis
+  - 2.1. Competidores.
+    - 2.1.1. Análisis competitivo.
+    - 2.1.2. Estrategias y tácticas frente a competidores.
+  - 2.2. Entrevistas.
+    - 2.2.1. Diseño de entrevistas.
+    - 2.2.2. Registro de entrevistas.
+    - 2.2.3. Análisis de entrevistas.
+  - 2.3. Needfinding.
+    - 2.3.1. User Personas.
+    - 2.3.2. User Task Matrix.
+    - 2.3.3. Empathy Mapping.
+    - 2.3.4. As-is Scenario Mapping.
+  - 2.4. Ubiquitous Language.
 
-- [Capítulo III: Requirements Specification](#capítulo-iii-requirements-specification)
-  - [3.1. To-Be Scenario Mapping.](#31-to-be-scenario-mapping)
-  - [3.2. User Stories.](#32-user-stories)
-  - [3.3. Impact Mapping.](#33-impact-mapping)
-  - [3.4. Product Backlog.](#34-product-backlog)
+- Capítulo III: Requirements Specification
+  - 3.1. To-Be Scenario Mapping.
+  - 3.2. User Stories.
+  - 3.3. Impact Mapping.
+  - 3.4. Product Backlog.
 
-- [Capítulo IV: Strategic-Level Software Design.](#capítulo-iv-strategic-level-software-design)
-  - [4.1. Strategic-Level Attribute-Driven Design.](#41-strategic-level-attribute-driven-design)
-    - [4.1.1. Design Purpose.](#411-design-purpose)
-    - [4.1.2. Attribute-Driven Design Inputs.](#412-attribute-driven-design-inputs)
-      - [4.1.2.1. Primary Functionality (Primary User Stories).](#4121-primary-functionality-primary-user-stories)
-      - [4.1.2.2. Quality attribute Scenarios.](#4122-quality-attribute-scenarios)
-      - [4.1.2.3. Constraints.](#4123-constraints)
-    - [4.1.3. Architectural Drivers Backlog.](#413-architectural-drivers-backlog)
-    - [4.1.4. Architectural Design Decisions.](#414-architectural-design-decisions)
-    - [4.1.5. Quality Attribute Scenario Refinements.](#415-quality-attribute-scenario-refinements)
-  - [4.2. Strategic-Level Domain-Driven Design.](#42-strategic-level-domain-driven-design)
-    - [4.2.1. EventStorming.](#421-eventstorming)
-    - [4.2.2. Candidate Context Discovery.](#422-candidate-context-discovery)
-    - [4.2.3. Domain Message Flows Modeling.](#423-domain-message-flows-modeling)
-    - [4.2.4. Bounded Context Canvases.](#424-bounded-context-canvases)
-    - [4.2.5. Context Mapping.](#425-context-mapping)
-  - [4.3. Software Architecture.](#43-software-architecture)
-    - [4.3.1. Software Architecture System Landscape Diagram.](#431-software-architecture-system-landscape-diagram)
-    - [4.3.2. Software Architecture Context Level Diagrams.](#432-software-architecture-context-level-diagrams)
-    - [4.3.3. Software Architecture Container Level Diagrams.](#433-software-architecture-container-level-diagrams)
-    - [4.3.4. Software Architecture Deployment Diagrams.](#434-software-architecture-deployment-diagrams)
+- Capítulo IV: Strategic-Level Software Design.
+  - 4.1. Strategic-Level Attribute-Driven Design.
+    - 4.1.1. Design Purpose.
+    - 4.1.2. Attribute-Driven Design Inputs.
+      - 4.1.2.1. Primary Functionality (Primary User Stories).
+      - 4.1.2.2. Quality attribute Scenarios.
+      - 4.1.2.3. Constraints.
+    - 4.1.3. Architectural Drivers Backlog.
+    - 4.1.4. Architectural Design Decisions.
+    - 4.1.5. Quality Attribute Scenario Refinements.
+  - 4.2. Strategic-Level Domain-Driven Design.
+    - 4.2.1. EventStorming.
+    - 4.2.2. Candidate Context Discovery.
+    - 4.2.3. Domain Message Flows Modeling.
+    - 4.2.4. Bounded Context Canvases.
+    - 4.2.5. Context Mapping.
+  - 4.3. Software Architecture.
+    - 4.3.1. Software Architecture System Landscape Diagram.
+    - 4.3.2. Software Architecture Context Level Diagrams.
+    - 4.3.3. Software Architecture Container Level Diagrams.
+    - 4.3.4. Software Architecture Deployment Diagrams.
 
-- [Capítulo V: Tactical-Level Software Design.](#capítulo-v-tactical-level-software-design)
-  - [5.1. Voting & Verifiable Ledger (Core).](#51-voting--verifiable-ledger-core)
-  - [5.2. Cryptographic Wallet Custody.](#52-cryptographic-wallet-custody)
-  - [5.3. Biometric Identity Verification.](#53-biometric-identity-verification)
-  - [5.4. Blockchain Relay & Transaction Delivery.](#54-blockchain-relay--transaction-delivery)
-  - [5.5. IAM.](#55-iam)
-  - [5.6. Community Management.](#56-community-management)
-  - [5.7. Membership.](#57-membership)
-  - [5.8. Consent & Compliance.](#58-consent--compliance)
-  - [5.9. Document OCR & Face Match Provider.](#59-document-ocr--face-match-provider)
-  - [5.10. Verification (OTP).](#510-verification-otp)
-  - [5.11. Notifications.](#511-notifications)
+- Capítulo V: Tactical-Level Software Design.
+  - 5.1. Voting & Verifiable Ledger (Core).
+  - 5.2. Cryptographic Wallet Custody.
+  - 5.3. Biometric Identity Verification.
+  - 5.4. Blockchain Relay & Transaction Delivery.
+  - 5.5. IAM.
+  - 5.6. Community Management.
+  - 5.7. Membership.
+  - 5.8. Consent & Compliance.
+  - 5.9. Document OCR & Face Match Provider.
+  - 5.10. Verification (OTP).
+  - 5.11. Notifications.
 
-- [Capítulo VI: Solution UX Design](#capítulo-vi-solution-ux-design)
-  - [6.1. Style Guidelines.](#61-style-guidelines)
-    - [6.1.1. General Style Guidelines.](#611-general-style-guidelines)
-    - [6.1.2. Web, Mobile & Devices Style Guidelines.](#612-web-mobile--devices-style-guidelines)
-  - [6.2. Information Architecture.](#62-information-architecture)
-    - [6.2.1. Organization Systems.](#621-organization-systems)
-    - [6.2.2. Labeling Systems.](#622-labeling-systems)
-    - [6.2.3. Searching Systems.](#623-searching-systems)
-    - [6.2.4. SEO Tags, Meta Tags y ASO Elements.](#624-seo-tags-meta-tags-y-aso-elements)
-    - [6.2.5. Navigation Systems.](#625-navigation-systems)
-  - [6.3. Landing Page UI Design.](#63-landing-page-ui-design)
-    - [6.3.1. Landing Page Wireframe.](#631-landing-page-wireframe)
-    - [6.3.2. Landing Page Mock-up.](#632-landing-page-mock-up)
-  - [6.4. Applications UX/UI Design.](#64-applications-uxui-design)
-    - [6.4.1. Applications Wireframes.](#641-applications-wireframes)
-    - [6.4.2. Applications Wireflow Diagrams.](#642-applications-wireflow-diagrams)
-    - [6.4.3. Applications Mock-ups.](#643-applications-mock-ups)
-    - [6.4.4. Applications User Flow Diagrams.](#644-applications-user-flow-diagrams)
-  - [6.5. Applications Prototyping.](#65-applications-prototyping)
+- Capítulo VI: Solution UX Design
+  - 6.1. Style Guidelines.
+    - 6.1.1. General Style Guidelines.
+    - 6.1.2. Web, Mobile & Devices Style Guidelines.
+  - 6.2. Information Architecture.
+    - 6.2.1. Organization Systems.
+    - 6.2.2. Labeling Systems.
+    - 6.2.3. Searching Systems.
+    - 6.2.4. SEO Tags, Meta Tags y ASO Elements.
+    - 6.2.5. Navigation Systems.
+  - 6.3. Landing Page UI Design.
+    - 6.3.1. Landing Page Wireframe.
+    - 6.3.2. Landing Page Mock-up.
+  - 6.4. Applications UX/UI Design.
+    - 6.4.1. Applications Wireframes.
+    - 6.4.2. Applications Wireflow Diagrams.
+    - 6.4.3. Applications Mock-ups.
+    - 6.4.4. Applications User Flow Diagrams.
+  - 6.5. Applications Prototyping.
 
-- [Capítulo VII: Product Implementation, Validation & Deployment](#capítulo-vii-product-implementation-validation--deployment)
-  - [7.1. Software Configuration Management.](#71-software-configuration-management)
-    - [7.1.1. Software Development Environment Configuration.](#711-software-development-environment-configuration)
-    - [7.1.2. Source Code Management.](#712-source-code-management)
-    - [7.1.3. Source Code Style Guide & Conventions.](#713-source-code-style-guide--conventions)
-    - [7.1.4. Software Deployment Configuration.](#714-software-deployment-configuration)
-  - [7.2. Solution Implementation.](#72-solution-implementation)
-    - [7.2.1. Sprint 1](#721-sprint-1)
-      - [7.2.1.1. Sprint Planning 1.](#7211-sprint-planning-1)
-      - [7.2.1.2. Sprint Backlog 1.](#7212-sprint-backlog-1)
-      - [7.2.1.3. Development Evidence for Sprint Review.](#7213-development-evidence-for-sprint-review)
-      - [7.2.1.4. Testing Suite Evidence for Sprint Review.](#7214-testing-suite-evidence-for-sprint-review)
-      - [7.2.1.5. Execution Evidence for Sprint Review.](#7215-execution-evidence-for-sprint-review)
-      - [7.2.1.6. Services Documentation Evidence for Sprint Review.](#7216-services-documentation-evidence-for-sprint-review)
-      - [7.2.1.7. Software Deployment Evidence for Sprint Review.](#7217-software-deployment-evidence-for-sprint-review)
-      - [7.2.1.8. Team Collaboration Insights during Sprint.](#7218-team-collaboration-insights-during-sprint)
-    - [7.2.X. Sprint n](#72x-sprint-n)
-      - [7.2.X.1. Sprint Planning n.](#72x1-sprint-planning-n)
-      - [7.2.X.2. Sprint Backlog n.](#72x2-sprint-backlog-n)
-      - [7.2.X.3. Development Evidence for Sprint Review.](#72x3-development-evidence-for-sprint-review)
-      - [7.2.X.4. Testing Suite Evidence for Sprint Review.](#72x4-testing-suite-evidence-for-sprint-review)
-      - [7.2.X.5. Execution Evidence for Sprint Review.](#72x5-execution-evidence-for-sprint-review)
-      - [7.2.X.6. Services Documentation Evidence for Sprint Review.](#72x6-services-documentation-evidence-for-sprint-review)
-      - [7.2.X.7. Software Deployment Evidence for Sprint Review.](#72x7-software-deployment-evidence-for-sprint-review)
-      - [7.2.X.8. Team Collaboration Insights during Sprint.](#72x8-team-collaboration-insights-during-sprint)
-  - [7.3. Validation Interviews.](#73-validation-interviews)
-    - [7.3.1. Diseño de Entrevistas.](#731-diseño-de-entrevistas)
-    - [7.3.2. Registro de Entrevistas.](#732-registro-de-entrevistas)
-    - [7.3.3. Evaluaciones según heurísticas.](#733-evaluaciones-según-heurísticas)
-  - [7.4. Video About-the-Product.](#74-video-about-the-product)
+- Capítulo VII: Product Implementation, Validation & Deployment
+  - 7.1. Software Configuration Management.
+    - 7.1.1. Software Development Environment Configuration.
+    - 7.1.2. Source Code Management.
+    - 7.1.3. Source Code Style Guide & Conventions.
+    - 7.1.4. Software Deployment Configuration.
+  - 7.2. Solution Implementation.
+    - 7.2.1. Sprint 1
+      - 7.2.1.1. Sprint Planning 1.
+      - 7.2.1.2. Sprint Backlog 1.
+      - 7.2.1.3. Development Evidence for Sprint Review.
+      - 7.2.1.4. Testing Suite Evidence for Sprint Review.
+      - 7.2.1.5. Execution Evidence for Sprint Review.
+      - 7.2.1.6. Services Documentation Evidence for Sprint Review.
+      - 7.2.1.7. Software Deployment Evidence for Sprint Review.
+      - 7.2.1.8. Team Collaboration Insights during Sprint.
+    - 7.2.2. Sprint 2
+      - 7.2.2.1. Sprint Planning 2.
+      - 7.2.2.2. Sprint Backlog 2.
+      - 7.2.2.3. Development Evidence for Sprint Review.
+      - 7.2.2.4. Testing Suite Evidence for Sprint Review.
+      - 7.2.2.5. Execution Evidence for Sprint Review.
+      - 7.2.2.6. Services Documentation Evidence for Sprint Review.
+      - 7.2.2.7. Software Deployment Evidence for Sprint Review.
+      - 7.2.2.8. Team Collaboration Insights during Sprint.
+  - 7.3. Validation Interviews.
+    - 7.3.1. Diseño de Entrevistas.
+    - 7.3.2. Registro de Entrevistas.
+  - 7.4. Video About-the-Product.
 
-- [Referencias](#referencias)
+- Conclusiones y recomendaciones
+  - Video About-the-Team
+- Anexos
+- Bibliografía
 
 
 
@@ -291,8 +293,8 @@ En Ingeniería de Software, un Student Outcome representa las capacidades, conoc
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Ríos Pacheco, Héctor Javier**<br>**TB1**<br>Expuse ante el equipo los hallazgos de User Personas y Empathy Maps.<br>Sustenté la transición del flujo As-is al To-be.<br>Presenté la priorización de las User Stories y el Product Backlog.<br>**TP1**<br>Expuse la Arquitectura de Información y los subsistemas de navegación del sistema.<br>Sustenté el Style Guide y los wireframes de la Landing Page (Desktop y Mobile).<br>Presenté la demostración funcional e interactiva de la Landing Page desplegada.<br><br> **TB2**<br>Realicé el testing sprint review  al igual que la documentacion de las evidencias realizadas y  la docuemtnacion de las ejecuciones  **Bueno Perales, Mathias Eduardo**<br>**TB1**<br>Participé en el diseño de las guías de entrevista para ambos segmentos.<br>Coordiné el registro de las entrevistas ENT-01 a ENT-06.<br>Expuse los hallazgos del análisis ante el equipo.<br>**TP**<br>Presenté ante el equipo los mock-ups de la Landing Page y expliqué las decisiones de diseño visual aplicadas en cada sección.Expuse los wireframes de la aplicación (6.4.1) y los wireflow diagrams (6.4.2), comunicando los flujos de usuario y la lógica de navegación entre pantallas a una audiencia con distintos niveles técnicos.<br>**TB2**<br>Documenté el Sprint Planning 1 (7.2.1.1) con los objetivos, la capacidad del equipo y las historias comprometidas. Elaboré el Sprint Backlog 1 (7.2.1.2) con la trazabilidad entre las User Stories y las tareas de implementación. Registré la Development Evidence for Sprint Review (7.2.1.3) con los commits, ramas y funcionalidades desarrolladas durante el sprint. Documenté la entrevista de validación con su registro formal, incluyendo el perfil del entrevistado, los hallazgos obtenidos y su relación con las hipótesis Lean UX planteadas en el Capítulo I.<br><br>**Aliaga Aguirre, Ethan Matias**<br>**TB1**<br>Expuse oralmente en el video de sustentación los artefactos que documenté: la estructura de capítulos del informe, los diagramas base y los diagramas C4 de arquitectura (Landscape, Context, Container y Deployment en GCP).<br>Presenté la redacción del Capítulo IV estratégico (ADD y escenarios QAW).<br>Expliqué ante cámara cómo las decisiones arquitectónicas —monolito modular NestJS, wallet custodio Modelo B con signer/payer separados y snapshots congelados— responden a la problemática de las juntas de propietarios.<br>Adapté el nivel técnico del discurso a una audiencia mixta (jurado académico y perfiles no técnicos).<br>**TP1**<br>Expuse el diseño táctico del Capítulo V por bounded contexts y sus componentes principales.<br>Sustenté las decisiones de identidad, verificación biométrica y notificaciones ante el equipo.<br>Presenté los diagramas de arquitectura y el flujo completo del voto verificable en la sustentación.<br>Adapté la explicación técnica para que fuera clara tanto para el jurado como para perfiles no técnicos. <br> **TB2** <br> Expliqué al equipo la documentación de los servicios desarrollados , presentando sus principales características y funcionamiento como parte de las evidencias del Sprint Review. Asimismo, expuse las evidencias de configuración y despliegue del software, comunicando los resultados obtenidos durante la implementación. Presenté el diseño de las entrevistas de validación, explicando su estructura, las preguntas planteadas y su relación con los objetivos e hipótesis del proyecto. <br> **Paredes Santos, Fabrizio Alberto**<br>**TB1**<br>Presenté ante el equipo el perfil de la startup y de la solución, expliqué el proceso Lean UX y sustenté el Impact Mapping, comunicando los principales hallazgos y su relación con los objetivos y necesidades del proyecto.<br>**TB2**<br>Expliqué al equipo la configuración de gestión del software definida para VotoChain, incluyendo el entorno de desarrollo, el control de código fuente, las convenciones y la configuración de despliegue documentadas en el Capítulo 7.1.<br>**Rodríguez Macedo, Sebastián**<br>**TB1**<br>Comuniqué de manera clara y objetiva con usuarios de diferentes perfiles, lo que permitió comprender sus necesidades y trasladar sus aportes al diseño funcional y arquitectónico del proyecto.<br>**TP1**<br>Expliqué al equipo los recorridos de usuario y las decisiones de navegación de la aplicación, relacionándolos con las necesidades identificadas. Comuniqué las observaciones de la revisión de pantallas y propuse ajustes para facilitar la comprensión de los flujos por parte de usuarios con distintos niveles de experiencia digital.<br>**TB2**<br>Expliqué los flujos del prototipo de VotoChain y guié su demostración durante las entrevistas de validación, empleando un lenguaje claro para los participantes. Recogí sus observaciones sobre registro, verificación y acceso, y comuniqué al equipo las oportunidades de mejora y las correcciones necesarias para esta entrega. | **TB1**<br>Como grupo, en el TB1 comunicamos oralmente los resultados del proyecto mediante el video de exposición, en el que cada integrante presentó ante cámara los artefactos que documentó: problemática y Lean UX, requisitos y backlog, diseño ADD con sus escenarios de calidad, los 11 bounded contexts con su context mapping y la arquitectura C4 con despliegue en GCP. El reparto por capítulos permitió que cada miembro expusiera con dominio lo que implementó o investigó, adaptando el lenguaje técnico (wallets, snapshots, relayer, EIP-712) a una audiencia mixta de jurado académico y perfiles no técnicos. Concluimos que el equipo comunica oralmente con objetividad ante distintos niveles jerárquicos, quedando como mejora ensayar los tiempos de cada bloque para la sustentación sincrónica del siguiente hito.<br><br>**TP1**<br>En el TP1, el equipo comunicó oralmente el diseño táctico (Capítulo V), el diseño UX y arquitectura de información (Capítulo VI) y la demo de la Landing Page, exponiendo con objetividad y dominio técnico ante perfiles académicos y de negocio.<br><br>**TB2**<br>En el TB2, el equipo comunicó los avances de diseño, configuración, implementación y validación del producto mediante la revisión de prototipos y evidencias del Sprint 1. La explicación de los flujos durante las entrevistas permitió recoger observaciones de los participantes y compartirlas con el equipo para orientar mejoras. Se concluye que la comunicación oral facilitó la comprensión de los avances y la discusión de oportunidades de mejora; queda pendiente completar el video About-the-Product como evidencia conjunta del entregable.|
-| Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Ríos Pacheco, Héctor Javier**<br>**TB1**<br>Documenté formalmente los artefactos de Needfinding (User Personas y Empathy Maps).<br>Elaboré el mapeo de escenarios As-is y To-be.<br>Redacté las User Stories con criterios de aceptación y el Product Backlog.<br>**TP1**<br>Documenté las Guías de Estilo (6.1) y la Arquitectura de Información formal (6.2).<br>Elaboré los wireframes de fidelidad media de la Landing Page en versiones Desktop y Mobile (6.3.1).<br>Desarrollé e implementé el código de la Landing Page responsiva con accesibilidad y SEO.<br><br> **TB2**<br>Realicé el testing sprint review  al igual que la documentacion de las evidencias realizadas y  la docuemtnacion de las ejecuciones <br><br> **Bueno Perales, Mathias Eduardo**<br>**TB1**<br>Redacté el diseño de entrevistas (guías, criterios de reclutamiento, hipótesis a contrastar).<br>Documenté el registro de las 6 entrevistas con sus fichas individuales.<br>Elaboré el análisis de entrevistas con la tabla de hallazgos y la síntesis.<br>**TP**<br>Elaboré los mock-ups de la Landing Page (6.3.2), documentando las decisiones de diseño visual con coherencia respecto a las guías de estilo definidas en 6.1. Diseñé y documenté los wireframes de la aplicación (6.4.1) con las principales vistas por rol, y los wireflow diagrams (6.4.2) con los flujos de usuario y sus condiciones de navegación, manteniendo trazabilidad con las User Stories del Capítulo III.<br>**TB2**<br>Documenté el Sprint Planning 1 (7.2.1.1) con los objetivos, la capacidad del equipo y las historias comprometidas.Elaboré el Sprint Backlog 1 (7.2.1.2) con la trazabilidad entre las User Stories y las tareas de implementación. Registré la Development Evidence for Sprint Review (7.2.1.3) con los commits, ramas y funcionalidades desarrolladas durante el sprint.Documenté la entrevista de validación con su registro formal, incluyendo el perfil del entrevistado, los hallazgos obtenidos y su relación con las hipótesis Lean UX planteadas en el Capítulo I.<br><br>**Aliaga Aguirre, Ethan Matias**<br>**TB1**<br>Redacté y organicé la estructura de capítulos y títulos del informe.<br>Incorporé mi perfil y fotografía al Startup Profile (1.1.2).<br>Elaboré los diagramas C4 coherentes con los drivers D-01..D-22 y restricciones C-01..C-07.<br>Redacté la documentación del ADD con sus escenarios de atributos de calidad.<br>Armé la tabla inicial del Student Outcome y apliqué correcciones de control de versiones con conventional commits y GitFlow.<br>Redacté con precisión técnica sin perder claridad.<br>**TP1**<br>Documenté el diseño táctico del Capítulo V con sus capas, componentes y reglas por contexto.<br>Elaboré los diagramas de clases, los endpoints y el modelo de datos de cada bounded context.<br>Organicé la trazabilidad entre historias, decisiones y arquitectura en todo el informe.<br>Apliqué correcciones de forma, estilo y versionado para dejar el documento consistente. <br> **TB2** <br> Documenté los servicios desarrollados y sus respectivas evidencias para la revisión del Sprint 1, organizando la información necesaria para comprender su funcionamiento. Elaboré la documentación de las evidencias de despliegue del software, registrando los aspectos relevantes de su configuración y puesta en funcionamiento. Asimismo, diseñé y documenté las entrevistas de validación , estructurando las preguntas y los criterios de evaluación en función de los objetivos e hipótesis planteados para el proyecto. <br> **Paredes Santos Fabrizio**<br>**TB1**<br>Comuniqué de manera clara y objetiva los resultados del análisis de la startup, la solución, el proceso Lean UX y el Impact Mapping, facilitando la comprensión y alineación del equipo respecto al enfoque y alcance de la solución.<br>**TB2**<br>Documenté la gestión de configuración del software en el Capítulo 7.1, describiendo el entorno de desarrollo, el control de código fuente, las convenciones de estilo y la configuración de despliegue. Además, realicé correcciones transversales en el informe para mejorar la coherencia, claridad y uniformidad de sus contenidos.<br>**Rodríguez Macedo, Sebastián**<br>**TB1**<br>Organicé la información obtenida durante la investigación en documentos y modelos claros y estructurados, facilitando la comprensión de las necesidades de los usuarios, las responsabilidades de cada contexto y las relaciones existentes dentro de la arquitectura del sistema.<br>**TP1**<br>Contribuí a la revisión de la documentación del diseño de la aplicación, verificando la coherencia entre las pantallas, los flujos de navegación y los requisitos del proyecto. Organicé las observaciones y apoyé los ajustes de redacción y presentación para comunicar con claridad el funcionamiento de la solución en esta entrega.<br>**TB2**<br>Documenté los tres flujos del prototipo interactivo con sus recorridos y capturas de evidencia. Registré la entrevista de validación VAL-03 con el perfil del participante, consentimiento, observaciones y hallazgos. Apliqué correcciones de errores y ajustes de formato para mejorar la claridad y coherencia del informe en esta entrega. | **TB1**<br>Por escrito, el equipo produjo en el TB1 un informe coherente de punta a punta (Capítulos I–IV) con trazabilidad verificable: la problemática con 5W+2H alimenta las hipótesis Lean UX H1–H4, estas alimentan las épicas e historias de usuario, y estas a su vez los drivers D-01..D-22, las decisiones de diseño y las vistas C4. Cada capítulo combina narrativa accesible con artefactos técnicos rigurosos (tablas de escenarios QA, R1–R16 del context mapping, diagramas mermaid + capturas de Miro/Structurizr), y los commits con conventional commits bajo GitFlow evidencian la autoría de cada aporte. Concluimos que el equipo comunica por escrito con objetividad y rigor ante audiencias de distintas especialidades, quedando como mejora uniformar el tono entre capítulos y completar las evidencias de entrevistas reales antes del siguiente hito.<br><br>**TP1**<br>En el TP1, el equipo documentó formalmente el diseño táctico, la arquitectura de información, los wireframes/mock-ups y la implementación de la Landing Page, manteniendo trazabilidad rigurosa y claridad técnica en todo el informe.<br><br>**TB2**<br>En el TB2, el informe articuló los artefactos de experiencia de usuario, la configuración de gestión del software, la planificación y evidencias del Sprint 1, la documentación de servicios y las entrevistas de validación. La relación entre historias de usuario, tareas y evidencias aporta trazabilidad al avance y permite distinguir los resultados verificados de las actividades aún pendientes. Se concluye que la documentación comunica con claridad el estado del proyecto y sus límites, aunque debe completarse la evidencia de despliegue, colaboración del sprint y evaluación heurística.|
+| Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Ríos Pacheco, Héctor Javier**<br>**TB1**<br>Expuse ante el equipo los hallazgos de User Personas y Empathy Maps.<br>Sustenté la transición del flujo As-is al To-be.<br>Presenté la priorización de las User Stories y el Product Backlog.<br>**TP1**<br>Expuse la Arquitectura de Información y los subsistemas de navegación del sistema.<br>Sustenté el Style Guide y los wireframes de la Landing Page (Desktop y Mobile).<br>Presenté la demostración funcional e interactiva de la Landing Page desplegada.<br><br> **TB2**<br>Preparé la síntesis de pruebas y ejecución para la revisión del Sprint 1, diferenciando los resultados verificados de las limitaciones del entorno.<br><br>  **Bueno Perales, Mathias Eduardo**<br>**TB1**<br>Participé en el diseño de las guías de entrevista para ambos segmentos.<br>Coordiné el registro de las entrevistas ENT-01 a ENT-06.<br>Expuse los hallazgos del análisis ante el equipo.<br>**TP**<br>Presenté ante el equipo los mock-ups de la Landing Page y expliqué las decisiones de diseño visual aplicadas en cada sección.Expuse los wireframes de la aplicación (6.4.1) y los wireflow diagrams (6.4.2), comunicando los flujos de usuario y la lógica de navegación entre pantallas a una audiencia con distintos niveles técnicos.<br>**TB2**<br>Documenté el Sprint Planning 1 (7.2.1.1) con los objetivos, la capacidad del equipo y las historias comprometidas. Elaboré el Sprint Backlog 1 (7.2.1.2) con la trazabilidad entre las User Stories y las tareas de implementación. Registré la Development Evidence for Sprint Review (7.2.1.3) con los commits, ramas y funcionalidades desarrolladas durante el sprint. Documenté la entrevista de validación con su registro formal, incluyendo el perfil del entrevistado, los hallazgos obtenidos y su relación con las hipótesis Lean UX planteadas en el Capítulo I.<br><br>**Aliaga Aguirre, Ethan Matias**<br>**TB1**<br>Expuse oralmente en el video de sustentación los artefactos que documenté: la estructura de capítulos del informe, los diagramas base y los diagramas C4 de arquitectura (Landscape, Context, Container y Deployment en GCP).<br>Presenté la redacción del Capítulo IV estratégico (ADD y escenarios QAW).<br>Expliqué ante cámara cómo las decisiones arquitectónicas —monolito modular NestJS, wallet custodio Modelo B con signer/payer separados y snapshots congelados— responden a la problemática de las juntas de propietarios.<br>Adapté el nivel técnico del discurso a una audiencia mixta (jurado académico y perfiles no técnicos).<br>**TP1**<br>Expuse el diseño táctico del Capítulo V por bounded contexts y sus componentes principales.<br>Sustenté las decisiones de identidad, verificación biométrica y notificaciones ante el equipo.<br>Presenté los diagramas de arquitectura y el flujo completo del voto verificable en la sustentación.<br>Adapté la explicación técnica para que fuera clara tanto para el jurado como para perfiles no técnicos. <br> **TB2** <br> Expliqué al equipo la documentación de los servicios desarrollados , presentando sus principales características y funcionamiento como parte de las evidencias del Sprint Review. Asimismo, expuse las evidencias de configuración y despliegue del software, comunicando los resultados obtenidos durante la implementación. Presenté el diseño de las entrevistas de validación, explicando su estructura, las preguntas planteadas y su relación con los objetivos e hipótesis del proyecto. <br> **Paredes Santos, Fabrizio Alberto**<br>**TB1**<br>Presenté ante el equipo el perfil de la startup y de la solución, expliqué el proceso Lean UX y sustenté el Impact Mapping, comunicando los principales hallazgos y su relación con los objetivos y necesidades del proyecto.<br>**TB2**<br>Expliqué al equipo la configuración de gestión del software definida para VotoChain, incluyendo el entorno de desarrollo, el control de código fuente, las convenciones y la configuración de despliegue documentadas en el Capítulo 7.1.<br>**Rodríguez Macedo, Sebastián**<br>**TB1**<br>Comuniqué de manera clara y objetiva con usuarios de diferentes perfiles, lo que permitió comprender sus necesidades y trasladar sus aportes al diseño funcional y arquitectónico del proyecto.<br>**TP1**<br>Expliqué al equipo los recorridos de usuario y las decisiones de navegación de la aplicación, relacionándolos con las necesidades identificadas. Comuniqué las observaciones de la revisión de pantallas y propuse ajustes para facilitar la comprensión de los flujos por parte de usuarios con distintos niveles de experiencia digital.<br>**TB2**<br>Expliqué los flujos del prototipo de VotoChain y guié su demostración durante las entrevistas de validación, empleando un lenguaje claro para los participantes. Recogí sus observaciones sobre registro, verificación y acceso, y comuniqué al equipo las oportunidades de mejora y las correcciones necesarias para esta entrega. | **TB1**<br>Como grupo, en el TB1 comunicamos oralmente los resultados del proyecto mediante el video de exposición, en el que cada integrante presentó ante cámara los artefactos que documentó: problemática y Lean UX, requisitos y backlog, diseño ADD con sus escenarios de calidad, los 11 bounded contexts con su context mapping y la arquitectura C4 con despliegue en GCP. El reparto por capítulos permitió que cada miembro expusiera con dominio lo que implementó o investigó, adaptando el lenguaje técnico (wallets, snapshots, relayer, EIP-712) a una audiencia mixta de jurado académico y perfiles no técnicos. Concluimos que el equipo comunica oralmente con objetividad ante distintos niveles jerárquicos, quedando como mejora ensayar los tiempos de cada bloque para la sustentación sincrónica del siguiente hito.<br><br>**TP1**<br>En el TP1, el equipo comunicó oralmente el diseño táctico (Capítulo V), el diseño UX y arquitectura de información (Capítulo VI) y la demo de la Landing Page, exponiendo con objetividad y dominio técnico ante perfiles académicos y de negocio.<br><br>**TB2**<br>En el TB2, el equipo comunicó los avances de diseño, configuración, implementación y validación del producto mediante la revisión de prototipos y evidencias del Sprint 1. La explicación de los flujos durante las entrevistas permitió recoger observaciones de los participantes y compartirlas con el equipo para orientar mejoras. Se concluye que la comunicación oral facilitó la comprensión de los avances y la discusión de oportunidades de mejora.|
+| Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Ríos Pacheco, Héctor Javier**<br>**TB1**<br>Documenté formalmente los artefactos de Needfinding (User Personas y Empathy Maps).<br>Elaboré el mapeo de escenarios As-is y To-be.<br>Redacté las User Stories con criterios de aceptación y el Product Backlog.<br>**TP1**<br>Documenté las Guías de Estilo (6.1) y la Arquitectura de Información formal (6.2).<br>Elaboré los wireframes de fidelidad media de la Landing Page en versiones Desktop y Mobile (6.3.1).<br>Desarrollé e implementé el código de la Landing Page responsiva con accesibilidad y SEO.<br><br> **TB2 — 13 y 14/11/2026**<br>Documenté la configuración del software y el diagrama de despliegue. Registré los resultados y límites de las pruebas del Sprint 1, las capturas de ejecución local de la landing y la app, y las de Swagger/OpenAPI. Elaboré la ficha de validación VAL-01 y adjunté su evidencia gráfica. <br><br> **Bueno Perales, Mathias Eduardo**<br>**TB1**<br>Redacté el diseño de entrevistas (guías, criterios de reclutamiento, hipótesis a contrastar).<br>Documenté el registro de las 6 entrevistas con sus fichas individuales.<br>Elaboré el análisis de entrevistas con la tabla de hallazgos y la síntesis.<br>**TP**<br>Elaboré los mock-ups de la Landing Page (6.3.2), documentando las decisiones de diseño visual con coherencia respecto a las guías de estilo definidas en 6.1. Diseñé y documenté los wireframes de la aplicación (6.4.1) con las principales vistas por rol, y los wireflow diagrams (6.4.2) con los flujos de usuario y sus condiciones de navegación, manteniendo trazabilidad con las User Stories del Capítulo III.<br>**TB2**<br>Documenté el Sprint Planning 1 (7.2.1.1) con los objetivos, la capacidad del equipo y las historias comprometidas.Elaboré el Sprint Backlog 1 (7.2.1.2) con la trazabilidad entre las User Stories y las tareas de implementación. Registré la Development Evidence for Sprint Review (7.2.1.3) con los commits, ramas y funcionalidades desarrolladas durante el sprint.Documenté la entrevista de validación con su registro formal, incluyendo el perfil del entrevistado, los hallazgos obtenidos y su relación con las hipótesis Lean UX planteadas en el Capítulo I.<br><br>**Aliaga Aguirre, Ethan Matias**<br>**TB1**<br>Redacté y organicé la estructura de capítulos y títulos del informe.<br>Incorporé mi perfil y fotografía al Startup Profile (1.1.2).<br>Elaboré los diagramas C4 coherentes con los drivers D-01..D-22 y restricciones C-01..C-07.<br>Redacté la documentación del ADD con sus escenarios de atributos de calidad.<br>Armé la tabla inicial del Student Outcome y apliqué correcciones de control de versiones con conventional commits y GitFlow.<br>Redacté con precisión técnica sin perder claridad.<br>**TP1**<br>Documenté el diseño táctico del Capítulo V con sus capas, componentes y reglas por contexto.<br>Elaboré los diagramas de clases, los endpoints y el modelo de datos de cada bounded context.<br>Organicé la trazabilidad entre historias, decisiones y arquitectura en todo el informe.<br>Apliqué correcciones de forma, estilo y versionado para dejar el documento consistente. <br> **TB2** <br> Documenté los servicios desarrollados y sus respectivas evidencias para la revisión del Sprint 1, organizando la información necesaria para comprender su funcionamiento. Elaboré la documentación de las evidencias de despliegue del software, registrando los aspectos relevantes de su configuración y puesta en funcionamiento. Asimismo, diseñé y documenté las entrevistas de validación , estructurando las preguntas y los criterios de evaluación en función de los objetivos e hipótesis planteados para el proyecto. <br> **Paredes Santos Fabrizio**<br>**TB1**<br>Comuniqué de manera clara y objetiva los resultados del análisis de la startup, la solución, el proceso Lean UX y el Impact Mapping, facilitando la comprensión y alineación del equipo respecto al enfoque y alcance de la solución.<br>**TB2**<br>Documenté la gestión de configuración del software en el Capítulo 7.1, describiendo el entorno de desarrollo, el control de código fuente, las convenciones de estilo y la configuración de despliegue. Además, realicé correcciones transversales en el informe para mejorar la coherencia, claridad y uniformidad de sus contenidos.<br>**Rodríguez Macedo, Sebastián**<br>**TB1**<br>Organicé la información obtenida durante la investigación en documentos y modelos claros y estructurados, facilitando la comprensión de las necesidades de los usuarios, las responsabilidades de cada contexto y las relaciones existentes dentro de la arquitectura del sistema.<br>**TP1**<br>Contribuí a la revisión de la documentación del diseño de la aplicación, verificando la coherencia entre las pantallas, los flujos de navegación y los requisitos del proyecto. Organicé las observaciones y apoyé los ajustes de redacción y presentación para comunicar con claridad el funcionamiento de la solución en esta entrega.<br>**TB2**<br>Documenté los tres flujos del prototipo interactivo con sus recorridos y capturas de evidencia. Registré la entrevista de validación VAL-03 con el perfil del participante, consentimiento, observaciones y hallazgos. Apliqué correcciones de errores y ajustes de formato para mejorar la claridad y coherencia del informe en esta entrega. | **TB1**<br>Por escrito, el equipo produjo en el TB1 un informe coherente de punta a punta (Capítulos I–IV) con trazabilidad verificable: la problemática con 5W+2H alimenta las hipótesis Lean UX H1–H4, estas alimentan las épicas e historias de usuario, y estas a su vez los drivers D-01..D-22, las decisiones de diseño y las vistas C4. Cada capítulo combina narrativa accesible con artefactos técnicos rigurosos (tablas de escenarios QA, R1–R16 del context mapping, diagramas mermaid + capturas de Miro/Structurizr), y los commits con conventional commits bajo GitFlow evidencian la autoría de cada aporte. Concluimos que el equipo comunica por escrito con objetividad y rigor ante audiencias de distintas especialidades, quedando como mejora uniformar el tono entre capítulos y completar las evidencias de entrevistas reales antes del siguiente hito.<br><br>**TP1**<br>En el TP1, el equipo documentó formalmente el diseño táctico, la arquitectura de información, los wireframes/mock-ups y la implementación de la Landing Page, manteniendo trazabilidad rigurosa y claridad técnica en todo el informe.<br><br>**TB2**<br>En el TB2, el informe articuló los artefactos de experiencia de usuario, la configuración de gestión del software, la planificación y evidencias del Sprint 1, la documentación de servicios y las entrevistas de validación. La relación entre historias de usuario, tareas y evidencias aporta trazabilidad al avance y permite distinguir los resultados verificados de las actividades aún pendientes. Se concluye que la documentación comunica con claridad el estado del proyecto y sus límites, aunque debe completarse la evidencia de despliegue y colaboración del sprint.|
 
 <br>
 
@@ -982,8 +984,6 @@ El Product Backlog prioriza valor de negocio y aprendizaje del producto. Por esa
 
 
 
-- **URL pública:** `[Pendiente de incorporar el enlace público del Product Backlog]`
-- **Captura:** `[Pendiente de incorporar la captura del Product Backlog publicado]`
 
 # **Capítulo IV: Strategic-Level Software Design.**
 
@@ -1397,7 +1397,7 @@ Fig. 4.2.2 – Candidate Context Discovery trazado sobre el Big Picture (Miro). 
 **10. Verification (OTP)**
 
 <p align="center">
-  <img src="./assets/ -candidate-discovery.png" alt="  Candidate Context Discovery" width="700"/>
+  <img src="./assets/otp-candidate-discovery.png" alt="Verification (OTP) Candidate Context Discovery" width="700"/>
 </p>
 
 - **Límite:** Agregado `VerificationChallenge` por (persona, propósito); prueba posesión de canal, excluye identidad física y autorización de voto.

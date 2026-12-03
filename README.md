@@ -261,15 +261,15 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
       - [7.2.1.6. Services Documentation Evidence for Sprint Review.](#7216-services-documentation-evidence-for-sprint-review)
       - [7.2.1.7. Software Deployment Evidence for Sprint Review.](#7217-software-deployment-evidence-for-sprint-review)
       - [7.2.1.8. Team Collaboration Insights during Sprint.](#7218-team-collaboration-insights-during-sprint)
-    - [7.2.X. Sprint n](#72x-sprint-n)
-      - [7.2.X.1. Sprint Planning n.](#72x1-sprint-planning-n)
-      - [7.2.X.2. Sprint Backlog n.](#72x2-sprint-backlog-n)
-      - [7.2.X.3. Development Evidence for Sprint Review.](#72x3-development-evidence-for-sprint-review)
-      - [7.2.X.4. Testing Suite Evidence for Sprint Review.](#72x4-testing-suite-evidence-for-sprint-review)
-      - [7.2.X.5. Execution Evidence for Sprint Review.](#72x5-execution-evidence-for-sprint-review)
-      - [7.2.X.6. Services Documentation Evidence for Sprint Review.](#72x6-services-documentation-evidence-for-sprint-review)
-      - [7.2.X.7. Software Deployment Evidence for Sprint Review.](#72x7-software-deployment-evidence-for-sprint-review)
-      - [7.2.X.8. Team Collaboration Insights during Sprint.](#72x8-team-collaboration-insights-during-sprint)
+    - [7.2.2. Sprint 2](#722-sprint-2)
+      - [7.2.2.1. Sprint Planning 2.](#7221-sprint-planning-2)
+      - [7.2.2.2. Sprint Backlog 2.](#7222-sprint-backlog-2)
+      - [7.2.2.3. Development Evidence for Sprint Review.](#7223-development-evidence-for-sprint-review)
+      - [7.2.2.4. Testing Suite Evidence for Sprint Review.](#7224-testing-suite-evidence-for-sprint-review)
+      - [7.2.2.5. Execution Evidence for Sprint Review.](#7225-execution-evidence-for-sprint-review)
+      - [7.2.2.6. Services Documentation Evidence for Sprint Review.](#7226-services-documentation-evidence-for-sprint-review)
+      - [7.2.2.7. Software Deployment Evidence for Sprint Review.](#7227-software-deployment-evidence-for-sprint-review)
+      - [7.2.2.8. Team Collaboration Insights during Sprint.](#7228-team-collaboration-insights-during-sprint)
   - [7.3. Validation Interviews.](#73-validation-interviews)
     - [7.3.1. Diseño de Entrevistas.](#731-diseño-de-entrevistas)
     - [7.3.2. Registro de Entrevistas.](#732-registro-de-entrevistas)
@@ -5700,22 +5700,23 @@ Las siguientes capturas del Swagger local muestran los grupos de operaciones doc
 
 ### **7.2.2. Sprint 2**
 
+El periodo de referencia del Sprint 2 es del **16/11/2026 al 03/12/2026** (UTC−05:00). Empieza el lunes siguiente a la entrega TB2 del 14/11 y abarca los cambios publicados hasta el corte del informe.
+
 #### **7.2.2.1. Sprint Planning 2.**
 
-A continuación se encuentra el sprint planning orientado a nuestro segundo sprint. En esta sección, vamos a explicar la reunión acorde al sprint realizado, detallando lo que se planeó, acordó y revisó en la reunión.
-
-| Sprint \# | Sprint 2 |  |
-|---|---|---|
-| **Sprint Planning Background:** | Nos reunimos con el equipo para comprometer el segundo incremento del producto, tomando como base el feedback de las entrevistas de validación VAL-01, VAL-02 y VAL-03 del Sprint 1 y el estado del Product Backlog. Se revisaron las historias pendientes priorizadas por valor de negocio y la capacidad del equipo para el sprint. |  |
-| Date | 2026-29-11 |  |
-| Time | 19:00 PM |  |
-| Location | Reunión virtual por Discord |  |
-| Prepared By | Aliaga Aguirre, Ethan Matias Eduardo |  |
-| Attendees | Aliaga Aguirre, Ethan Matias / Bueno Perales, Mathias Eduardo / Paredes Santos, Fabrizio Alberto / Ríos Pacheco, Héctor Javier / Rodriguez Macedo, Sebastian |  |
-| Sprint 1 Review Summary | En el Sprint 1 se completaron US-01 a US-08 (38 Story Points): la landing page bilingüe con propuesta de valor, funcionamiento y formulario de contacto quedó desplegada; el backend implementó registro, verificación OTP, sesión, recuperación de credenciales y registro/activación de comunidad con política. Las pruebas BDD aprobaron 20 escenarios y 80 pasos. Las entrevistas de validación identificaron oportunidades de mejora en la visibilidad del temporizador OTP, el indicador de intentos y la guía post-verificación hacia el padrón. |
-| Sprint 1 Retrospective Summary | El equipo mantuvo GitFlow + Conventional Commits + feature branches + rebase antes de merge a main. Se identificó como mejora coordinar con mayor anticipación la integración entre frontend y backend, ya que algunos adaptadores del frontend aún no enviaban contraseña al backend al cierre del sprint. Para el Sprint 2 se acuerda validar los contratos de API antes de iniciar el desarrollo de pantallas. |
-| **Sprint Goal & User Stories** |  |
-| Sprint 2 Goal | **Nuestro enfoque está en** implementar las funcionalidades centrales de VotoChain: gestión completa de comunidades y membresías, consentimiento y cumplimiento normativo, verificación biométrica de identidad, votación verificable con registro en blockchain, custodia de wallets, relay de transacciones y notificaciones. **Creemos que esto ofrece** el flujo completo de una asamblea verificable, desde que un propietario se incorpora al padrón hasta que su voto queda confirmado on-chain y auditable. **Esto se confirmará cuando** el flujo enrollment → autorización → voto → confirmación on-chain sea demostrable en video, los endpoints de Membership, Voting, Wallet, Relay y Notifications respondan en Swagger, y las pruebas BDD del Sprint 2 aprueben sin fallos. |
+| Sprint \# | Sprint 2 |
+| :---- | :---- |
+| **Sprint Planning Background:** | El equipo revisó los resultados del Sprint 1, las entrevistas VAL-01 a VAL-03 y las historias del Product Backlog. El segundo incremento amplía la gestión de comunidades y membresías, la privacidad, la verificación de identidad y la votación. |
+| Date | 16/11/2026 |
+| Time | 20:00 (hora de Lima) |
+| Location | Reunión virtual por Discord. |
+| Prepared By | Sebastián Rodríguez Macedo. |
+| Attendees (to planning meeting) | Ethan Aliaga Aguirre, Mathias Bueno Perales, Fabrizio Paredes Santos, Héctor Ríos Pacheco y Sebastián Rodríguez Macedo. |
+| Sprint 1 Review Summary | Se revisaron el acceso, la verificación OTP y el registro y la activación de comunidades. El informe del Sprint 1 registra 20 escenarios y 80 pasos aprobados en Cucumber. Las entrevistas identificaron mejoras en el temporizador, los intentos de OTP y la orientación posterior a la verificación. |
+| Sprint 1 Retrospective Summary | El equipo mantuvo GitFlow, Conventional Commits y ramas de funcionalidades. Para el Sprint 2 acordó revisar los contratos de API al integrar las pantallas y registrar el commit y el resultado de las pruebas. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | Ampliar la configuración inicial del Sprint 1 con la gestión de comunidades y membresías, privacidad, identidad, propuestas y voto verificable. El alcance comprende US-09 a US-28 y TS-01 a TS-04 según el Sprint Backlog 2. |
+| Sum of Story Points | 109 Story Points de historias de usuario y 29 de historias técnicas, según el Product Backlog. |
 
 #### **7.2.2.2. Sprint Backlog 2.**
 
@@ -5724,10 +5725,10 @@ Para este segundo Sprint, nuestro objetivo principal es desarrollar **las funcio
 *Figura* <br>
 *Sprint 2 de VotoChain*
 <p align="center">
-  <img src="assets/evidencia_sprint_backlog_2.png" alt="PB" width="850">
+  <img src="assets/evidencia_sprint_backlog_2.png" alt="Tablero de Trello del Sprint 2" width="850">
 </p>
 
-Sprint Backlog 2 en Trello: https://trello.com/invite/b/6af8a081a686e39249e92fe5/ATTI2eaa94e361ed9fc3d5a592ca5143e41830ED0562/votochain-sprint-backlog-1 
+[Tablero de Trello con las listas del Sprint 1 y del Sprint 2](https://trello.com/invite/b/6af8a081a686e39249e92fe5/ATTI2eaa94e361ed9fc3d5a592ca5143e41830ED0562/votochain-sprint-backlog-1)
 
 
 | Sprint # | Sprint 2 |  |  |  |  |  |  |
@@ -5781,14 +5782,66 @@ Sprint Backlog 2 en Trello: https://trello.com/invite/b/6af8a081a686e39249e92fe5
 | TS-04 | Publicar APIs RESTful consistentes | T61 | Implementar filtro global de errores uniformes y soporte de idempotency key | Crear el filtro de excepciones global en la capa compartida: mapear errores de dominio a códigos HTTP uniformes, incluir trazabilidad y procesar idempotency keys para operaciones repetidas. | 5 | Aliaga Aguirre, Ethan | To-do |
 |  |  | T62 | Implementar soporte de operaciones asíncronas con ID consultable | Crear el patrón de respuesta 202 con referencia consultable para comandos asincrónicos como entrega blockchain y despacho de notificaciones. | 4 | Aliaga Aguirre, Ethan | To-do |
 
+La tabla registra 46 tareas y 172 horas estimadas. La captura muestra 24 tarjetas en Done a nivel de historia. Las tareas conservan el estado To-do de la tabla publicada.
 
 #### **7.2.2.3. Development Evidence for Sprint Review.**
 
+Los siguientes commits corresponden al periodo de revisión. Sus cambios se compararon con el alcance del Sprint 1, centrado en la landing, acceso, OTP y configuración inicial de comunidades. Las fechas se expresan en UTC−05:00.
+
+| Repository | Branch examinada | Commit Id | Commit | Message Body | Committed on (Date) |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| [votochain-web-landing](https://github.com/Morocoders-Arq-9056/votochain-web-landing) | main | [db13ae3](https://github.com/Morocoders-Arq-9056/votochain-web-landing/commit/db13ae364cb0abe2369e7290a3b06f59b06da913) | `feat(landing): embed about-the-product video` | Sin cuerpo. El código incluye el video del producto mediante iframe y enlace a YouTube; el video del equipo conserva el estado «Próximamente». | 02/12/2026 |
+| [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend) | main | [cc03987](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/cc0398798af6e1953bd54e21aabb79507f342c1f) | `add some fixes for standing-update` | Sin cuerpo. El diff diferencia nombres de esquemas Swagger, incorpora configuración de host y manejo de puerto ocupado, corrige el ABI de lectura del ledger y agrega pruebas de codificación/decodificación. | 03/12/2026 |
+| [votochain-web-frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend) | main / develop | [ac330f0](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/ac330f074ff3e854a78017b6a14553f3692de3f5) | `add base mock` | El diff incorpora pantallas y adaptadores HTTP para padrón, propuestas, consentimientos y supresión, además de mejoras en acceso, OTP, examen documental y recibo. | 03/12/2026 |
+
+| Área | Avance respecto al Sprint 1 |
+|---|---|
+| Acceso, US-04–US-07 | Cambio de correo desde la cuenta, tratamiento de cuentas pendientes en login, temporizador de reenvío y mejoras en el ingreso del OTP. |
+| Membresías, US-12–US-15 | Alta y detalle de membresía, asignación de unidad y rol, y cambios de estado. Con `USE_MOCK_API=false`, el padrón selecciona el adaptador HTTP. |
+| Permisos e identidad, US-16–US-17 y US-19 | Consentimiento por alcance, solicitud y seguimiento de supresión y consulta y reintento de examen documental. |
+| Propuestas y comprobante, US-22–US-23 y US-26 | Listado, borrador, detalle y apertura de propuestas, además de actualización del recibo y enlace configurable al explorador. |
+| API y blockchain, TS-02 y TS-04 | Nombres de esquemas OpenAPI diferenciados, ajustes de arranque y corrección de la decodificación de lecturas del contrato en Polygon Amoy. |
+| Landing | Publicación del video About-the-Product en la sección de recursos. |
+
+El frontend previo era `90a1d22`. En el backend, `main` en `cc03987` contiene las correcciones de diciembre y `develop` en `b7d625b` contiene las features y los Steps de Cucumber incorporados en noviembre.
+
 #### **7.2.2.4. Testing Suite Evidence for Sprint Review.**
+
+Se ejecutaron dos archivos de backend en `cc03987` y seis de frontend en `ac330f0` con Vitest. Las pruebas comprueban reglas locales y contratos con respuestas simuladas.
+
+| Tipo / referencia funcional | Archivo o recurso verificable | Alcance de la evidencia disponible | Resultado para Sprint 2 |
+|---|---|---|---|
+| Backend / ABI, TS-02 | `ledger-abi.spec.ts` | Construcción de la interfaz y codificación/decodificación de lecturas y escritura. | **4 aprobadas**. |
+| Backend / conteo, US-27 | `vote-confirmed-only-tally.spec.ts` | Exclusión de estados pendientes y conteo de confirmados con objetos locales. | **2 aprobadas**. |
+| Frontend / activación y padrón, US-05 y US-12–US-15 | `activation-status.test.ts`, `member-actions.test.ts` y `membership.client.test.ts` | Estado de activación, transiciones de membresía y contrato del padrón usando respuestas simuladas. | **23 aprobadas**. |
+| Frontend / propuestas y privacidad, US-16–US-17 y US-22–US-23 | `proposal.client.test.ts`, `consent.client.test.ts` y `erasure.client.test.ts` | Contratos HTTP simulados de propuestas, consentimiento y supresión. | **19 aprobadas**. |
+
+El frontend aprobó **42 pruebas en 6 archivos (7,21 s)** y el backend aprobó **6 pruebas en 2 archivos (1,42 s)**. Los comandos, versiones y resultados por caso se conservan en el [registro de Vitest](assets/sprint-02-vitest.txt).
 
 #### **7.2.2.5. Execution Evidence for Sprint Review.**
 
 #### **7.2.2.6. Services Documentation Evidence for Sprint Review.**
+
+La configuración OpenAPI continúa en `src/shared/infrastructure/documentation/openapi/configuration/swagger.setup.ts`, con ruta predeterminada `api/docs`. En `main`, el commit `cc03987` diferencia los nombres de esquemas de estado de IAM y Community y los recursos de entrega de Notifications y Relay mediante `@ApiSchema`. El diff confirma esos cambios en el código fuente.
+
+La tabla reúne los métodos, parámetros y códigos HTTP declarados en los controladores bajo el prefijo `/api/v1`.
+
+| Referencia funcional | Método y sintaxis de llamada | Parámetros / cuerpo | Respuesta declarada y significado |
+|---|---|---|---|
+| US-12 | `POST /api/v1/memberships` | Consultar `RegisterMembershipResource` en Swagger y usar persona y comunidad existentes. | `201`, recurso de membresía y `Location`. |
+| US-12 | `POST /api/v1/memberships/{id}/activate` | Identificador de membresía solicitada; sin cuerpo. | `200`, membresía actualizada; documenta `404` y `409`. |
+| US-15 | `GET /api/v1/memberships?communityId={id}` | Query de comunidad. | `200`, padrón de membresías activas según el controlador. |
+| US-15 | `POST /api/v1/memberships/judge-eligibility` | `{"personId":"per-…","communityId":"com-…"}` | `200`, resultado de elegibilidad. |
+| US-22 | `POST /api/v1/proposals` | `{"communityId":"com-…","options":["SI","NO"]}` | `201`, propuesta y `Location`. |
+| US-23 | `POST /api/v1/proposals/{id}/open` | Identificador de propuesta; sin cuerpo. | `200`, propuesta abierta cuando se cumplen las reglas. |
+| US-23 | `GET /api/v1/proposals?communityId={id}&status=OPEN` | Comunidad y filtro opcional de estado. | `200`, propuestas. |
+| US-24 | `POST /api/v1/authorizations` | `{"proposalId":"prop-…","personId":"per-…","voterAddress":"0x…"}`; `walletHint` es opcional. | `201`, recurso de autorización; el recurso contiene el resultado de autorización. |
+| US-25 | `POST /api/v1/votes` | Cabecera `Idempotency-Key`; cuerpo `{"authorizationId":"auth-…","choice":"SI"}`. | `201`, recibo del voto y `Location`; la clave identifica la solicitud de forma idempotente. |
+| US-26 | `GET /api/v1/votes/receipt?proposal={id}&voter={address}` | Propuesta y dirección pública del votante. | `200`, recibo; `404` documentado para voto inexistente. |
+| US-27 | `POST /api/v1/proposals/{id}/close` y `POST /api/v1/proposals/{id}/tally` | Identificador de propuesta; operaciones separadas, sin cuerpo. | `200`, propuesta actualizada tras cierre y cómputo, respectivamente. |
+| US-27–US-28 | `GET /api/v1/proposals/{id}/tally` | Identificador de propuesta contabilizada. | `200`, resultado del conteo; `404` documentado para propuesta/conteo inexistente. |
+| US-16 | `POST /api/v1/consents`, `POST /api/v1/consents/{scope}/revoke` y `GET /api/v1/consents/state` | Persona y alcance de prueba. La consulta filtra por `personId` y `scope`. | `201` para otorgar y `200` para revocar o consultar el estado. |
+| US-17 | `POST /api/v1/erasure-requests` y `GET /api/v1/erasure-requests/standing` | Persona de prueba. La consulta filtra por `personId`. | `202` con identificador de solicitud y `200` con estado y confirmaciones. |
 
 #### **7.2.2.7. Software Deployment Evidence for Sprint Review.**
 

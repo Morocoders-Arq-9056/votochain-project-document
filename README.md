@@ -2509,7 +2509,7 @@ Este capítulo distingue deliberadamente entre lo **implementado** y lo **proyec
 
 Las directrices de estilo conforman la especificación inicial del **VotoChain Design System (VDS)**. Su propósito es centralizar tokens, tipografías, iconografía, componentes, patrones de interacción y criterios editoriales para la Landing Page y la aplicación web responsive prevista en Next.js. Los tokens se mantendrán independientes de una librería concreta; si durante la implementación se adoptan Tailwind CSS, Radix UI u otras herramientas, estas deberán mapearse al VDS y no convertirse por sí mismas en la fuente de verdad.
 
-La meta de accesibilidad es **[WCAG 2.2 nivel AA](https://www.w3.org/TR/WCAG22/)**. “Accesible” no se utilizará como una garantía previa: el cumplimiento se verificará con revisión de contraste, navegación por teclado, lectores de pantalla, zoom al 200 %, reflow a 320 CSS px y pruebas con usuarios. Los assets definitivos —logotipo, íconos, archivos de fuentes y componentes— deberán versionarse junto con el frontend cuando este sea creado.
+La meta de accesibilidad es **WCAG 2.2 nivel AA — https://www.w3.org/TR/WCAG22/**. “Accesible” no se utilizará como una garantía previa: el cumplimiento se verificará con revisión de contraste, navegación por teclado, lectores de pantalla, zoom al 200 %, reflow a 320 CSS px y pruebas con usuarios. Los assets definitivos —logotipo, íconos, archivos de fuentes y componentes— deberán versionarse junto con el frontend cuando este sea creado.
 
 ---
 
@@ -2864,7 +2864,7 @@ La estrategia SEO se aplica únicamente al contenido público. El portal autenti
 | `twitter:card` | `summary_large_image` | `summary_large_image` | `summary_large_image` | `summary_large_image` |
 | `canonical URL` | `{baseUrl}/` | `{baseUrl}/seguridad` | `{baseUrl}/precios` | `{baseUrl}/demo` |
 
-*`meta keywords` se conserva por completitud de la rúbrica y compatibilidad con otros consumidores; [Google indica que no lo utiliza para indexación ni ranking](https://developers.google.com/search/docs/crawling-indexing/special-tags). Cada página deberá incluir además `charset="utf-8"`, `viewport`, `lang="es-PE"`, `og:type="website"`, `og:url`, `og:locale="es_PE"`, `og:image:alt` y datos estructurados JSON-LD verificables. No se publicarán testimonios, precios, certificaciones ni afirmaciones legales que no cuenten con evidencia vigente.
+*`meta keywords` se conserva por completitud de la rúbrica y compatibilidad con otros consumidores; Google indica que no lo utiliza para indexación ni ranking — https://developers.google.com/search/docs/crawling-indexing/special-tags. Cada página deberá incluir además `charset="utf-8"`, `viewport`, `lang="es-PE"`, `og:type="website"`, `og:url`, `og:locale="es_PE"`, `og:image:alt` y datos estructurados JSON-LD verificables. No se publicarán testimonios, precios, certificaciones ni afirmaciones legales que no cuenten con evidencia vigente.
 
 #### **2. SEO Tags y Directivas para Web Applications (Portal Autenticado y Auditoría)**
 
@@ -2884,7 +2884,7 @@ La estrategia SEO se aplica únicamente al contenido público. El portal autenti
 
 #### **3. Delimitación de ASO (App Store Optimization)**
 
-**No aplica al alcance de VotoChain.** La arquitectura tecnológica aprobada en el Capítulo IV y ratificada en el presente capítulo define de forma estricta que la solución se compone exclusivamente de una **Landing Page estática** y una **única Aplicación Web desarrollada en Next.js** (optimizada mediante diseño web adaptativo para computadoras de escritorio, tabletas y smartphones). 
+**No aplica al alcance de VotoChain.** La arquitectura tecnológica aprobada en el Capítulo IV y ratificada en el presente capítulo define que la solución se compone exclusivamente de una **Landing Page estática** y una **única aplicación web desarrollada en Next.js**, con diseño adaptable a computadoras, tabletas y smartphones.
 
 Al no existir en el alcance ninguna aplicación móvil nativa (Android o iOS) ni publicación en tiendas digitales como Google Play Store o Apple App Store, las técnicas de optimización de tiendas de aplicaciones (ASO), tales como fichas de producto, categorías de tienda, keywords de tienda y clasificaciones de edad de app store no forman parte de los entregables del sistema. Todo el posicionamiento y descubrimiento digital de VotoChain se gestiona de manera centralizada a través de las directivas SEO y Meta Tags detalladas en las subsecciones 1 y 2.
 
@@ -3266,7 +3266,7 @@ Formulario de captación con campos de validación, consentimiento según la Ley
 
 ### **6.4.1. Applications Wireframes.**
 
-Los wireframes de la aplicación representan la estructura y disposición de los elementos de interfaz en fidelidad media, sin color ni estilo visual definitivo. Su propósito es validar la jerarquía de información, la navegación y la lógica de cada pantalla antes de aplicar el sistema de diseño. 
+Los wireframes de la aplicación representan la estructura y disposición de los elementos de interfaz en fidelidad media, sin color ni estilo visual definitivo. Su propósito es validar la jerarquía de información, la navegación y la lógica de cada pantalla antes de aplicar el sistema de diseño.
 
 
 #### **Vistas principales por rol**
@@ -3352,7 +3352,7 @@ Esquemas del flujo de captura del documento de identidad: pantalla de instrucci�
 Esquemas del flujo de liveness facial: pantalla de instrucción de posicionamiento, pantalla de captura activa con indicador de progreso y pantalla de resultado con estado de prueba superada o fallida.
 
 <p align="center">
-  <img src="./assets//wireframes_prueba_vida.png" alt="Prueba de vida - PruebaDeVidaWireframes.png" width="320"/>
+  <img src="./assets/wireframes_prueba_vida.png" alt="Wireframe de prueba de vida" width="320"/>
 </p>
 
 ##### **Referencia biométrica**
@@ -3698,9 +3698,7 @@ Los wireflow diagrams combinan las pantallas de la aplicación con las transicio
 
 Cubre el flujo completo de creación de cuenta de un nuevo usuario: ingreso de datos personales, verificación de correo electrónico mediante   y activación de la cuenta. El usuario parte de la pantalla de bienvenida y concluye en el dashboard principal tras confirmar su identidad inicial.
 
-<a href="./assets/application_wireflows/wireflows_1.png">
   <img src="./assets/application_wireflows/wireflows_1.png" width="1200">
-</a>
 
 ---
 
@@ -3708,9 +3706,7 @@ Cubre el flujo completo de creación de cuenta de un nuevo usuario: ingreso de d
 
 Documenta las rutas de autenticación: inicio de sesión con credenciales, validación del segundo factor mediante   y el flujo alternativo de recuperación de contraseña. Incluye los estados de error por credenciales incorrectas y por   vencido.
 
-<a href="./assets/application_wireflows/wireflows_2.png">
   <img src="./assets/application_wireflows/wireflows_2.png" width="1200">
-</a>
 
 ---
 
@@ -3718,9 +3714,7 @@ Documenta las rutas de autenticación: inicio de sesión con credenciales, valid
 
 Muestra las pantallas de configuración personal: edición de datos de perfil, cambio de contraseña, gestión de dispositivos de confianza y cierre de sesión. Cada acción sensible requiere confirmación mediante   antes de aplicarse.
 
-<a href="./assets/application_wireflows/wireflows_3.png">
   <img src="./assets/application_wireflows/wireflows_3.png" width="1200">
-</a>
 
 ---
 
@@ -3730,9 +3724,7 @@ Muestra las pantallas de configuración personal: edición de datos de perfil, c
 - User Persona: Administrador del sistema (Segmento 1)
 Desde el panel de administración el administrador accede a la lista de usuarios → selecciona un usuario para ver su detalle. Al pulsar "Asignar rol" → se muestra el selector de roles; al confirmar → se muestra pantalla de confirmación y, al aceptar, el rol queda actualizado. Al pulsar "Suspender cuenta" → se solicita el motivo; al confirmar → el usuario queda suspendido y se le notifica. Al pulsar "Rehabilitar" sobre una cuenta suspendida → se muestra confirmación y, al aceptar, el acceso queda restaurado.
 
-<a href="./assets/application_wireflows/wireflows_4.png">
   <img src="./assets/application_wireflows/wireflows_4.png" width="1200">
-</a>
 
 ---
 
@@ -3742,9 +3734,7 @@ Desde el panel de administración el administrador accede a la lista de usuarios
 - User Persona: Propietario votante (Segmento 2) — Journey J1
 El usuario accede al flujo de verificación → se muestra la pantalla de consentimiento biométrico. Al aceptar → se solicita la captura del DNI; al fotografiarlo → el OCR extrae los datos y muestra la vista de confirmación. Si el documento es ilegible o está vencido → se muestra el error con indicaciones para corregirlo. Al confirmar los datos extraídos → se inicia la prueba de vida facial; al completarla con resultado MATCH → se registra la referencia biométrica y se muestra la confirmación de enrolamiento exitoso.
 
-<a href="./assets/application_wireflows/wireflows_5.png">
   <img src="./assets/application_wireflows/wireflows_5.png" width="1200">
-</a>
 
 ---
 
@@ -3754,9 +3744,7 @@ El usuario accede al flujo de verificación → se muestra la pantalla de consen
 - User Persona: Propietario votante (Segmento 2)
 El usuario accede a "Mi verificación" → se muestra el estado actual de su referencia biométrica. Si la ventana de frescura ha vencido → se muestra el aviso de sesión biométrica expirada con opción de renovar. Al pulsar "Iniciar prueba de vida" → se activa la cámara y se ejecuta el liveness check. Si la prueba falla → se muestra el error con opción de reintentar. Al completarla exitosamente → se actualiza el estado a verificado y se habilita la continuación hacia la autorización de voto.
 
-<a href="./assets/application_wireflows/wireflows_6.png">
   <img src="./assets/application_wireflows/wireflows_6.png" width="1200">
-</a>
 
 ---
 
@@ -3766,9 +3754,7 @@ El usuario accede a "Mi verificación" → se muestra el estado actual de su ref
 - User Persona: Administrador de comunidad (Segmento 1) — Journey J2
 El administrador pulsa "Nueva comunidad" → se muestra el formulario de datos del edificio o cooperativa. Al completarlo y confirmar → se navega a la configuración de política de quórum. Al guardar la política → se muestra la pantalla de designación de co-administradores. Al confirmar → la comunidad queda activa. Desde el panel de la comunidad el administrador pulsa "Nueva propuesta" → ingresa título, descripción y opciones de voto. Al pulsar "Abrir votación" → se muestra la confirmación con las reglas congeladas y, al aceptar, la propuesta queda abierta y visible para los miembros habilitados.
 
-<a href="./assets/application_wireflows/wireflows_7.png">
   <img src="./assets/application_wireflows/wireflows_7.png" width="1200">
-</a>
 
 ---
 
@@ -3778,9 +3764,7 @@ El administrador pulsa "Nueva comunidad" → se muestra el formulario de datos d
 - User Persona: Administrador de comunidad (Segmento 1)
 Desde la ficha de comunidad el administrador accede a "Gestionar estado" → se muestran las transiciones disponibles según el estado actual. Al pulsar "Suspender" → se solicita el motivo; al confirmar → la comunidad pasa a suspendida y los miembros son notificados. Al pulsar "Reactivar" sobre una comunidad suspendida → se muestra confirmación y, al aceptar, vuelve a activa. Al pulsar "Archivar" → se solicita doble confirmación; al completarla → la comunidad queda archivada y solo disponible en modo consulta.
 
-<a href="./assets/application_wireflows/wireflows_8.png">
   <img src="./assets/application_wireflows/wireflows_8.png" width="1200">
-</a>
 
 ---
 
@@ -3790,9 +3774,7 @@ Desde la ficha de comunidad el administrador accede a "Gestionar estado" → se 
 - User Persona: Administrador de comunidad (Segmento 1)
 Desde la ficha de comunidad el administrador accede a "Política de votación" → se muestra la versión vigente con sus parámetros. Al pulsar "Editar" → se habilita el formulario; si hay parámetros inválidos → se resaltan con indicaciones de corrección. Al guardar → la nueva versión queda registrada y se aplica solo a futuras votaciones; las propuestas abiertas conservan la versión congelada. Al acceder a "Administradores" → se muestra la lista actual; al pulsar "Agregar" o "Retirar" → se confirma la acción y el cambio queda trazado.
 
-<a href="./assets/application_wireflows/wireflows_9.png">
   <img src="./assets/application_wireflows/wireflows_9.png" width="1200">
-</a>
 
 ---
 
@@ -3802,9 +3784,7 @@ Desde la ficha de comunidad el administrador accede a "Política de votación" �
 - User Persona: Administrador de comunidad (Segmento 1)
 Desde el panel de padrón el administrador visualiza las solicitudes pendientes → selecciona una para revisar los datos del solicitante. Al pulsar "Aprobar" → se solicita asignar unidad inmobiliaria y rol de voto; al confirmar → la membresía queda activa y el miembro es notificado. Al pulsar "Rechazar" → se solicita el motivo; al confirmar → el solicitante recibe la notificación de rechazo. Los miembros activos aparecen en el padrón y son considerados para el cálculo de quórum.
 
-<a href="./assets/application_wireflows/wireflows_10.png">
   <img src="./assets/application_wireflows/wireflows_10.png" width="1200">
-</a>
 
 ---
 
@@ -3814,9 +3794,7 @@ Desde el panel de padrón el administrador visualiza las solicitudes pendientes 
 - User Persona: Administrador de comunidad (Segmento 1)
 Desde el detalle de un miembro el administrador accede a "Gestionar membresía" → se muestran las acciones disponibles. Al pulsar "Marcar como moroso" → se solicita el motivo; al confirmar → el miembro pierde el derecho a voto y es notificado. Al pulsar "Levantar mora" → se muestra confirmación y, al aceptar, el derecho queda restaurado. Al pulsar "Suspender" → se solicita motivo y duración; al confirmar → la membresía queda suspendida. Al pulsar "Terminar membresía" → se solicita doble confirmación; al completarla → la relación queda terminada de forma definitiva.
 
-<a href="./assets/application_wireflows/wireflows_11.png">
   <img src="./assets/application_wireflows/wireflows_11.png" width="1200">
-</a>
 
 ---
 
@@ -3826,9 +3804,7 @@ Desde el detalle de un miembro el administrador accede a "Gestionar membresía" 
 - User Persona: Propietario votante (Segmento 2)
 El miembro accede al dashboard → se muestra el listado de sus comunidades con el estado de cada membresía. Al seleccionar una comunidad → se muestran las propuestas agrupadas por estado (abiertas, cerradas). Al pulsar una propuesta abierta → se muestra el detalle con las opciones de voto y el estado de su autorización. Al pulsar una propuesta cerrada → se muestra el resultado y la evidencia on-chain. Desde este panel el miembro puede también acceder a su verificación biométrica, privacidad o configuración de cuenta.
 
-<a href="./assets/application_wireflows/wireflows_12.png">
   <img src="./assets/application_wireflows/wireflows_12.png" width="1200">
-</a>
 
 ---
 
@@ -3838,9 +3814,7 @@ El miembro accede al dashboard → se muestra el listado de sus comunidades con 
 - User Persona: Propietario votante (Segmento 2) — Journey J3
 El miembro accede a una propuesta abierta → se verifica su elegibilidad y estado biométrico. Al obtener la autorización → se muestra la pantalla de selección de opción de voto. Al seleccionar una opción y pulsar "Confirmar" → se muestra la pantalla de revisión con la firma a aplicar. Al aceptar → el voto queda firmado y se envía al relay. Se muestra la pantalla de seguimiento con el estado del envío. Al recibir la confirmación on-chain → se muestra la constancia digital con el código único del voto confirmado.
 
-<a href="./assets/application_wireflows/wireflows_13.png">
   <img src="./assets/application_wireflows/wireflows_13.png" width="1200">
-</a>
 
 ---
 
@@ -3850,9 +3824,7 @@ El miembro accede a una propuesta abierta → se verifica su elegibilidad y esta
 - User Persona: Propietario votante (Segmento 2) — Journey J4
 El miembro intenta acceder a una propuesta abierta → si su membresía está en mora o suspendida, se muestra el mensaje de restricción con el motivo y el contacto del administrador. Si la propuesta ya cerró → se muestra el aviso de votación cerrada con acceso al resultado. Si la autorización está vencida → se muestra el error con opción de solicitar una nueva. Si el voto ya fue emitido → se muestra el aviso de voto duplicado y se redirige a la constancia existente.
 
-<a href="./assets/application_wireflows/wireflows_14.png">
   <img src="./assets/application_wireflows/wireflows_14.png" width="1200">
-</a>
 
 ---
 
@@ -3864,9 +3836,7 @@ Tras firmar el voto → se muestra la pantalla de seguimiento con estado "en col
 
 
 
-<a href="./assets/application_wireflows/wireflows_15.png">
   <img src="./assets/application_wireflows/wireflows_15.png" width="1200">
-</a>
 
 ---
 
@@ -3876,9 +3846,7 @@ Tras firmar el voto → se muestra la pantalla de seguimiento con estado "en col
 - User Persona: Administrador de comunidad (Segmento 1) y Propietario votante (Segmento 2)
 El administrador accede a la propuesta abierta y pulsa "Cerrar votación" → se muestra la confirmación con el estado actual de participación. Al confirmar → se ejecuta el escrutinio contando solo los votos con estado VoteConfirmedOnChain. Se muestra la pantalla de resultados con los conteos por opción, la participación total y la evaluación del quórum contra el snapshot congelado. Los miembros acceden al resultado desde el detalle de la propuesta → visualizan los mismos datos más el hash de transacción para verificación independiente con ecrecover().
 
-<a href="./assets/application_wireflows/wireflows_16.png">
   <img src="./assets/application_wireflows/wireflows_16.png" width="1200">
-</a>
 
 ---
 
@@ -3888,9 +3856,7 @@ El administrador accede a la propuesta abierta y pulsa "Cerrar votación" → se
 - User Persona: Administrador del sistema (Segmento 1)
 El administrador accede al historial de notificaciones → se muestra la lista con filtros por estado (entregada, fallida, duplicada, bloqueada). Al seleccionar un registro → se muestra el detalle con el destinatario, canal, fecha y resultado del envío. Al pulsar "Reintentar" sobre un envío fallido → se confirma la acción y se encola el reenvío. Si el destinatario no tiene consentimiento de contacto activo → la acción de reintento queda bloqueada y se muestra el motivo. Las notificaciones ya entregadas no permiten reenvío para evitar duplicados.
 
-<a href="./assets/application_wireflows/wireflows_17.png">
   <img src="./assets/application_wireflows/wireflows_17.png" width="1200">
-</a>
 
 ---
 
@@ -3900,9 +3866,7 @@ El administrador accede al historial de notificaciones → se muestra la lista c
 - User Persona: Propietario votante (Segmento 2)
 Al registrarse el usuario → se muestra el aviso de privacidad con las finalidades desglosadas (verificación de identidad, comunicaciones, auditoría). El usuario acepta o rechaza cada finalidad opcional de forma independiente → al confirmar, los consentimientos quedan registrados. Desde el perfil el usuario accede a "Privacidad" → se muestra el estado actual de cada consentimiento. Al modificar uno → se muestra la pantalla de confirmación indicando cómo afecta a las funciones que dependen de ese permiso. Al confirmar → el cambio queda registrado con fecha y hora.
 
-<a href="./assets/application_wireflows/wireflows_18.png">
   <img src="./assets/application_wireflows/wireflows_18.png" width="1200">
-</a>
 
 ---
 
@@ -3912,9 +3876,7 @@ Al registrarse el usuario → se muestra el aviso de privacidad con las finalida
 - User Persona: Propietario votante (Segmento 2) — Journey J5
 Desde "Privacidad" el usuario pulsa "Solicitar borrado de datos" → se muestra la pantalla explicando el alcance (datos de perfil, biométricos, constancias) y la conservación de registros de auditoría inmutables. Al pulsar "Continuar" → se solicita confirmación con contraseña. Al confirmar → la solicitud queda registrada y se muestra el estado inicial "en revisión". Desde el historial de solicitudes el usuario puede consultar el avance en cada etapa hasta recibir la notificación de resolución. Si ya existe una solicitud abierta → se bloquea la creación de una nueva y se redirige al seguimiento existente.
 
-<a href="./assets/application_wireflows/wireflows_19.png">
   <img src="./assets/application_wireflows/wireflows_19.png" width="1200">
-</a>
 
 ---
 
@@ -3924,14 +3886,28 @@ Desde "Privacidad" el usuario pulsa "Solicitar borrado de datos" → se muestra 
 - User Persona: Administrador de cumplimiento (Segmento 1)
 El administrador accede al panel de cumplimiento → se muestra el listado de solicitudes de borrado pendientes con su antigüedad. Al seleccionar una → se muestra el detalle con los datos afectados y los responsables de cada contexto. Al coordinar la atención con cada responsable → el estado avanza por etapas hasta "completada". Desde "Políticas de retención" el administrador visualiza las categorías de datos con su duración configurada → al editar una política, la nueva versión queda registrada con historial de cambios. Desde "Auditoría" puede exportar los registros de actividad y consultar el verificador público de constancias.
 
-<a href="./assets/application_wireflows/wireflows_20.png">
   <img src="./assets/application_wireflows/wireflows_20.png" width="1200">
-</a>
 
 
 ### **6.4.3. Applications Mock-ups.**
 
-Las siguientes vistas corresponden a los principales flujos de la aplicación, agrupados según la funcionalidad representada por el nombre de cada mock-up.
+Los mock-ups representan la aplicación web por rol y tarea. La arquitectura de información y los recorridos se definen en 6.2 y 6.4.4. Los componentes y estados visuales se describen en 6.1. Las decisiones siguientes explican el diseño; las imágenes por sí solas no acreditan conformidad de accesibilidad ni que cada interacción esté implementada.
+
+| Vistas | Arquitectura de información y tarea | Principios, inclusión y Design System |
+|---|---|---|
+| Registro e inicio de sesión | Separar creación de cuenta y acceso; agrupar credenciales y ayudas cerca de la acción principal. | Etiquetas visibles, mensajes próximos al campo y botón primario consistente. No comunicar error solo por color. |
+| Solicitar código, ingresar código y verificar correo | Separar solicitud, entrega y confirmación del OTP; distinguir correo verificado de elegibilidad. | Entradas, mensajes de estado y acciones secundarias comunes. La evaluación identificó mejoras en vigencia, intentos, reenvío y explicación del siguiente paso. |
+| Cuenta y seguridad | Reunir el estado de verificación y las acciones de seguridad de la cuenta en un único destino. | Jerarquía por secciones, estado textual y separación de acciones sensibles. |
+| Subir documento y resultado documental | Guiar de la carga al resultado sin confundir un envío con su aprobación. | Reutilizar alertas y tarjetas de estado; explicar requisitos y errores antes de solicitar una nueva carga. |
+| Prueba de vida, referencia biométrica y Mi verificación | Ubicar la cámara y la referencia dentro del recorrido de identidad; reservar una vista para el estado global. | Instrucciones breves y estados comprensibles. Comprobar permisos de cámara, accesibilidad de indicaciones y alternativas antes de aprobar el flujo. |
+| Registrar comunidad, ficha y administradores | Ordenar registro, política, nombramiento y activación alrededor de la ficha de comunidad. | Usar formularios, tarjetas de estado y confirmaciones; hacer visibles los requisitos antes de una transición. |
+| Usuarios, padrón, membresías y detalle de miembro | Diferenciar acceso global, pertenencia comunitaria y padrón habilitado; pasar del listado al detalle sin perder contexto. | Reutilizar filtros, tablas y etiquetas de estado; no depender solo del color y limitar la exposición de datos de identidad. |
+| Mis permisos y solicitar unirse | Distinguir permisos existentes de una solicitud aún no aprobada. | Mostrar actor, alcance y resultado con texto; acciones primarias y secundarias con jerarquía consistente. |
+| Propuestas, creación y detalle | Pasar del listado al contenido de la propuesta conservando su comunidad, estado y vigencia. | Usar títulos, tarjetas y etiquetas de estado consistentes; situar las acciones según el rol de quien consulta. |
+| Política, autorización y emisión de voto | Separar reglas aplicables, autorización personal, revisión de la opción y confirmación. | Prevenir errores mediante revisión explícita, texto sobre irreversibilidad y confirmación diferenciada de la acción inicial. |
+| Cierre, escrutinio y recibo | Diferenciar resultado colectivo, estado de procesamiento y comprobante individual. | Etiquetas textuales y bloques de evidencia reconocibles; no presentar como confirmado un registro en proceso. |
+| Notificaciones e historial | Separar avisos recientes del seguimiento histórico. | Organizar mensaje, estado y fecha de forma consistente; facilitar el reconocimiento de avisos sin depender de íconos. |
+| Borrado de datos | Diferenciar solicitud, confirmación y seguimiento; explicar límites de conservación. | Confirmación explícita para la acción sensible, lenguaje claro y estado visible en cada paso. |
 
 #### **Vistas principales por rol**
 
@@ -3943,6 +3919,8 @@ La vista presenta el formulario de registro de una nueva comunidad, con campos p
   <img src="./assets/RegisterAdministradorMockup.png" alt="Registro de comunidad para el fundador" width="320"/>
 </p>
 
+**Vista 001.** Formulario de alta de una comunidad y vista de los pasos posteriores de configuración, en tres tamaños de pantalla.
+
 ##### **Panel de la administradora de comunidad**
 
 El mock-up muestra el panel operativo de una comunidad, donde la administradora consulta el estado del padrón, el número de miembros activos y la distribución de propuestas por estado. También se visualiza una propuesta abierta con el avance de participación, el cuórum alcanzado y la regla congelada aplicable, reforzando la función de VotoChain como soporte para una gestión de asambleas trazable y verificable.
@@ -3950,6 +3928,8 @@ El mock-up muestra el panel operativo de una comunidad, donde la administradora 
 <p align="center">
   <img src="./assets/HomeAdministradorMockup.png" alt="Panel de la administradora de comunidad" width="320"/>
 </p>
+
+**Vista 002.** Panel de administración que resume padrón, propuestas y participación en una votación.
 
 ##### **Gestión de usuarios y accesos del administrador del sistema**
 
@@ -3959,6 +3939,8 @@ La interfaz corresponde al rol de administración global y permite buscar usuari
   <img src="./assets/HomeAdminMockup.png" alt="Gestión de usuarios y accesos del administrador del sistema" width="320"/>
 </p>
 
+**Vista 003.** Panel de administración global que separa la búsqueda de cuentas, las acciones de acceso y las notificaciones.
+
 ##### **Panel de inicio del miembro votante**
 
 La vista resume la experiencia del propietario o miembro de la comunidad: muestra su membresía activa, el acceso a las votaciones, el estado de su verificación de identidad, una propuesta abierta que requiere autorización y el último recibo de votación. Esta composición concentra los elementos necesarios para que el usuario participe en una asamblea manteniendo la relación entre elegibilidad, verificación biométrica y evidencia del voto.
@@ -3966,6 +3948,8 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
 <p align="center">
   <img src="./assets/HomeVotanteMockup.png" alt="Panel de inicio del miembro votante" width="320"/>
 </p>
+
+**Vista 004.** Inicio del votante con acceso a su comunidad, verificación, propuesta disponible y recibo.
 
 #### **Acceso, registro y seguridad**
 
@@ -3975,9 +3959,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/RegistroMockup1.png" alt="Registro - RegistroMockup1.png" width="320"/>
 </p>
 
+**Vista 005.** Formulario de creación de cuenta en móvil, tableta y escritorio.
+
 <p align="center">
   <img src="./assets/RegistroMockup2.png" alt="Registro - RegistroMockup2.png" width="320"/>
 </p>
+
+**Vista 006.** Variantes del registro con validación de correo, errores, creación en curso y confirmación.
 
 ##### **Inicio de sesión**
 
@@ -3985,9 +3973,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/InicioSesionMockup1.png" alt="Inicio de sesión - InicioSesionMockup1.png" width="320"/>
 </p>
 
+**Vista 007.** Formulario de ingreso con correo y contraseña en tres tamaños de pantalla.
+
 <p align="center">
   <img src="./assets/InicioSesionMockup2.png" alt="Inicio de sesión - InicioSesionMockup2.png" width="320"/>
 </p>
+
+**Vista 008.** Estados de acceso que distinguen credenciales incorrectas, restricciones de la cuenta y envío en curso.
 
 ##### **Solicitar código**
 
@@ -3995,9 +3987,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/SolicitarCódigoMockup1.png" alt="Solicitar código - SolicitarCódigoMockup1.png" width="320"/>
 </p>
 
+**Vista 009.** Formulario para indicar el correo al que se solicita un código, adaptado a tres tamaños.
+
 <p align="center">
   <img src="./assets/SolicitarCódigoMockup2.png" alt="Solicitar código - SolicitarCódigoMockup2.png" width="320"/>
 </p>
+
+**Vista 010.** Variantes de solicitud de código: envío, espera, error y recuperación de acceso.
 
 ##### **Ingresar código**
 
@@ -4005,9 +4001,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/IngresarCódigoMockup1.png" alt="Ingresar código - IngresarCódigoMockup1.png" width="320"/>
 </p>
 
+**Vista 011.** Casillas para ingresar el código recibido, con acción principal de verificación y opción de reenvío.
+
 <p align="center">
   <img src="./assets/IngresarCódigoMockup2.png" alt="Ingresar código - IngresarCódigoMockup2.png" width="320"/>
 </p>
+
+**Vista 012.** Variantes de ingreso que muestran el estado del código, los errores y el paso a la recuperación de contraseña.
 
 ##### **Verificación de correo**
 
@@ -4015,9 +4015,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/VerificarCorreo1.png" alt="Verificación de correo - VerificarCorreo1.png" width="320"/>
 </p>
 
+**Vista 013.** Entrada del código específico para verificar el correo de la cuenta.
+
 <p align="center">
   <img src="./assets/VerficiarCorreo2.png" alt="Verificación de correo - VerficiarCorreo2.png" width="320"/>
 </p>
+
+**Vista 014.** Resultados de la verificación por código, incluidos confirmación, error y reenvío.
 
 ##### **Cuenta y seguridad**
 
@@ -4025,17 +4029,25 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/CuentaySeguridadMockup1.png" alt="Cuenta y seguridad - CuentaySeguridadMockup1.png" width="320"/>
 </p>
 
+**Vista 015.** Resumen de cuenta, opciones de seguridad y actividad de las sesiones.
+
 <p align="center">
   <img src="./assets/CuentaySeguridadMockup2.png" alt="Cuenta y seguridad - CuentaySeguridadMockup2.png" width="320"/>
 </p>
+
+**Vista 016.** Variantes de la cuenta que muestran avisos de verificación y formularios para cambiar credenciales.
 
 <p align="center">
   <img src="./assets/CuentaySeguridadMockup3.png" alt="Cuenta y seguridad - CuentaySeguridadMockup3.png" width="320"/>
 </p>
 
+**Vista 017.** Secuencia de cambios sensibles de la cuenta, con confirmaciones y mensajes de resultado.
+
 <p align="center">
   <img src="./assets/CuentaySeguridadMockup4.png" alt="Cuenta y seguridad - CuentaySeguridadMockup4.png" width="320"/>
 </p>
+
+**Vista 018.** Estado de cuenta restringida y diálogo independiente para confirmar el cierre de sesión.
 
 #### **Verificación de identidad**
 
@@ -4045,13 +4057,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/ResultadoDocumentalMockup1.png" alt="Resultado documental - ResultadoDocumentalMockup1.png" width="320"/>
 </p>
 
+**Vista 019.** Resultado documental favorable con datos del examen, historial y acceso a la siguiente verificación.
+
 <p align="center">
   <img src="./assets/ResultadoDocumentalMockup2.png" alt="Resultado documental - ResultadoDocumentalMockup2.png" width="320"/>
 </p>
 
+**Vista 020.** Resultados en revisión, no coincidentes o insuficientes, con opciones de consultar o repetir el intento.
+
 <p align="center">
   <img src="./assets/ResultadoDocumentalMockup3.png" alt="Resultado documental - ResultadoDocumentalMockup3.png" width="320"/>
 </p>
+
+**Vista 021.** Motivos de rechazo de la captura documental, como reflejo, recorte o datos ilegibles, con opción de repetirla.
 
 ##### **Subir documento**
 
@@ -4059,9 +4077,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/SubirDocumentoMockup1.png" alt="Subir documento - SubirDocumentoMockup1.png" width="320"/>
 </p>
 
+**Vista 022.** Formulario que separa anverso, reverso y selfie antes de enviar a revisión.
+
 <p align="center">
   <img src="./assets/SubirDocumentoMockup2.png" alt="Subir documento - SubirDocumentoMockup2.png" width="320"/>
 </p>
+
+**Vista 023.** Variantes de la carga documental con requisitos, errores de archivos y confirmación de envío.
 
 ##### **Prueba de vida**
 
@@ -4069,13 +4091,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/PruebaDeVidaMockup1.png" alt="Prueba de vida - PruebaDeVidaMockup1.png" width="320"/>
 </p>
 
+**Vista 024.** Inicio de la prueba de vida con instrucciones de encuadre y vista de cámara.
+
 <p align="center">
   <img src="./assets/PruebaDeVidaMockup2.png" alt="Prueba de vida - PruebaDeVidaMockup2.png" width="320"/>
 </p>
 
+**Vista 025.** Secuencia de prueba de vida desde la preparación de la captura hasta la espera y el resultado favorable.
+
 <p align="center">
   <img src="./assets/PruebaDeVidaMockup3.png" alt="Prueba de vida - PruebaDeVidaMockup3.png" width="320"/>
 </p>
+
+**Vista 026.** Resultados no favorables de la prueba de vida con alternativas de repetir o volver a la verificación.
 
 ##### **Referencia biométrica**
 
@@ -4083,9 +4111,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/ReferenciaBiométricaMockup1.png" alt="Referencia biométrica - ReferenciaBiométricaMockup1.png" width="320"/>
 </p>
 
+**Vista 027.** Pantalla para generar una referencia biométrica usando el encuadre de cámara.
+
 <p align="center">
   <img src="./assets/ReferenciaBiométricaMockup2.png" alt="Referencia biométrica - ReferenciaBiométricaMockup2.png" width="320"/>
 </p>
+
+**Vista 028.** Variantes de captura de la referencia: procesamiento, registro confirmado, error y reintento.
 
 ##### **Mi verificación**
 
@@ -4093,9 +4125,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/MiVerificaciónMockup1.png" alt="Mi verificación - MiVerificaciónMockup1.png" width="320"/>
 </p>
 
+**Vista 029.** Resumen personal que reúne verificación, documentos e historial.
+
 <p align="center">
   <img src="./assets/MiVerificaciónMockup2.png" alt="Mi verificación - MiVerificaciónMockup2.png" width="320"/>
 </p>
+
+**Vista 030.** Estados del perfil de verificación que indican cuándo revisar documentos, repetir una prueba o iniciar el flujo.
 
 #### **Comunidades y administración**
 
@@ -4105,13 +4141,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/RegistrarComunidadMockup1.png" alt="Registrar comunidad - RegistrarComunidadMockup1.png" width="320"/>
 </p>
 
+**Vista 031.** Formulario administrativo para registrar nombre, ubicación y datos de contacto de la comunidad.
+
 <p align="center">
   <img src="./assets/RegistrarComunidadMockup2.png" alt="Registrar comunidad - RegistrarComunidadMockup2.png" width="320"/>
 </p>
 
+**Vista 032.** Formulario de comunidad con avisos generales y mensajes de validación junto a los datos observados.
+
 <p align="center">
   <img src="./assets/RegistrarComunidadMockup3.png" alt="Registrar comunidad - RegistrarComunidadMockup3.png" width="320"/>
 </p>
+
+**Vista 033.** Confirmación del registro, con acceso al siguiente paso de configuración de la comunidad.
 
 ##### **Ficha de comunidad**
 
@@ -4119,41 +4161,61 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/FichaComunidadMockup1.png" alt="Ficha de comunidad - FichaComunidadMockup1.png" width="320"/>
 </p>
 
+**Vista 034.** Ficha de comunidad activa que reúne datos, acciones de gestión e historial.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup2.png" alt="Ficha de comunidad - FichaComunidadMockup2.png" width="320"/>
 </p>
+
+**Vista 035.** Ficha de una comunidad registrada que aún ofrece activación y configuración.
 
 <p align="center">
   <img src="./assets/FichaComunidadMockup3.png" alt="Ficha de comunidad - FichaComunidadMockup3.png" width="320"/>
 </p>
 
+**Vista 036.** Ficha con aviso de restricción y opciones de gestión acordes con el estado actual.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup4.png" alt="Ficha de comunidad - FichaComunidadMockup4.png" width="320"/>
 </p>
+
+**Vista 037.** Ficha de consulta con acciones limitadas y el historial visible.
 
 <p align="center">
   <img src="./assets/FichaComunidadMockup5.png" alt="Ficha de comunidad - FichaComunidadMockup5.png" width="320"/>
 </p>
 
+**Vista 038.** Diálogo para editar los datos de contacto y ubicación sin salir de la ficha.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup6.png" alt="Ficha de comunidad - FichaComunidadMockup6.png" width="320"/>
 </p>
+
+**Vista 039.** Confirmación de activación que informa los requisitos antes de aplicar el cambio de estado.
 
 <p align="center">
   <img src="./assets/FichaComunidadMockup7.png" alt="Ficha de comunidad - FichaComunidadMockup7.png" width="320"/>
 </p>
 
+**Vista 040.** Diálogo de suspensión con motivo y confirmación diferenciada como acción sensible.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup8.png" alt="Ficha de comunidad - FichaComunidadMockup8.png" width="320"/>
 </p>
+
+**Vista 041.** Diálogo para reactivar la comunidad, con motivo y opción de cancelar.
 
 <p align="center">
   <img src="./assets/FichaComunidadMockup9.png" alt="Ficha de comunidad - FichaComunidadMockup9.png" width="320"/>
 </p>
 
+**Vista 042.** Primer diálogo de archivo, que solicita justificar el cambio.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup10.png" alt="Ficha de comunidad - FichaComunidadMockup10.png" width="320"/>
 </p>
+
+**Vista 043.** Confirmación final del archivo con advertencia y acción explícita.
 
 ##### **Administradores**
 
@@ -4161,33 +4223,49 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/AdministradoresMockup1.png" alt="Administradores - AdministradoresMockup1.png" width="320"/>
 </p>
 
+**Vista 044.** Listado de administradores de la comunidad con acción de nombramiento y datos del cargo.
+
 <p align="center">
   <img src="./assets/AdministradoresMockup2.png" alt="Administradores - AdministradoresMockup2.png" width="320"/>
 </p>
+
+**Vista 045.** Búsqueda de la persona que se quiere nombrar; la acción de confirmación aún no está disponible.
 
 <p align="center">
   <img src="./assets/AdministradoresMockup3.png" alt="Administradores - AdministradoresMockup3.png" width="320"/>
 </p>
 
+**Vista 046.** Resultado favorable de la búsqueda y confirmación del nombramiento.
+
 <p align="center">
   <img src="./assets/AdministradoresMockup4.png" alt="Administradores - AdministradoresMockup4.png" width="320"/>
 </p>
+
+**Vista 047.** Resultado de búsqueda no apto para el nombramiento, con explicación en el propio diálogo.
 
 <p align="center">
   <img src="./assets/AdministradoresMockup5.png" alt="Administradores - AdministradoresMockup5.png" width="320"/>
 </p>
 
+**Vista 048.** Confirmación para quitar a un administrador y volver al listado.
+
 <p align="center">
   <img src="./assets/AdministradoresMockup6.png" alt="Administradores - AdministradoresMockup6.png" width="320"/>
 </p>
+
+**Vista 049.** Estado sin administradores listados, con acceso al nombramiento.
 
 <p align="center">
   <img src="./assets/AdministradoresMockup7.png" alt="Administradores - AdministradoresMockup7.png" width="320"/>
 </p>
 
+**Vista 050.** Estado de carga del listado de administradores.
+
 <p align="center">
   <img src="./assets/AdministradoresMockup8.png" alt="Administradores - AdministradoresMockup8.png" width="320"/>
 </p>
+
+**Vista 051.** Error de carga del listado, con opción de volver a intentar.
 
 ##### **Usuarios**
 
@@ -4195,13 +4273,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/UsuariosMockup1.png" alt="Usuarios - UsuariosMockup1.png" width="320"/>
 </p>
 
+**Vista 052.** Listado global de cuentas con filtros, estados y acceso a acciones de administración.
+
 <p align="center">
   <img src="./assets/UsuariosMockup2.png" alt="Usuarios - UsuariosMockup2.png" width="320"/>
 </p>
 
+**Vista 053.** Vistas de detalle y confirmación para gestionar el acceso o estado de una cuenta.
+
 <p align="center">
   <img src="./assets/UsuariosMockup3.png" alt="Usuarios - UsuariosMockup3.png" width="320"/>
 </p>
+
+**Vista 054.** Variantes de consulta de usuarios que incluyen carga, ausencia de resultados y detalle de cuenta.
 
 ##### **Padrón**
 
@@ -4209,41 +4293,61 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/PadrónMockup1.png" alt="Padrón - PadrónMockup1.png" width="320"/>
 </p>
 
+**Vista 055.** Vista inicial del padrón para buscar miembros, filtrar y abrir el detalle.
+
 <p align="center">
   <img src="./assets/PadrónMockup2.png" alt="Padrón - PadrónMockup2.png" width="320"/>
 </p>
+
+**Vista 056.** Padrón con explicación del alcance de la lista y filtros para la consulta.
 
 <p align="center">
   <img src="./assets/PadrónMockup3.png" alt="Padrón - PadrónMockup3.png" width="320"/>
 </p>
 
+**Vista 057.** Consulta del padrón con selección de filtros y espacio para los resultados.
+
 <p align="center">
   <img src="./assets/PadrónMockup4.png" alt="Padrón - PadrónMockup4.png" width="320"/>
 </p>
+
+**Vista 058.** Variante del padrón que mantiene visibles los criterios de búsqueda aunque cambie el resultado.
 
 <p align="center">
   <img src="./assets/PadrónMockup5.png" alt="Padrón - PadrónMockup5.png" width="320"/>
 </p>
 
+**Vista 059.** Variante de consulta que separa las reglas del padrón de la tabla de miembros.
+
 <p align="center">
   <img src="./assets/PadrónMockup6.png" alt="Padrón - PadrónMockup6.png" width="320"/>
 </p>
+
+**Vista 060.** Otra presentación de las reglas y los filtros del padrón según el contexto de consulta.
 
 <p align="center">
   <img src="./assets/PadrónMockup7.png" alt="Padrón - PadrónMockup7.png" width="320"/>
 </p>
 
+**Vista 061.** Variante del padrón que conserva la navegación y los criterios de consulta en los tres tamaños.
+
 <p align="center">
   <img src="./assets/PadrónMockup8.png" alt="Padrón - PadrónMockup8.png" width="320"/>
 </p>
+
+**Vista 062.** Estado vacío del padrón con explicación y una acción para continuar.
 
 <p align="center">
   <img src="./assets/PadrónMockup9.png" alt="Padrón - PadrónMockup9.png" width="320"/>
 </p>
 
+**Vista 063.** Estado de carga del padrón con marcadores visuales mientras llega la información.
+
 <p align="center">
   <img src="./assets/PadrónMockup10.png" alt="Padrón - PadrónMockup10.png" width="320"/>
 </p>
+
+**Vista 064.** Aviso de error al cargar el padrón, con opción de reintentar.
 
 ##### **Membresías**
 
@@ -4251,33 +4355,49 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/MembresiasMockup1.png" alt="Membresías - MembresiasMockup1.png" width="320"/>
 </p>
 
+**Vista 065.** Membresía activa: resume comunidad, datos de pertenencia y acceso al detalle.
+
 <p align="center">
   <img src="./assets/MembresiasMockup2.png" alt="Membresías - MembresiasMockup2.png" width="320"/>
 </p>
+
+**Vista 066.** Membresía con un aviso de elegibilidad que explica por qué la participación no está habilitada.
 
 <p align="center">
   <img src="./assets/MembresiasMockup3.png" alt="Membresías - MembresiasMockup3.png" width="320"/>
 </p>
 
+**Vista 067.** Otra variante de membresía con advertencia y consulta del detalle.
+
 <p align="center">
   <img src="./assets/MembresiasMockup4.png" alt="Membresías - MembresiasMockup4.png" width="320"/>
 </p>
+
+**Vista 068.** Membresía con una restricción destacada mediante alerta y texto explicativo.
 
 <p align="center">
   <img src="./assets/MembresiasMockup5.png" alt="Membresías - MembresiasMockup5.png" width="320"/>
 </p>
 
+**Vista 069.** Membresía con restricciones visibles y sin una acción principal destacada.
+
 <p align="center">
   <img src="./assets/MembresiasMockup6.png" alt="Membresías - MembresiasMockup6.png" width="320"/>
 </p>
+
+**Vista 070.** Membresía con aviso de elegibilidad y una acción para continuar la consulta.
 
 <p align="center">
   <img src="./assets/MembresiasMockup7.png" alt="Membresías - MembresiasMockup7.png" width="320"/>
 </p>
 
+**Vista 071.** Membresía con avisos de restricción y estado de pertenencia visibles en una sola vista.
+
 <p align="center">
   <img src="./assets/MembresiasMockup8.png" alt="Membresías - MembresiasMockup8.png" width="320"/>
 </p>
+
+**Vista 072.** Estado sin membresías disponibles, con una acción para continuar.
 
 ##### **Detalle de miembro**
 
@@ -4285,57 +4405,85 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/DetalleDeMiembroMockup1.png" alt="Detalle de miembro - DetalleDeMiembroMockup1.png" width="320"/>
 </p>
 
+**Vista 073.** Detalle de un miembro activo: datos, rol, unidad, acciones e historial.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup2.png" alt="Detalle de miembro - DetalleDeMiembroMockup2.png" width="320"/>
 </p>
+
+**Vista 074.** Detalle con estado de membresía y acción destacada de activación.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup3.png" alt="Detalle de miembro - DetalleDeMiembroMockup3.png" width="320"/>
 </p>
 
+**Vista 075.** Detalle con advertencia de morosidad y acción para regularizar el estado.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup4.png" alt="Detalle de miembro - DetalleDeMiembroMockup4.png" width="320"/>
 </p>
+
+**Vista 076.** Detalle con estado suspendido y acción para rehabilitar la membresía.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup5.png" alt="Detalle de miembro - DetalleDeMiembroMockup5.png" width="320"/>
 </p>
 
+**Vista 077.** Detalle con aviso de término de la membresía y acceso al historial.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup6.png" alt="Detalle de miembro - DetalleDeMiembroMockup6.png" width="320"/>
 </p>
+
+**Vista 078.** Diálogo de asignación de unidad, con selector y confirmación.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup7.png" alt="Detalle de miembro - DetalleDeMiembroMockup7.png" width="320"/>
 </p>
 
+**Vista 079.** Diálogo para asignar un rol dentro de la comunidad.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup8.png" alt="Detalle de miembro - DetalleDeMiembroMockup8.png" width="320"/>
 </p>
+
+**Vista 080.** Confirmación de activación de membresía con los datos del integrante.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup9.png" alt="Detalle de miembro - DetalleDeMiembroMockup9.png" width="320"/>
 </p>
 
+**Vista 081.** Diálogo para marcar al miembro en mora e indicar el motivo.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup10.png" alt="Detalle de miembro - DetalleDeMiembroMockup10.png" width="320"/>
 </p>
+
+**Vista 082.** Diálogo para levantar la mora y registrar la justificación.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup11.png" alt="Detalle de miembro - DetalleDeMiembroMockup11.png" width="320"/>
 </p>
 
+**Vista 083.** Diálogo de suspensión de membresía con motivo y advertencia.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup12.png" alt="Detalle de miembro - DetalleDeMiembroMockup12.png" width="320"/>
 </p>
+
+**Vista 084.** Diálogo de rehabilitación de una membresía suspendida.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup13.png" alt="Detalle de miembro - DetalleDeMiembroMockup13.png" width="320"/>
 </p>
 
+**Vista 085.** Primer paso para terminar la membresía, con motivo y advertencia.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup14.png" alt="Detalle de miembro - DetalleDeMiembroMockup14.png" width="320"/>
 </p>
+
+**Vista 086.** Confirmación final de terminación, con opción de volver.
 
 ##### **Mis permisos**
 
@@ -4343,49 +4491,73 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/MisPermisosMockup1.png" alt="Mis permisos - MisPermisosMockup1.png" width="320"/>
 </p>
 
+**Vista 087.** Panel de permisos que agrupa consentimientos por finalidad y muestra su estado.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup2.png" alt="Mis permisos - MisPermisosMockup2.png" width="320"/>
 </p>
+
+**Vista 088.** Confirmación de retiro del permiso de tratamiento biométrico, con aviso de impacto.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup3.png" alt="Mis permisos - MisPermisosMockup3.png" width="320"/>
 </p>
 
+**Vista 089.** Confirmación de retiro del permiso de contacto por correo, con explicación del alcance.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup4.png" alt="Mis permisos - MisPermisosMockup4.png" width="320"/>
 </p>
+
+**Vista 090.** Confirmación de retiro del permiso de análisis documental.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup5.png" alt="Mis permisos - MisPermisosMockup5.png" width="320"/>
 </p>
 
+**Vista 091.** Resultado del cambio de permiso biométrico, con acción para volver a otorgarlo.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup6.png" alt="Mis permisos - MisPermisosMockup6.png" width="320"/>
 </p>
+
+**Vista 092.** Resultado del cambio de permiso de correo, con confirmación visible.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup7.png" alt="Mis permisos - MisPermisosMockup7.png" width="320"/>
 </p>
 
+**Vista 093.** Resultado del cambio de permiso documental, con confirmación y opción para restaurarlo.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup8.png" alt="Mis permisos - MisPermisosMockup8.png" width="320"/>
 </p>
+
+**Vista 094.** Vista con varios permisos desactivados y sus acciones de recuperación separadas.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup9.png" alt="Mis permisos - MisPermisosMockup9.png" width="320"/>
 </p>
 
+**Vista 095.** Aviso de error al guardar un cambio de permiso, con opción de reintento.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup10.png" alt="Mis permisos - MisPermisosMockup10.png" width="320"/>
 </p>
+
+**Vista 096.** Variante de error cuando se muestran varios permisos en el panel.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup11.png" alt="Mis permisos - MisPermisosMockup11.png" width="320"/>
 </p>
 
+**Vista 097.** Estado de carga del panel de permisos.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup12.png" alt="Mis permisos - MisPermisosMockup12.png" width="320"/>
 </p>
+
+**Vista 098.** Error inicial de carga de permisos, con acción para volver a intentarlo.
 
 #### **Solicitudes y participación**
 
@@ -4395,13 +4567,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/SolicitarUnirseMockup1.png" alt="Solicitar unirse - SolicitarUnirseMockup1.png" width="320"/>
 </p>
 
+**Vista 099.** Selección de comunidad para enviar una solicitud de membresía.
+
 <p align="center">
   <img src="./assets/SolicitarUnirseMockup2.png" alt="Solicitar unirse - SolicitarUnirseMockup2.png" width="320"/>
 </p>
 
+**Vista 100.** Confirmación de que la solicitud fue enviada, con acceso al estado de membresía.
+
 <p align="center">
   <img src="./assets/SolicitarUnirseMockup3.png" alt="Solicitar unirse - SolicitarUnirseMockup3.png" width="320"/>
 </p>
+
+**Vista 101.** Estado sin comunidades disponibles para solicitar la incorporación.
 
 #### **Propuestas y votaciones**
 
@@ -4411,17 +4589,25 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/PropuestasMockup1.png" alt="Propuestas - PropuestasMockup1.png" width="320"/>
 </p>
 
+**Vista 102.** Estados del listado de propuestas: carga, vacío, error y lista disponible.
+
 <p align="center">
   <img src="./assets/PropuestasMockup2.png" alt="Propuestas - PropuestasMockup2.png" width="320"/>
 </p>
+
+**Vista 103.** Listado con tarjetas, filtros de estado y acceso al detalle de cada propuesta.
 
 <p align="center">
   <img src="./assets/PropuestasMockup3.png" alt="Propuestas - PropuestasMockup3.png" width="320"/>
 </p>
 
+**Vista 104.** Variantes del listado de administración, con filtros y entrada a la creación de una propuesta.
+
 <p align="center">
   <img src="./assets/PropuestasMockup4.png" alt="Propuestas - PropuestasMockup4.png" width="320"/>
 </p>
+
+**Vista 105.** Variantes del listado con propuesta cerrada o con resultado disponible.
 
 ##### **Crear propuesta**
 
@@ -4429,9 +4615,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/CrearPropuestaMockup1.png" alt="Crear propuesta - CrearPropuestaMockup1.png" width="320"/>
 </p>
 
+**Vista 106.** Formulario inicial de propuesta: comunidad, título, descripción, opciones y fechas.
+
 <p align="center">
   <img src="./assets/CrearPropuestaMockup2.png" alt="Crear propuesta - CrearPropuestaMockup2.png" width="320"/>
 </p>
+
+**Vista 107.** Variantes del formulario de propuesta con validación y confirmación del borrador.
 
 ##### **Detalle de propuesta**
 
@@ -4439,9 +4629,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/DetallePropuestaMockup1.png" alt="Detalle de propuesta - DetallePropuestaMockup1.png" width="320"/>
 </p>
 
+**Vista 108.** Detalle de propuesta con descripción, estado, participación y acción disponible según el rol.
+
 <p align="center">
   <img src="./assets/DetallePropuestaMockup2.png" alt="Detalle de propuesta - DetallePropuestaMockup2.png" width="320"/>
 </p>
+
+**Vista 109.** Variantes de detalle con restricciones de voto, resultados y acceso a edición o apertura.
 
 ##### **Política de votación**
 
@@ -4449,19 +4643,27 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/PolíticaVocatiónMockup1.png" alt="Política de votación - PolíticaVocatiónMockup1.png" width="320"/>
 </p>
 
+**Vista 110.** Consulta de política vigente y su historial, con acceso a una nueva versión.
+
 ##### **Política de votación**
 
 <p align="center">
   <img src="./assets/PolíticaVotaciónMockup4.png" alt="Política de votación - PolíticaVotaciónMockup4.png" width="320"/>
 </p>
 
+**Vista 111.** Formulario de nueva política con aviso de guardado exitoso y vigencia del cambio.
+
 <p align="center">
   <img src="./assets/PolíticaVotaciónMockup2.png" alt="Política de votación - PolíticaVotaciónMockup2.png" width="320"/>
 </p>
 
+**Vista 112.** Formulario para configurar una nueva versión de las reglas de votación.
+
 <p align="center">
   <img src="./assets/PolíticaVotaciónMockup3.png" alt="Política de votación - PolíticaVotaciónMockup3.png" width="320"/>
 </p>
+
+**Vista 113.** Formulario de política con errores de validación visibles junto a los campos.
 
 ##### **Emitir voto**
 
@@ -4469,13 +4671,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/EmitirVotoMockup1.png" alt="Emitir voto - EmitirVotoMockup1.png" width="320"/>
 </p>
 
+**Vista 114.** Selección de la opción de voto y diálogo de autorización de firma.
+
 <p align="center">
   <img src="./assets/EmitirVotoMockup2.png" alt="Emitir voto - EmitirVotoMockup2.png" width="320"/>
 </p>
 
+**Vista 115.** Variantes de emisión con opciones de voto, recepción y advertencias por restricciones.
+
 <p align="center">
   <img src="./assets/EmitirVotoMockup3.png" alt="Emitir voto - EmitirVotoMockup3.png" width="320"/>
 </p>
+
+**Vista 116.** Avisos de error durante la emisión y alternativas de soporte o nueva autorización.
 
 ##### **Cierre y escrutinio**
 
@@ -4483,17 +4691,25 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/CierreEscrutinioMockup1.png" alt="Cierre y escrutinio - CierreEscrutinioMockup1.png" width="320"/>
 </p>
 
+**Vista 117.** Vista de escrutinio que reúne resultados, participación y trazabilidad.
+
 <p align="center">
   <img src="./assets/CierreEscrutinioMockup2.png" alt="Cierre y escrutinio - CierreEscrutinioMockup2.png" width="320"/>
 </p>
+
+**Vista 118.** Variantes del escrutinio según cuórum, disponibilidad de resultados y estado del proceso.
 
 <p align="center">
   <img src="./assets/CierreEscrutinioMockup3.png" alt="Cierre y escrutinio - CierreEscrutinioMockup3.png" width="320"/>
 </p>
 
+**Vista 119.** Resumen previo al cierre con la información del escrutinio y advertencia de irreversibilidad.
+
 <p align="center">
   <img src="./assets/CierreEscrutinioMockup4.png" alt="Cierre y escrutinio - CierreEscrutinioMockup4.png" width="320"/>
 </p>
+
+**Vista 120.** Secuencia de cierre con diálogo de confirmación y estado posterior al cierre.
 
 #### **Notificaciones y comprobantes**
 
@@ -4503,21 +4719,31 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/NotificacionesMockup1.png" alt="Notificaciones - NotificacionesMockup1.png" width="320"/>
 </p>
 
+**Vista 121.** Plantillas de aviso sobre solicitudes de borrado, escrutinio disponible y fallo de entrega del voto.
+
 <p align="center">
   <img src="./assets/NotificacionesMockup2.png" alt="Notificaciones - NotificacionesMockup2.png" width="320"/>
 </p>
+
+**Vista 122.** Plantillas que distinguen voto contado, enviado o firmado, y votación cerrada.
 
 <p align="center">
   <img src="./assets/NotificacionesMockup3.png" alt="Notificaciones - NotificacionesMockup3.png" width="320"/>
 </p>
 
+**Vista 123.** Avisos de votación abierta y cambios de estado de la membresía.
+
 <p align="center">
   <img src="./assets/NotificacionesMockup4.png" alt="Notificaciones - NotificacionesMockup4.png" width="320"/>
 </p>
 
+**Vista 124.** Avisos de membresía activa, cambios de estado de comunidad y actualización de seguridad.
+
 <p align="center">
   <img src="./assets/NotificacionesMockup5.png" alt="Notificaciones - NotificacionesMockup5.png" width="320"/>
 </p>
+
+**Vista 125.** Correos de cuenta lista, código de verificación y correo ya verificado.
 
 ##### **Historial de notificaciones**
 
@@ -4525,53 +4751,79 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/HistorialNotificacionesMockup1.png" alt="Historial de notificaciones - HistorialNotificacionesMockup1.png" width="320"/>
 </p>
 
+**Vista 126.** Historial de notificaciones con filtros, estados de entrega y acceso al detalle.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup2.png" alt="Historial de notificaciones - HistorialNotificacionesMockup2.png" width="320"/>
 </p>
+
+**Vista 127.** Historial filtrado con resultados y controles de paginación.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup3.png" alt="Historial de notificaciones - HistorialNotificacionesMockup3.png" width="320"/>
 </p>
 
+**Vista 128.** Diálogo de detalle que expone los datos y el estado de un envío.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup4.png" alt="Historial de notificaciones - HistorialNotificacionesMockup4.png" width="320"/>
 </p>
+
+**Vista 129.** Detalle de una notificación con estado favorable y resumen del envío.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup5.png" alt="Historial de notificaciones - HistorialNotificacionesMockup5.png" width="320"/>
 </p>
 
+**Vista 130.** Detalle con advertencia de entrega y acción para reintentar.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup6.png" alt="Historial de notificaciones - HistorialNotificacionesMockup6.png" width="320"/>
 </p>
+
+**Vista 131.** Otra variante de detalle con estado no favorable e información para seguimiento.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup7.png" alt="Historial de notificaciones - HistorialNotificacionesMockup7.png" width="320"/>
 </p>
 
+**Vista 132.** Detalle de una notificación no entregada que conserva su registro para consulta.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup8.png" alt="Historial de notificaciones - HistorialNotificacionesMockup8.png" width="320"/>
 </p>
+
+**Vista 133.** Confirmación antes de reintentar el envío de un correo.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup9.png" alt="Historial de notificaciones - HistorialNotificacionesMockup9.png" width="320"/>
 </p>
 
+**Vista 134.** Confirmación del reintento registrado dentro del detalle.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup10.png" alt="Historial de notificaciones - HistorialNotificacionesMockup10.png" width="320"/>
 </p>
+
+**Vista 135.** Historial con una página de resultados más acotada y filtros disponibles.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup11.png" alt="Historial de notificaciones - HistorialNotificacionesMockup11.png" width="320"/>
 </p>
 
+**Vista 136.** Estado del historial sin resultados para los criterios vigentes.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup12.png" alt="Historial de notificaciones - HistorialNotificacionesMockup12.png" width="320"/>
 </p>
 
+**Vista 137.** Estado de carga de la consulta del historial.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup13.png" alt="Historial de notificaciones - HistorialNotificacionesMockup13.png" width="320"/>
 </p>
+
+**Vista 138.** Error de consulta en el historial, con acción para volver a intentar.
 
 ##### **Mi recibo**
 
@@ -4579,13 +4831,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/MiReciboMockup1.png" alt="Mi recibo - MiReciboMockup1.png" width="320"/>
 </p>
 
+**Vista 139.** Variantes del recibo que separan firma, envío y abandono de la confirmación.
+
 <p align="center">
   <img src="./assets/MiReciboMockup2.png" alt="Mi recibo - MiReciboMockup2.png" width="320"/>
 </p>
 
+**Vista 140.** Recibo con variantes no confirmadas y confirmadas y acceso a la evidencia cuando está disponible.
+
 <p align="center">
   <img src="./assets/MiReciboMockup3.png" alt="Mi recibo - MiReciboMockup3.png" width="320"/>
 </p>
+
+**Vista 141.** Recibo confirmado con línea de tiempo, datos de evidencia y acceso al explorador.
 
 #### **Privacidad y gestión de datos**
 
@@ -4595,41 +4853,61 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/BorradoDatosMockup1.png" alt="Borrado de datos - BorradoDatosMockup1.png" width="320"/>
 </p>
 
+**Vista 142.** Entrada a la solicitud de borrado con explicación de su alcance.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup2.png" alt="Borrado de datos - BorradoDatosMockup2.png" width="320"/>
 </p>
+
+**Vista 143.** Primer diálogo de solicitud de borrado, con advertencia y posibilidad de retroceder.
 
 <p align="center">
   <img src="./assets/BorradoDatosMockup3.png" alt="Borrado de datos - BorradoDatosMockup3.png" width="320"/>
 </p>
 
+**Vista 144.** Confirmación de la solicitud de borrado mediante una acción explícita.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup4.png" alt="Borrado de datos - BorradoDatosMockup4.png" width="320"/>
 </p>
+
+**Vista 145.** Seguimiento inicial de una solicitud y estado de confirmación por los distintos contextos.
 
 <p align="center">
   <img src="./assets/BorradoDatosMockup5.png" alt="Borrado de datos - BorradoDatosMockup5.png" width="320"/>
 </p>
 
+**Vista 146.** Seguimiento de una solicitud en proceso con lista de confirmaciones por contexto.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup6.png" alt="Borrado de datos - BorradoDatosMockup6.png" width="320"/>
 </p>
+
+**Vista 147.** Vista de progreso que diferencia pasos ya completados y verificaciones por cerrar.
 
 <p align="center">
   <img src="./assets/BorradoDatosMockup7.png" alt="Borrado de datos - BorradoDatosMockup7.png" width="320"/>
 </p>
 
+**Vista 148.** Solicitud completada con confirmación y detalle de los contextos responsables.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup8.png" alt="Borrado de datos - BorradoDatosMockup8.png" width="320"/>
 </p>
+
+**Vista 149.** Variante de solicitud completada con el historial y las confirmaciones conservados.
 
 <p align="center">
   <img src="./assets/BorradoDatosMockup9.png" alt="Borrado de datos - BorradoDatosMockup9.png" width="320"/>
 </p>
 
+**Vista 150.** Avisos de error al gestionar o consultar una solicitud, con opciones para reintentar.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup10.png" alt="Borrado de datos - BorradoDatosMockup10.png" width="320"/>
 </p>
+
+**Vista 151.** Estado de carga de la información de borrado.
 
 ##### **Autorización**
 
@@ -4637,13 +4915,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/AutorizaciónMockup1.png" alt="Autorización - AutorizaciónMockup1.png" width="320"/>
 </p>
 
+**Vista 152.** Comprobación previa favorable y vista de autorización para firmar el voto.
+
 <p align="center">
   <img src="./assets/AutorizaciónMockup2.png" alt="Autorización - AutorizaciónMockup2.png" width="320"/>
 </p>
 
+**Vista 153.** Variantes de autorización que explican requisitos pendientes y cómo resolverlos.
+
 <p align="center">
   <img src="./assets/AutorizaciónMockup3.png" alt="Autorización - AutorizaciónMockup3.png" width="320"/>
 </p>
+
+**Vista 154.** Casos bloqueados por restricciones de membresía, verificación o propuesta, con acciones de orientación.
 
 
 ### **6.4.4. Applications User Flow Diagrams.**
@@ -4653,186 +4937,152 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
 **User Goal: Registrarse e incorporarse a una comunidad**
 El usuario necesita crear una cuenta, verificar su correo electrónico y solicitar su incorporación a una comunidad. Durante este recorrido, otorga los permisos necesarios, presenta su documento y completa el enrolamiento biométrico. El objetivo es acompañarlo hasta contar con una identidad verificada y una membresía activa, una vez aprobada su incorporación.
 
-<a href="./assets/applications_user_flow_diagrams/01 · Registro, incorporación e identidad — J1.png">
   <img src="./assets/applications_user_flow_diagrams/01 · Registro, incorporación e identidad — J1.png" alt="User flow de registro, incorporación e identidad" width="1200">
-</a>
 
-##### **2. Inicio de sesión,   y recuperación**
+##### **2. Inicio de sesión, OTP y recuperación**
 
 **User Goal: Acceder a su cuenta y recuperar el acceso**
 El usuario necesita ingresar a su cuenta mediante un proceso sencillo y seguro. Si requiere verificar su correo o recuperar el acceso, puede solicitar un código temporal y seguir las indicaciones correspondientes. El objetivo es permitirle continuar incluso ante credenciales incorrectas o códigos vencidos, mostrando claramente cómo resolver cada situación.
 
-<a href="./assets/applications_user_flow_diagrams/02 · Inicio de sesión,   y recuperación.png">
-  <img src="./assets/applications_user_flow_diagrams/02 · Inicio de sesión,   y recuperación.png" alt="User flow de inicio de sesión,   y recuperación" width="1100">
-</a>
+  <img src="./assets/applications_user_flow_diagrams/02 · Inicio de sesión, OTP y recuperación.png" alt="Flujo de inicio de sesión, OTP y recuperación" width="1100">
 
 ##### **3. Cuenta y seguridad**
 
 **User Goal: Administrar su cuenta y proteger el acceso**
 El usuario necesita mantener actualizadas sus credenciales y controlar las opciones de acceso a su cuenta. Puede cambiar su contraseña, actualizar su correo mediante verificación y gestionar la vinculación de una identidad externa. El objetivo es facilitar estos cambios de forma segura y permitirle cerrar su sesión cuando lo necesite.
 
-<a href="./assets/applications_user_flow_diagrams/03 · Cuenta y seguridad.png">
   <img src="./assets/applications_user_flow_diagrams/03 · Cuenta y seguridad.png" alt="User flow de cuenta y seguridad" width="900">
-</a>
 
 ##### **4. Administración de usuarios y roles**
 
 **User Goal: Administrar los permisos y el estado de los usuarios**
 El administrador del sistema necesita controlar qué funciones puede realizar cada usuario y gestionar su acceso a la plataforma. Puede asignar o revocar roles, suspender una cuenta indicando el motivo y rehabilitarla cuando corresponda. El objetivo es mantener una administración clara de permisos y comunicar al usuario cualquier restricción que afecte su acceso.
 
-<a href="./assets/applications_user_flow_diagrams/04 · Administración de usuarios y roles.png">
   <img src="./assets/applications_user_flow_diagrams/04 · Administración de usuarios y roles.png" alt="User flow de administración de usuarios y roles" width="1200">
-</a>
 
 ##### **5. Revisión documental y enrolamiento biométrico**
 
 **User Goal: Verificar su identidad y registrar su referencia biométrica**
 El usuario necesita acreditar su identidad mediante un documento válido y completar el registro de su referencia biométrica. Si el documento resulta ilegible, está vencido o presenta inconsistencias, recibe indicaciones para corregirlo. El objetivo es completar la verificación con los consentimientos y requisitos necesarios, dejando preparada su referencia para posteriores comprobaciones.
 
-<a href="./assets/applications_user_flow_diagrams/05 · Revisión documental y enrolamiento biométrico.png">
   <img src="./assets/applications_user_flow_diagrams/05 · Revisión documental y enrolamiento biométrico.png" alt="User flow de revisión documental y enrolamiento biométrico" width="1200">
-</a>
 
 ##### **6. Consulta de verificación y prueba de vida**
 
 **User Goal: Consultar su verificación y completar una prueba de vida**
 El usuario necesita conocer el estado de su referencia biométrica y realizar una prueba de vida cuando el proceso de votación lo requiera. Si falta la referencia, el consentimiento o una verificación vigente, la plataforma lo orienta hacia el paso correspondiente. El objetivo es permitirle acreditar su presencia antes de continuar con la autorización del voto.
 
-<a href="./assets/applications_user_flow_diagrams/06 · Consulta de verificación y prueba de vida.png">
   <img src="./assets/applications_user_flow_diagrams/06 · Consulta de verificación y prueba de vida.png" alt="User flow de consulta de verificación y prueba de vida" width="1000">
-</a>
 
 ##### **7. Crear comunidad y abrir votación**
 
 **User Goal: Preparar una comunidad y abrir una votación**
 El administrador necesita registrar una comunidad, definir su política de votación y designar a sus administradores. Después de la activación de la comunidad, prepara una propuesta con sus opciones y la abre a los miembros habilitados. El objetivo es iniciar la votación con reglas claras, que se mantienen fijadas durante su desarrollo.
 
-<a href="./assets/applications_user_flow_diagrams/07 · Crear comunidad y abrir votación — J2.png">
   <img src="./assets/applications_user_flow_diagrams/07 · Crear comunidad y abrir votación — J2.png" alt="User flow de creación de comunidad y apertura de votación" width="1200">
-</a>
 
 ##### **8. Ciclo de vida de comunidad**
 
 **User Goal: Gestionar el estado de una comunidad**
 El administrador necesita actualizar los datos de una comunidad y controlar su estado operativo. Puede suspenderla indicando el motivo, reactivarla cuando corresponda o archivarla mediante una doble confirmación. El objetivo es gestionar cada transición de forma consciente y conservar la consulta de la información cuando la comunidad queda archivada.
 
-<a href="./assets/applications_user_flow_diagrams/08 · Ciclo de vida de comunidad.png">
   <img src="./assets/applications_user_flow_diagrams/08 · Ciclo de vida de comunidad.png" alt="User flow del ciclo de vida de una comunidad" width="1000">
-</a>
 
 ##### **9. Política de votación y administradores**
 
 **User Goal: Configurar las reglas y los responsables de la comunidad**
 El administrador necesita ajustar la política de votación y gestionar quiénes administran la comunidad. Puede revisar las versiones de las reglas, corregir parámetros inválidos y designar o retirar administradores existentes. El objetivo es mantener una configuración trazable, aplicando los cambios de política a futuras votaciones y preservando las reglas de las que ya están abiertas.
 
-<a href="./assets/applications_user_flow_diagrams/09 · Política de votación y administradores.png">
   <img src="./assets/applications_user_flow_diagrams/09 · Política de votación y administradores.png" alt="User flow de política de votación y administradores" width="1000">
-</a>
 
 ##### **10. Padrón: aprobación, unidad y rol**
 
 **User Goal: Aprobar miembros y organizar el padrón de la comunidad**
 El administrador necesita revisar las solicitudes de incorporación y asignar a cada miembro su unidad y rol dentro de la comunidad. Tras aprobar la solicitud, activa la membresía para que el usuario pueda acceder a las funciones que le corresponden. El objetivo es mantener un padrón actualizado, distinguiendo las solicitudes pendientes de las membresías activas consideradas para el quórum.
 
-<a href="./assets/applications_user_flow_diagrams/10 · Padrón_ aprobación, unidad y rol.png">
   <img src="./assets/applications_user_flow_diagrams/10 · Padrón_ aprobación, unidad y rol.png" alt="User flow de aprobación del padrón, unidad y rol" width="1200">
-</a>
 
 ##### **11. Membresía: mora, suspensión y terminación**
 
 **User Goal: Gestionar las restricciones y la continuidad de una membresía**
 El administrador necesita registrar situaciones que afectan la participación de un miembro, como la mora o la suspensión. Puede indicar sus motivos, levantar las restricciones cuando se resuelven y terminar una membresía mediante una doble confirmación. El objetivo es reflejar correctamente el estado del miembro y permitirle comprender cómo ese estado afecta su participación en las votaciones.
 
-<a href="./assets/applications_user_flow_diagrams/11 · Membresía_ mora, suspensión y terminación.png">
   <img src="./assets/applications_user_flow_diagrams/11 · Membresía_ mora, suspensión y terminación.png" alt="User flow de mora, suspensión y terminación de membresía" width="1100">
-</a>
 
 ##### **12. Navegación del miembro y consulta de propuestas**
 
 **User Goal: Explorar su comunidad y consultar las propuestas disponibles**
 El miembro necesita identificar sus comunidades, conocer el estado de su membresía y consultar las propuestas visibles para él. Desde este recorrido, puede revisar una votación abierta, acceder a los resultados de una cerrada y gestionar su verificación, privacidad o cuenta. El objetivo es facilitar el acceso a las acciones disponibles según su situación y el estado de cada propuesta.
 
-<a href="./assets/applications_user_flow_diagrams/12 · Navegación del miembro y consulta de propuestas.png">
   <img src="./assets/applications_user_flow_diagrams/12 · Navegación del miembro y consulta de propuestas.png" alt="User flow de navegación del miembro y consulta de propuestas" width="1000">
-</a>
 
 ##### **13. Emisión y confirmación de voto**
 
 **User Goal: Emitir su voto y comprobar su confirmación**
 El miembro necesita participar en una votación abierta después de cumplir los requisitos de membresía y verificación. Obtiene una autorización, selecciona su opción y confirma la firma antes de seguir el estado del envío. El objetivo es completar el recorrido con claridad y distinguir el voto firmado o enviado del voto confirmado, que es el que se contabiliza.
 
-<a href="./assets/applications_user_flow_diagrams/13 · Emisión y confirmación de voto — J3.png">
   <img src="./assets/applications_user_flow_diagrams/13 · Emisión y confirmación de voto — J3.png" alt="User flow de emisión y confirmación de voto" width="1100">
-</a>
 
 ##### **14. Excepciones al autorizar y emitir voto**
 
 **User Goal: Comprender y resolver los impedimentos para votar**
 El miembro necesita saber por qué no puede continuar cuando su membresía está restringida, la votación ha cerrado o su autorización está vencida o ya fue utilizada. La plataforma identifica la causa y muestra el siguiente paso cuando existe una posibilidad de continuar. El objetivo es evitar intentos duplicados y orientar al usuario sin generar dudas sobre la validez de su voto.
 
-<a href="./assets/applications_user_flow_diagrams/14 · Excepciones al autorizar y emitir voto — J4.png">
   <img src="./assets/applications_user_flow_diagrams/14 · Excepciones al autorizar y emitir voto — J4.png" alt="User flow de excepciones al autorizar y emitir voto" width="900">
-</a>
 
 ##### **15. Firma y envío: fallos, reintentos y constancia**
 
 **User Goal: Seguir el envío de su voto y consultar su constancia**
 El miembro necesita comprender qué ocurre después de firmar su voto y conocer si el envío está pendiente, confirmado o ha fallado. Ante un fallo, puede seguir los reintentos permitidos y recibir orientación cuando el proceso no logra completarse. El objetivo es ofrecer un seguimiento transparente y permitir la consulta de la constancia y la evidencia del voto confirmado.
 
-<a href="./assets/applications_user_flow_diagrams/15 · Firma y envío_ fallos, reintentos y constancia — J4.png">
   <img src="./assets/applications_user_flow_diagrams/15 · Firma y envío_ fallos, reintentos y constancia — J4.png" alt="User flow de firma, envío, fallos, reintentos y constancia" width="1200">
-</a>
 
 ##### **16. Cierre, escrutinio, participación y quórum**
 
 **User Goal: Cerrar una votación y consultar sus resultados**
 El administrador necesita cerrar una votación y obtener el escrutinio de los votos confirmados, mientras los miembros necesitan consultar el resultado y su evidencia. El recorrido contempla la confirmación del cierre manual, el procesamiento de los resultados y la evaluación del quórum según las reglas fijadas. El objetivo es presentar claramente la participación, el resultado y si se alcanzó el quórum requerido.
 
-<a href="./assets/applications_user_flow_diagrams/16 · Cierre, escrutinio, participación y quórum.png">
   <img src="./assets/applications_user_flow_diagrams/16 · Cierre, escrutinio, participación y quórum.png" alt="User flow de cierre, escrutinio, participación y quórum" width="1200">
-</a>
 
 ##### **17. Historial y reintentos de notificaciones**
 
 **User Goal: Consultar las notificaciones y resolver los envíos fallidos**
 El administrador necesita revisar el historial de notificaciones, filtrar los registros y conocer el resultado de cada envío. Puede identificar entregas, fallos, duplicados o bloqueos por falta de permiso, y reintentar los envíos fallidos que correspondan. El objetivo es mantener una comunicación trazable, respetando el consentimiento de contacto y evitando repetir notificaciones ya entregadas.
 
-<a href="./assets/applications_user_flow_diagrams/17 · Historial y reintentos de notificaciones.png">
   <img src="./assets/applications_user_flow_diagrams/17 · Historial y reintentos de notificaciones.png" alt="User flow de historial y reintentos de notificaciones" width="900">
-</a>
 
 ##### **18. Privacidad: consentimiento por finalidad**
 
 **User Goal: Controlar los permisos de uso de sus datos**
 El usuario necesita decidir para qué finalidades autoriza el tratamiento de sus datos y modificar sus consentimientos cuando lo considere necesario. Puede gestionar por separado los permisos de contacto, documentación y biometría, conociendo cómo afectan a las funciones que requieren esos datos. El objetivo es ofrecer un control claro sobre los usos futuros, diferenciando el retiro de consentimiento de una solicitud de borrado.
 
-<a href="./assets/applications_user_flow_diagrams/18 · Privacidad_ consentimiento por finalidad.png">
   <img src="./assets/applications_user_flow_diagrams/18 · Privacidad_ consentimiento por finalidad.png" alt="User flow de privacidad y consentimiento por finalidad" width="1000">
-</a>
 
 ##### **19. Solicitud y seguimiento de borrado**
 
 **User Goal: Solicitar el borrado de sus datos y seguir su avance**
 El usuario necesita presentar una solicitud de borrado mediante un proceso claro, con confirmaciones que eviten acciones accidentales. Después de enviarla, puede consultar su estado desde la solicitud inicial hasta su finalización, sin generar solicitudes abiertas duplicadas. El objetivo es ofrecer seguimiento y explicar el alcance del borrado, incluida la conservación de los registros de auditoría inmutables.
 
-<a href="./assets/applications_user_flow_diagrams/19 · Solicitud y seguimiento de borrado — J5.png">
   <img src="./assets/applications_user_flow_diagrams/19 · Solicitud y seguimiento de borrado — J5.png" alt="User flow de solicitud y seguimiento de borrado de datos" width="1000">
-</a>
 
 ##### **20. Cumplimiento, retención y auditoría**
 
 **User Goal: Gestionar las solicitudes de privacidad y las reglas de retención**
 El administrador de cumplimiento necesita revisar las solicitudes de borrado y coordinar su atención con los responsables de los datos. También requiere administrar las políticas de retención por categoría y duración, conservando sus versiones y el historial de cambios. El objetivo es supervisar el cumplimiento de cada solicitud y mantener la trazabilidad de las decisiones mediante la auditoría.
 
-<a href="./assets/applications_user_flow_diagrams/20 · Cumplimiento, retención y auditoría.png">
   <img src="./assets/applications_user_flow_diagrams/20 · Cumplimiento, retención y auditoría.png" alt="User flow de cumplimiento, retención y auditoría" width="1000">
-</a>
 
 ### **6.5. Applications Prototyping.**
 
 El prototipo interactivo de VotoChain permite recorrer las pantallas de escritorio y observar las transiciones, confirmaciones y estados previstos para el acceso y la administración de una comunidad. Complementa los wireframes, mock-ups y diagramas de flujo de la sección 6.4 mediante tres puntos de inicio definidos en Figma.
 
-**Archivo fuente:** [Votochain en Figma](https://www.figma.com/design/NqDNN3lriaVkzCQShkiPXr/Votochain?node-id=0-1). Para reproducir los recorridos, abrir el archivo en modo **Present** y seleccionar el flujo correspondiente en el panel **Flows**.
+**Archivo fuente:** Votochain en Figma — https://www.figma.com/design/NqDNN3lriaVkzCQShkiPXr/Votochain?node-id=0-1. Para reproducir los recorridos, abrir el archivo en modo **Present** y seleccionar el flujo correspondiente en el panel **Flows**.
+
+**Captura individual de la aplicación web — panel de comunidad:**
+
+![Panel de comunidad dentro del prototipo web](assets/applications_prototyping/pantallas/01-04-panel-comunidad.png)
+
+Los tres recorridos corresponden a una sola aplicación web. **Video del prototipo pendiente:** se cuenta con el archivo de Figma y las capturas, pero no con una grabación dedicada a estos recorridos en Microsoft Stream. El Video About-the-Product es una evidencia distinta.
 
 | Flujo en Figma | Propósito | Pantalla inicial | Trazabilidad con User Stories |
 |---|---|---|---|
@@ -4840,7 +5090,7 @@ El prototipo interactivo de VotoChain permite recorrer las pantallas de escritor
 | **02 · Crear y configurar comunidad** | Detallar el registro, la política de votación, el nombramiento de una persona administradora y la activación. | P13 · Registrar comunidad | US-08, US-09 y US-10. |
 | **03 · Panel de comunidad y navegación** | Explorar la ficha de la comunidad, la edición de datos, el padrón, el detalle de un miembro y el acceso a Propuestas. | P14 · Ficha de comunidad | US-09 y US-15; consulta de información de membresía relacionada con US-13 y US-14. |
 
-Las evidencias se obtuvieron navegando el reproductor de Figma el **14/11/2026**. Las capturas se agruparon por flujo en tres láminas numeradas; las pantallas individuales se conservan en [assets/applications_prototyping/pantallas](./assets/applications_prototyping/pantallas). Cada lámina puede abrirse a tamaño completo haciendo clic en la imagen. Los datos, fechas y personas que aparecen dentro de las pantallas son los ejemplos del prototipo.
+Las evidencias se obtuvieron navegando el reproductor de Figma el **14/11/2026**. Las capturas se muestran por flujo en tres láminas numeradas; las pantallas individuales se conservan en `assets/applications_prototyping/pantallas`. Los datos, fechas y personas que aparecen dentro de las pantallas son ejemplos del prototipo.
 
 #### **6.5.1. Flujo 01 · Iniciar sesión → crear comunidad → panel**
 
@@ -4859,9 +5109,7 @@ Las evidencias se obtuvieron navegando el reproductor de Figma el **14/11/2026**
 
 **Resultado representado:** La persona comprende la continuidad entre acceso, registro y preparación de la comunidad. La creación de la comunidad y su activación son pasos diferenciados; registrar no concede administración automáticamente.
 
-<a href="./assets/applications_prototyping/flujo-01-acceso-comunidad-panel.png">
   <img src="./assets/applications_prototyping/flujo-01-acceso-comunidad-panel.png" alt="Flujo 01 del prototipo: inicio de sesión, OTP, registro, configuración, confirmación de activación y ficha de comunidad activa" width="1200">
-</a>
 
 *Figura 6.5.1. Capturas agrupadas del recorrido general de acceso, creación y llegada al panel. La configuración intermedia se amplía en la Figura 6.5.2.*
 
@@ -4882,9 +5130,7 @@ Las evidencias se obtuvieron navegando el reproductor de Figma el **14/11/2026**
 
 **Resultado representado:** La comunidad queda preparada para admitir solicitudes y futuras votaciones, con separación entre registro, reglas de votación, administración y activación. La lámina reúne ocho estados representativos del recorrido.
 
-<a href="./assets/applications_prototyping/flujo-02-crear-configurar-comunidad.png">
   <img src="./assets/applications_prototyping/flujo-02-crear-configurar-comunidad.png" alt="Flujo 02 del prototipo: registro, confirmación, definición y guardado de política, búsqueda y nombramiento de administrador, activación y comunidad activa" width="1200">
-</a>
 
 *Figura 6.5.2. Capturas agrupadas del registro y la configuración de comunidad. Lectura de izquierda a derecha y de arriba hacia abajo.*
 
@@ -4905,9 +5151,7 @@ El punto de entrada es la **Ficha de comunidad (P14)** en estado **ACTIVA**. Des
 
 **Resultado representado:** Se observa la navegación entre ficha, edición de datos, padrón y detalle de membresía. La rama de Propuestas evidencia el acceso a su destino actual; el contenido de propuestas y la emisión de voto quedan fuera de lo demostrado por este recorrido.
 
-<a href="./assets/applications_prototyping/flujo-03-panel-comunidad-navegacion.png">
   <img src="./assets/applications_prototyping/flujo-03-panel-comunidad-navegacion.png" alt="Flujo 03 del prototipo: ficha de comunidad, edición de datos, padrón de gestión, padrón oficial, detalle de miembro y estado actual de la pantalla Propuestas" width="1200">
-</a>
 
 *Figura 6.5.3. Capturas agrupadas de las ramas de navegación desde la comunidad. El acceso a Propuestas conserva el destino incompleto observado en el prototipo.*
 

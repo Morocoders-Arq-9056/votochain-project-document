@@ -5173,12 +5173,12 @@ Cada cambio deberá mantener trazabilidad entre historia de usuario o tarea téc
 
 | Actividad | Producto y modalidad | Propósito en VotoChain | Referencia o descarga |
 |---|---|---|---|
-| Project Management / Requirements Management | **Trello**, SaaS | Organizar Product Backlog, Sprint Backlog, responsables y estado de las tareas; relacionar tarjetas con los identificadores US y TS del informe. El tablero correspondiente se creará cuando comience cada sprint; aún no hay URL de tablero disponible. | [Trello](https://trello.com/) |
-| Colaboración y revisión | **GitHub**, SaaS, y **Git**, local | Alojar los cuatro repositorios, revisar pull requests y conservar historial, ramas y etiquetas. | [Organización Morocoders](https://github.com/Morocoders-Arq-9056) · [Descargar Git](https://git-scm.com/downloads) |
-| Coordinación del equipo | **Discord**, SaaS / cliente local | Reuniones de planificación, coordinación y revisión de sprint, de acuerdo con el registro de Sprint Planning 1. Los acuerdos se trasladan al backlog y al informe. | [Discord](https://discord.com/) · [Descarga](https://discord.com/download) |
-| Product Design | **Figma**, SaaS | Herramienta de referencia para mantener wireframes, mock-ups y prototipos de la landing y de la aplicación. Los exports y vínculos al archivo fuente deberán corresponder a las versiones documentadas en 6.3–6.5. | [Archivo Figma de VotoChain](https://www.figma.com/design/LsF4ObetPmO1nxwnypwJjd/Untitled--Copy-?node-id=0-1&t=SqCFZGTWia1UKp4p-1) |
-| Modelado de dominio y arquitectura | **Miro**, SaaS; **Mermaid**, definición textual | Miro para talleres y mapas colaborativos; Mermaid para diagramas versionables incluidos en Markdown. El informe contiene evidencias y diagramas derivados de estas actividades. | [Miro](https://miro.com/) · [Mermaid](https://mermaid.js.org/) |
-| Software Documentation | **Markdown en GitHub**, SaaS; **Visual Studio Code** como IDE oficial | Redactar el informe, documentación por bounded context y guías; versionar imágenes dentro de `assets/` y revisar su representación en GitHub. | [Markdown en GitHub](https://docs.github.com/en/get-started/writing-on-github) · [Descargar VS Code](https://code.visualstudio.com/Download) |
+| Project Management / Requirements Management | **Trello**, SaaS | Organizar Product Backlog, Sprint Backlog, responsables y estado de las tareas; relacionar tarjetas con los identificadores US y TS del informe. El tablero correspondiente se creará cuando comience cada sprint; aún no hay URL de tablero disponible. | Trello — https://trello.com/ |
+| Colaboración y revisión | **GitHub**, SaaS, y **Git**, local | Alojar los cuatro repositorios, revisar pull requests y conservar historial, ramas y etiquetas. | Organización Morocoders — https://github.com/Morocoders-Arq-9056 · Descargar Git — https://git-scm.com/downloads |
+| Coordinación del equipo | **Discord**, SaaS / cliente local | Reuniones de planificación, coordinación y revisión de sprint, de acuerdo con el registro de Sprint Planning 1. Los acuerdos se trasladan al backlog y al informe. | Discord — https://discord.com/ · Descarga — https://discord.com/download |
+| Product Design | **Figma**, SaaS | Herramienta de referencia para mantener wireframes, mock-ups y prototipos de la landing y de la aplicación. Los exports y vínculos al archivo fuente deberán corresponder a las versiones documentadas en 6.3–6.5. | Archivo Figma de VotoChain — https://www.figma.com/design/LsF4ObetPmO1nxwnypwJjd/Untitled--Copy-?node-id=0-1&t=SqCFZGTWia1UKp4p-1 |
+| Modelado de dominio y arquitectura | **Miro**, SaaS; **Mermaid**, definición textual | Miro para talleres y mapas colaborativos; Mermaid para diagramas versionables incluidos en Markdown. El informe contiene evidencias y diagramas derivados de estas actividades. | Miro — https://miro.com/ · Mermaid — https://mermaid.js.org/ |
+| Software Documentation | **Markdown en GitHub**, SaaS; **Visual Studio Code** como IDE oficial | Redactar el informe, documentación por bounded context y guías; versionar imágenes dentro de `assets/` y revisar su representación en GitHub. | Markdown en GitHub — https://docs.github.com/en/get-started/writing-on-github · Descargar VS Code — https://code.visualstudio.com/Download |
 
 #### **Herramientas de desarrollo, pruebas e integración**
 
@@ -5186,17 +5186,17 @@ Las versiones de bibliotecas se toman de `package.json` y de `pnpm-lock.yaml` de
 
 | Actividad | Producto / configuración identificada | Propósito y referencia |
 |---|---|---|
-| Ejecución y dependencias | **Node.js y pnpm**. El backend fija Node.js `22.23.4` en `.nvmrc` y pnpm `11.20.0` en `packageManager` y `engines`; el frontend declara `pnpm@11.20.0`. | Ejecutar herramientas y resolver dependencias con sus lockfiles. [Node.js](https://nodejs.org/en/download) · [pnpm](https://pnpm.io/installation) |
-| Software Development — API | **TypeScript**, **NestJS 12**, **TypeORM 0.3** y **PostgreSQL 16** | Implementar los 11 bounded contexts, persistencia y migraciones. El backend declara TypeScript `^6.0.2`. [TypeScript](https://www.typescriptlang.org/download/) · [NestJS](https://docs.nestjs.com/) · [TypeORM](https://typeorm.io/) · [PostgreSQL](https://www.postgresql.org/download/) |
-| Software Development — aplicación | **Next.js 16.4.2**, **React 19.3.0**, **TypeScript ^5**, **Tailwind CSS 4**, **Base UI** y **Zod** | Aplicación responsive, componentes accesibles, tokens visuales y validación del dominio. [Next.js](https://nextjs.org/docs) · [React](https://react.dev/) · [Tailwind CSS](https://tailwindcss.com/) · [Base UI](https://base-ui.com/) · [Zod](https://zod.dev/) |
-| Software Development — landing | **HTML5, CSS3 y JavaScript** | Sitio estático con traducciones ES/EN y términos; no requiere compilación ni framework. [Referencia MDN](https://developer.mozilla.org/en-US/docs/Web) |
-| Servicios locales | **Docker Engine / Docker Desktop y Docker Compose** | Ejecutar PostgreSQL `16-alpine` y Redis `7-alpine` con volúmenes separados, según `docker-compose.yml` del backend. [Docker](https://docs.docker.com/get-started/get-docker/) |
-| Entrega asíncrona | **Redis 7 y BullMQ** | Cola y worker para entrega de transacciones, con estado y reintentos controlados. [Redis](https://redis.io/docs/latest/) · [BullMQ](https://docs.bullmq.io/) |
-| Identidad y documentos | **AWS Rekognition**, **Azure AI Document Intelligence**, servicios cloud | Adaptadores de biometría y OCR presentes en backend. Su uso requiere recursos y permisos del entorno; no se presume disponibilidad por tener instalado el SDK. [AWS Rekognition](https://aws.amazon.com/rekognition/) · [Azure Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) |
-| Blockchain | **Solidity 0.8.28**, **Hardhat**, **ethers 6** y **Polygon Amoy** | Compilar contratos, ejecutar red local y preparar integración con la red de pruebas. Hardhat está configurado, pero su subproyecto no declara todavía las dependencias necesarias para reproducir la compilación. [Solidity](https://docs.soliditylang.org/) · [Hardhat](https://hardhat.org/docs) · [ethers](https://docs.ethers.org/v6/) · [Polygon](https://docs.polygon.technology/) |
-| Software Testing | **Vitest**, **Cucumber**, **Testing Library**, **jsdom**, **Supertest** y **Testcontainers** | Pruebas unitarias y de componentes; pruebas HTTP y de persistencia del backend. Para el Sprint 1 se incorporan cuatro archivos `.feature` de Web Services, sus Steps y `pnpm run test:bdd`; ejecutarlos requiere datos y servicios configurados. [Vitest](https://vitest.dev/) · [Cucumber](https://cucumber.io/docs/) · [Testing Library](https://testing-library.com/) · [Supertest](https://github.com/forwardemail/supertest) · [Testcontainers](https://node.testcontainers.org/) |
-| Calidad y contratos | **ESLint**, **Oxlint**, **Prettier** y **Swagger/OpenAPI** | ESLint verifica el frontend y sus dependencias entre capas; Oxlint revisa backend; Prettier define su formato. Swagger documenta la API desde el código. [ESLint](https://eslint.org/) · [Oxlint](https://oxc.rs/docs/guide/usage/linter) · [Prettier](https://prettier.io/) · [OpenAPI en NestJS](https://docs.nestjs.com/openapi/introduction) |
-| Software Deployment | **Google Cloud**, plataforma objetivo del capítulo IV; **GitHub** para conservar revisiones y evidencias | Preparar ambientes y registrar versiones desplegadas. No se identificaron pipelines ni manifiestos que acrediten actualmente un despliegue automatizado en GCP. [Google Cloud](https://cloud.google.com/) |
+| Ejecución y dependencias | **Node.js y pnpm**. El backend fija Node.js `22.23.4` en `.nvmrc` y pnpm `11.20.0` en `packageManager` y `engines`; el frontend declara `pnpm@11.20.0`. | Ejecutar herramientas y resolver dependencias con sus lockfiles. Node.js — https://nodejs.org/en/download · pnpm — https://pnpm.io/installation |
+| Software Development — API | **TypeScript**, **NestJS 12**, **TypeORM 0.3** y **PostgreSQL 16** | Implementar los 11 bounded contexts, persistencia y migraciones. El backend declara TypeScript `^6.0.2`. TypeScript — https://www.typescriptlang.org/download/ · NestJS — https://docs.nestjs.com/ · TypeORM — https://typeorm.io/ · PostgreSQL — https://www.postgresql.org/download/ |
+| Software Development — aplicación | **Next.js 16.4.2**, **React 19.3.0**, **TypeScript ^5**, **Tailwind CSS 4**, **Base UI** y **Zod** | Aplicación responsive, componentes accesibles, tokens visuales y validación del dominio. Next.js — https://nextjs.org/docs · React — https://react.dev/ · Tailwind CSS — https://tailwindcss.com/ · Base UI — https://base-ui.com/ · Zod — https://zod.dev/ |
+| Software Development — landing | **HTML5, CSS3 y JavaScript** | Sitio estático con traducciones ES/EN y términos; no requiere compilación ni framework. Referencia MDN — https://developer.mozilla.org/en-US/docs/Web |
+| Servicios locales | **Docker Engine / Docker Desktop y Docker Compose** | Ejecutar PostgreSQL `16-alpine` y Redis `7-alpine` con volúmenes separados, según `docker-compose.yml` del backend. Docker — https://docs.docker.com/get-started/get-docker/ |
+| Entrega asíncrona | **Redis 7 y BullMQ** | Cola y worker para entrega de transacciones, con estado y reintentos controlados. Redis — https://redis.io/docs/latest/ · BullMQ — https://docs.bullmq.io/ |
+| Identidad y documentos | **AWS Rekognition**, **Azure AI Document Intelligence**, servicios cloud | Adaptadores de biometría y OCR presentes en backend. Su uso requiere recursos y permisos del entorno; no se presume disponibilidad por tener instalado el SDK. AWS Rekognition — https://aws.amazon.com/rekognition/ · Azure Document Intelligence — https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence |
+| Blockchain | **Solidity 0.8.28**, **Hardhat**, **ethers 6** y **Polygon Amoy** | Compilar contratos, ejecutar red local y preparar integración con la red de pruebas. Hardhat está configurado, pero su subproyecto no declara todavía las dependencias necesarias para reproducir la compilación. Solidity — https://docs.soliditylang.org/ · Hardhat — https://hardhat.org/docs · ethers — https://docs.ethers.org/v6/ · Polygon — https://docs.polygon.technology/ |
+| Software Testing | **Vitest**, **Cucumber**, **Testing Library**, **jsdom**, **Supertest** y **Testcontainers** | Pruebas unitarias y de componentes; pruebas HTTP y de persistencia del backend. Para el Sprint 1 se incorporan cuatro archivos `.feature` de Web Services, sus Steps y `pnpm run test:bdd`; ejecutarlos requiere datos y servicios configurados. Vitest — https://vitest.dev/ · Cucumber — https://cucumber.io/docs/ · Testing Library — https://testing-library.com/ · Supertest — https://github.com/forwardemail/supertest · Testcontainers — https://node.testcontainers.org/ |
+| Calidad y contratos | **ESLint**, **Oxlint**, **Prettier** y **Swagger/OpenAPI** | ESLint verifica el frontend y sus dependencias entre capas; Oxlint revisa backend; Prettier define su formato. Swagger documenta la API desde el código. ESLint — https://eslint.org/ · Oxlint — https://oxc.rs/docs/guide/usage/linter · Prettier — https://prettier.io/ · OpenAPI en NestJS — https://docs.nestjs.com/openapi/introduction |
+| Software Deployment | **Google Cloud**, plataforma objetivo del capítulo IV; **GitHub** para conservar revisiones y evidencias | Preparar ambientes y registrar versiones desplegadas. No se identificaron pipelines ni manifiestos que acrediten actualmente un despliegue automatizado en GCP. Google Cloud — https://cloud.google.com/ |
 
 #### **Preparación reproducible del entorno**
 
@@ -5216,10 +5216,10 @@ GitHub es la plataforma de colaboración y Git es el sistema de control de versi
 
 | Unidad | Repositorio GitHub | Artefactos bajo control de versiones |
 |---|---|---|
-| Informe del proyecto | [votochain-project-document](https://github.com/Morocoders-Arq-9056/votochain-project-document) | `README.md`, referencias, diagramas, imágenes y evidencias en `assets/`. |
-| Landing page | [votochain-web-landing](https://github.com/Morocoders-Arq-9056/votochain-web-landing) | `index.html`, `terms.html`, `styles.css`, `app.js` y recursos estáticos. |
-| Aplicación web | [votochain-web-frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend) | `app/`, `components/`, `lib/`, pruebas `*.test.ts(x)`, configuración y lockfile. |
-| Web Services y contratos blockchain | [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend) | `src/`, `test/`, `docs/`, migraciones, configuración y `contracts/`. Las especificaciones BDD se encuentran en `test/features/*.feature`, con Steps en `test/steps/`. |
+| Informe del proyecto | votochain-project-document — https://github.com/Morocoders-Arq-9056/votochain-project-document | `README.md`, referencias, diagramas, imágenes y evidencias en `assets/`. |
+| Landing page | votochain-web-landing — https://github.com/Morocoders-Arq-9056/votochain-web-landing | `index.html`, `terms.html`, `styles.css`, `app.js` y recursos estáticos. |
+| Aplicación web | votochain-web-frontend — https://github.com/Morocoders-Arq-9056/votochain-web-frontend | `app/`, `components/`, `lib/`, pruebas `*.test.ts(x)`, configuración y lockfile. |
+| Web Services y contratos blockchain | votochain-api-backend — https://github.com/Morocoders-Arq-9056/votochain-api-backend | `src/`, `test/`, `docs/`, migraciones, configuración y `contracts/`. Las especificaciones BDD se encuentran en `test/features/*.feature`, con Steps en `test/steps/`. |
 
 **Estado de las pruebas de aceptación del Sprint 1:** el backend contiene pruebas TypeScript `*.spec.ts` y `*.e2e-spec.ts`, además de `authentication.feature`, `verification.feature`, `account-recovery.feature` y `community.feature`, etiquetadas con las US-04 a US-08. US-01 a US-03 son historias de la Landing Page y requieren evidencia de pruebas del producto web, fuera de las features del API. Cucumber se invoca con `pnpm run test:bdd`, selecciona `@sprint-1` y carga los Steps de `test/steps/`. La ejecución funcional registrada finalizó con **20 escenarios y 80 pasos aprobados**; la captura se incluye en 7.1.3. La relación detallada de pruebas con las US del sprint y sus resultados debe documentarse en 7.2.1.4.
 
@@ -5239,7 +5239,7 @@ Para identificar una entrega conjunta se registran los SHA concretos de los repo
 
 #### **Convenciones de mensajes de commit**
 
-El equipo confirma que utiliza [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) con la estructura `<type>[optional scope][!]: <description>`. Los mensajes registrados incluyen tipos como `feat`, `fix`, `docs` y `test`; los ejemplos siguientes ilustran la convención.
+El equipo confirma que utiliza Conventional Commits 1.0.0 — https://www.conventionalcommits.org/en/v1.0.0/ con la estructura `<type>[optional scope][!]: <description>`. Los mensajes registrados incluyen tipos como `feat`, `fix`, `docs` y `test`; los ejemplos siguientes ilustran la convención.
 
 | Tipo | Uso | Ejemplo |
 |---|---|---|
@@ -5263,14 +5263,14 @@ Se utilizan UTF-8, sangría de dos espacios en TypeScript/JavaScript/JSON, nombr
 
 | Lenguaje / artefacto | Convenciones adoptadas | Referencia y aplicación |
 |---|---|---|
-| **TypeScript / JavaScript** | `PascalCase` para tipos y clases; `camelCase` para funciones, métodos, propiedades y variables; `UPPER_SNAKE_CASE` para constantes globales y tokens de inyección. Preferir `const`, usar `let` cuando exista reasignación, evitar `var` y tipos `any` sin justificación; validar datos en límites de entrada. | [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html), adaptada a los formatos y arquitectura locales. |
+| **TypeScript / JavaScript** | `PascalCase` para tipos y clases; `camelCase` para funciones, métodos, propiedades y variables; `UPPER_SNAKE_CASE` para constantes globales y tokens de inyección. Preferir `const`, usar `let` cuando exista reasignación, evitar `var` y tipos `any` sin justificación; validar datos en límites de entrada. | Google TypeScript Style Guide — https://google.github.io/styleguide/tsguide.html, adaptada a los formatos y arquitectura locales. |
 | **Backend NestJS** | Archivos en `kebab-case` con sufijo de responsabilidad: `vote.aggregate.ts`, `cast-vote.command.ts`, `votes.controller.ts`, `vote.orm-entity.ts`. Clases en `PascalCase`. Mantener dominio, aplicación, interfaces e infraestructura por bounded context; acceder a otros contextos mediante sus fachadas/ACL. Conservar extensiones `.js` en imports ESM según el patrón existente. | Guías de implementación en `docs/Bounded Contexts/`; `.prettierrc` declara comillas simples y coma final; `oxlint.json` y `tsconfig*.json` definen las verificaciones reales. |
-| **React / TSX** | Componentes y archivos de componentes en `PascalCase`, hooks con prefijo `use`, props tipadas e imports directos sin barrels de componentes cliente. Separar Server Actions y composición de la presentación. | `AGENTS.md` del frontend y [React](https://react.dev/learn). Atomic Design: `atoms`, `molecules`, `organisms`, `templates`. |
-| **HTML5** | Elementos semánticos, títulos jerárquicos, atributos e IDs descriptivos en inglés para nuevo código; `label` asociado a cada control, botones para acciones y enlaces para navegación. ARIA complementa la semántica nativa. | [MDN HTML](https://developer.mozilla.org/en-US/docs/Web/HTML). Conservar IDs existentes cuando sean destinos de enlaces. |
-| **CSS3 / Tailwind CSS** | Clases CSS en `kebab-case`, custom properties semánticas y estilos responsive. En frontend, los valores visuales se definen en los tokens de `app/globals.css` y se reutilizan desde los componentes. | VDS de 6.1 y [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS). Evitar colores y valores visuales arbitrarios fuera de los tokens. |
-| **Solidity** | Contratos, structs, eventos y errores en `PascalCase`; funciones y variables en `camelCase`; constantes en `UPPER_SNAKE_CASE`. Declarar licencia SPDX, pragma, visibilidad y NatSpec en interfaces públicas. | [Solidity Style Guide](https://docs.soliditylang.org/en/latest/style-guide.html). Compilador configurado: `0.8.28`. |
+| **React / TSX** | Componentes y archivos de componentes en `PascalCase`, hooks con prefijo `use`, props tipadas e imports directos sin barrels de componentes cliente. Separar Server Actions y composición de la presentación. | `AGENTS.md` del frontend y React — https://react.dev/learn. Atomic Design: `atoms`, `molecules`, `organisms`, `templates`. |
+| **HTML5** | Elementos semánticos, títulos jerárquicos, atributos e IDs descriptivos en inglés para nuevo código; `label` asociado a cada control, botones para acciones y enlaces para navegación. ARIA complementa la semántica nativa. | MDN HTML — https://developer.mozilla.org/en-US/docs/Web/HTML. Conservar IDs existentes cuando sean destinos de enlaces. |
+| **CSS3 / Tailwind CSS** | Clases CSS en `kebab-case`, custom properties semánticas y estilos responsive. En frontend, los valores visuales se definen en los tokens de `app/globals.css` y se reutilizan desde los componentes. | VDS de 6.1 y MDN CSS — https://developer.mozilla.org/en-US/docs/Web/CSS. Evitar colores y valores visuales arbitrarios fuera de los tokens. |
+| **Solidity** | Contratos, structs, eventos y errores en `PascalCase`; funciones y variables en `camelCase`; constantes en `UPPER_SNAKE_CASE`. Declarar licencia SPDX, pragma, visibilidad y NatSpec en interfaces públicas. | Solidity Style Guide — https://docs.soliditylang.org/en/latest/style-guide.html. Compilador configurado: `0.8.28`. |
 | **SQL / TypeORM** | Tablas y columnas en `snake_case` mediante `SnakeNamingStrategy`; clases de entidad en `PascalCase`; cambios de esquema mediante migraciones versionadas con identificador temporal y descripción. No modificar una migración ya aplicada en un ambiente compartido. | Configuración TypeORM y migraciones de `src/migrations/`. |
-| **Gherkin** | Archivos `kebab-case.feature`, keywords y escenarios en inglés; una capacidad por `Feature` y un comportamiento por `Scenario`. Separar precondiciones (`Given`), acción (`When`) y resultado observable (`Then`). Usar `Scenario Outline` sólo para variantes con estructura común. | [Cucumber: Writing better Gherkin](https://cucumber.io/docs/bdd/better-gherkin/). El Sprint 1 dispone de cuatro features de Web Services y sus Steps; la ejecución funcional aprobó sus 20 escenarios y 80 pasos, como muestra la Figura 7.1.3-1. |
+| **Gherkin** | Archivos `kebab-case.feature`, keywords y escenarios en inglés; una capacidad por `Feature` y un comportamiento por `Scenario`. Separar precondiciones (`Given`), acción (`When`) y resultado observable (`Then`). Usar `Scenario Outline` sólo para variantes con estructura común. | Cucumber: Writing better Gherkin — https://cucumber.io/docs/bdd/better-gherkin/. El Sprint 1 dispone de cuatro features de Web Services y sus Steps; la ejecución funcional aprobó sus 20 escenarios y 80 pasos, como muestra la Figura 7.1.3-1. |
 | **Markdown / JSON / YAML** | Encabezados consistentes, enlaces relativos comprobables, imágenes con texto alternativo y recursos versionados. JSON válido sin comentarios; YAML con espacios, sin tabulaciones. | Convenciones del informe y configuración de cada repositorio. No incluir secretos ni evidencias con datos personales sin anonimizar. |
 
 La ejecución de `corepack pnpm test:bdd` seleccionó las pruebas etiquetadas para Sprint 1 y finalizó sin fallos: 20 escenarios y 80 pasos aprobados.
@@ -5352,13 +5352,13 @@ La configuración actual introduce dos precisiones frente al diagrama previo: la
 
 #### **Deployment Diagram del C4 Model**
 
-**Ambiente representado: integración objetivo en GCP, con Polygon Amoy como red de pruebas.** Los nodos cloud muestran la distribución prevista; no acreditan recursos activos. Se representan instancias de aplicaciones y sus nodos de ejecución, conforme al [C4 Deployment Diagram](https://c4model.com/diagrams/deployment).
+**Ambiente representado: integración objetivo en GCP, con Polygon Amoy como red de pruebas.** Los nodos cloud muestran la distribución prevista; no acreditan recursos activos. Se representan instancias de aplicaciones y sus nodos de ejecución, conforme al C4 Deployment Diagram — https://c4model.com/diagrams/deployment.
 
 ![Diagrama C4 de despliegue objetivo de VotoChain en GCP, exportado desde Visual Paradigm](assets/architecture/votochain-deployment.png)
 
 **Figura 7.1.4-1.** Distribución de las unidades desplegables de VotoChain en el ambiente de integración objetivo. Artifact Registry y Secret Manager son servicios de soporte del diseño previo; su incorporación a la configuración ejecutable sigue pendiente.
 
-La imagen corresponde a la exportación proporcionada desde Visual Paradigm. Las fuentes editables se conservan en [YAML](assets/architecture/votochain-deployment.yaml) y [PlantUML](assets/architecture/votochain-deployment.puml), con las declaraciones compatibles corregidas. El YAML es un modelo documental propio que incluye el código PlantUML; no es un manifiesto de GCP ni un esquema de importación C4 nativo verificado. Para editar el diagrama, abrir el [editor PlantUML / VPasCode](https://www.visual-paradigm.com/features/plantuml-editor/) y pegar el contenido del archivo `.puml`, que utiliza C4-PlantUML.
+La imagen corresponde a la exportación proporcionada desde Visual Paradigm. Las fuentes editables se conservan en YAML (`assets/architecture/votochain-deployment.yaml`) y PlantUML (`assets/architecture/votochain-deployment.puml`), con las declaraciones compatibles corregidas. El YAML es un modelo documental propio que incluye el código PlantUML; no es un manifiesto de GCP ni un esquema de importación C4 nativo verificado. Para editar el diagrama, abrir el editor PlantUML / VPasCode — https://www.visual-paradigm.com/features/plantuml-editor/ y pegar el contenido del archivo `.puml`, que utiliza C4-PlantUML.
 
 #### **Ambientes y estado de configuración**
 
@@ -5425,7 +5425,7 @@ pnpm start
 
 Definir `NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1` y `USE_MOCK_API=false` antes de construir. Para publicación, sustituir la URL por la del ambiente de destino y reconstruir. Validar con el backend el registro y login con contraseña antes de aceptar este flujo como operativo. El panel de padrón y la selección de un adaptador fake para membresías deben constar como limitaciones del incremento evaluado.
 
-**Landing — carpeta `votochain-web-landing`:** comprobar `node --check app.js`, conservar `index.html`, `terms.html`, `styles.css`, `app.js` y `assets/` en la raíz de `main` y abrir [la URL publicada en GitHub Pages](https://morocoders-arq-9056.github.io/votochain-web-landing/) por HTTPS. La captura de `Settings → Pages` facilitada por el equipo muestra `Deploy from a branch`, `main`, `/(root)` y `Enforce HTTPS`; [Actions](./assets/LandingPageDeploy.png) registra tres ejecuciones exitosas de `pages-build-deployment` sobre `main` (6 y 8 de octubre de 2026). La publicación debe comprobar cambio de idioma, enlaces legales, carga de imágenes y navegación móvil. El enlace de ingreso todavía apunta a `#inicio` y deberá enlazarse con la aplicación publicada; el formulario requiere un mecanismo real de recepción antes de anunciar envío efectivo.
+**Landing — carpeta `votochain-web-landing`:** comprobar `node --check app.js`, conservar `index.html`, `terms.html`, `styles.css`, `app.js` y `assets/` en la raíz de `main` y abrir la URL publicada en GitHub Pages — https://morocoders-arq-9056.github.io/votochain-web-landing/ por HTTPS. La captura de `Settings → Pages` facilitada por el equipo muestra `Deploy from a branch`, `main`, `/(root)` y `Enforce HTTPS`; ![Actions](./assets/LandingPageDeploy.png) registra tres ejecuciones exitosas de `pages-build-deployment` sobre `main` (6 y 8 de octubre de 2026). La publicación debe comprobar cambio de idioma, enlaces legales, carga de imágenes y navegación móvil. El enlace de ingreso todavía apunta a `#inicio` y deberá enlazarse con la aplicación publicada; el formulario requiere un mecanismo real de recepción antes de anunciar envío efectivo.
 
 ![Tres ejecuciones exitosas del despliegue de la Landing Page en GitHub Actions](./assets/LandingPageDeploy.png)
 
@@ -5470,7 +5470,7 @@ A continuacion se encuentra el sprint planning orientado a nuestro primer sprint
 
 #### **7.2.1.2. Sprint Backlog 1.**
 
-Para este primer Sprint, nuestro objetivo principal es desarrollar la **Landing Page de VotoChain** y desarrollar un avance del sistema base de la aplicación, asi como implementar las primeras funcionalidades. Para lograrlo, hemos creado tareas específicas para cada historia de usuario relacionada con la landing y algunas tecnicas relacionadas con el backend, las hemos asignado entre los integrantes del equipo. Además, para una mejor organización y seguimiento del Backlog, estamos utilizando la herramienta **Trello**  
+El Sprint 1 tuvo como objetivo desarrollar la **Landing Page de VotoChain** y las primeras funcionalidades de la aplicación. Trello se utilizó para asignar y dar seguimiento a las tareas. Los estados del tablero son históricos; un estado «Done» no sustituye la evidencia de ejecución.
 
 *Figura* <br>
 *Sprint 1 de VotoChain*
@@ -5478,7 +5478,7 @@ Para este primer Sprint, nuestro objetivo principal es desarrollar la **Landing 
   <img src="assets/evidencia_sprint_backlog_1.png" alt="PB" width="850">
 </p>
 
-Sprint Backlog 1 en Trello: https://trello.com/invite/b/6af8a081a686e39249e92fe5/ATTI2eaa94e361ed9fc3d5a592ca5143e41830ED0562/votochain-sprint-backlog-1 
+El Sprint Backlog 1 se gestionó en Trello; la tabla anterior conserva las tareas y estados registrados en el informe.
 
 | Sprint # | Sprint 1 |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -5734,7 +5734,7 @@ Sprint Backlog 1 en Trello: https://trello.com/invite/b/6af8a081a686e39249e92fe5
 
 El Sprint 1 compromete US-01–US-08: descubrimiento en landing, contacto, registro, verificación de correo, sesión, recuperación y registro/activación de comunidad. La revisión del **14/11/2026** identifica pruebas implementadas en backend y frontend, pero su existencia no acredita resultados aprobados. La trazabilidad siguiente se obtiene leyendo sus aserciones, no sólo sus nombres. Los commits citados son evidencia histórica de incorporación o actualización de pruebas; no prueban su ejecución durante la ventana del sprint.
 
-Repositorios de testing: [backend — test/](https://github.com/Morocoders-Arq-9056/votochain-api-backend/tree/develop/test) y [frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/tree/develop). No hay un repositorio de pruebas separado. El corte de código examinado es `f5cba27` en backend y `9cbcacb` en frontend, ambos en `develop`.
+Repositorios de pruebas: https://github.com/Morocoders-Arq-9056/votochain-api-backend/tree/b7d625b/test y frontend: https://github.com/Morocoders-Arq-9056/votochain-web-frontend/tree/90a1d22. No hay un repositorio de pruebas separado. Las ejecuciones locales iniciales usaron `f5cba27` y `9cbcacb`; la línea base de cierre incluye los cambios posteriores del 14/11 en `b7d625b` y `90a1d22`, respectivamente.
 
 ##### **Relación de pruebas existentes y alcance**
 
@@ -5753,32 +5753,42 @@ Repositorios de testing: [backend — test/](https://github.com/Morocoders-Arq-9
 | Componentes compartidos / US-01–US-07 | `components/atoms/{Button,Input,PasswordInput,OtpInput,ConsentCheckbox}.tsx` y tests existentes de Button, Input, PasswordInput y OtpInput | Controles reutilizados por formularios y accesibilidad en las pruebas disponibles. | No se identificó test específico de `ConsentCheckbox`; no se declara cobertura total de los formularios. |
 | Landing / US-01–US-03 | `app.js`, `index.html`, `terms.html` | Validación y traducciones implementadas; comprobación de sintaxis posible con Node.js. | No se identificó suite automatizada de aceptación; el formulario muestra éxito local y no envía una solicitud a un servicio. |
 
-##### **Acceptance Tests y BDD pendientes**
+##### **Pruebas de aceptación BDD**
 
-No se encontraron archivos `.feature`, Steps ni configuración de Cucumber en los repositorios examinados. Los `describe`/`it` de Vitest y las pruebas Supertest no equivalen a archivos Gherkin ejecutables. Por ello, el requisito BDD de la rúbrica permanece pendiente: deben implementarse escenarios de US-04 (registro válido/duplicado), US-05 (OTP correcto, vencido y consumido), US-06 (sesión válida/inválida), US-07 (recuperación confirmada) y US-08 (activación con/sin política), con sus Steps y reporte real. No se incluye aquí código `.feature` ficticio como evidencia de una suite inexistente. La creación de esa suite supone trabajo de implementación adicional en backend.
+La etiqueta `@sprint-1` selecciona 20 escenarios en Cucumber. Los steps y fixtures — https://github.com/Morocoders-Arq-9056/votochain-api-backend/tree/b7d625b/test/steps preparan datos y ejercitan la API. La ![captura de la ejecución del equipo](assets/PruebaTest.png), descrita en 7.1.3, registra **20 escenarios y 80 pasos aprobados**. Este resultado no acredita entrega real de correo, un recorrido completo en navegador ni la suite HTTP de Vitest; son comprobaciones distintas.
+
+| US | Feature | Comportamiento comprobado |
+|---|---|---|
+| US-04, US-06 | `authentication.feature` | Registro, contraseña inválida, duplicados, inicio, reemplazo y cierre de sesión. |
+| US-05 | `verification.feature` | Apertura y confirmación del desafío; rechazo por código incorrecto, expiración o falta de permiso de contacto. |
+| US-07 | `account-recovery.feature` | Solicitud de recuperación, restablecimiento con desafío confirmado, rechazo sin confirmación y cambio de correo. |
+| US-08 | `community.feature` | Registro de comunidad, consulta de estado y activación con o sin política de votación. |
+
+`voting.feature` no tiene la etiqueta `@sprint-1`; su existencia en la línea base no acredita ejecución de escenarios de votación en este sprint.
 
 ##### **Commits verificables relacionados con testing**
 
 | Repository | Branch examinada | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend) | develop | [81ef7f3](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/81ef7f3) | `feat(iam): classic-login with 10..16 policy and scrypt hash` | Sin cuerpo; actualiza pruebas IAM y persistencia junto con el cambio de autenticación. | 10/11/2026 |
-| votochain-api-backend | develop | [2234b2a](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/2234b2a) | `feat(core): verification recovery, voting acl and cross-context fixes` | Sin cuerpo; incorpora/actualiza pruebas de recuperación y flujos HTTP. | 10/11/2026 |
-| votochain-api-backend | develop | [6bd5288](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/6bd5288) | `feat(verification): challenge elapsed guard, consumer ACLs and real consent gate` | Incluye pruebas del agregado de desafío y su vencimiento, además del gate de consentimiento. Resumen del cuerpo. | 15/10/2026 |
-| votochain-api-backend | develop | [b9dcabf](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/b9dcabf) | `test(e2e): realign IAM persistence spec to the current model` | Ajusta el round-trip de roles al modelo persistido y retira la relación eliminada. Resumen del cuerpo. | 02/10/2026 |
-| [votochain-web-frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend) | develop | [e30bbb6](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/e30bbb6) | `feat(auth): add login register otp domain and ports` | Sin cuerpo; incluye pruebas de invariantes OTP. | 10/11/2026 |
-| votochain-web-frontend | develop | [b1cd9ca](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/b1cd9ca) | `feat(infra): add auth otp http and fake adapters` | Sin cuerpo; incluye tests de adaptadores y mapeo de errores. | 10/11/2026 |
-| votochain-web-frontend | develop | [2c68754](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/2c68754) | `feat(ui): add auth identity voting templates organisms and design tokens` | Sin cuerpo; incluye pruebas del formulario de nuevo secreto y componentes. | 10/11/2026 |
+| votochain-api-backend — https://github.com/Morocoders-Arq-9056/votochain-api-backend | develop | 81ef7f3 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/81ef7f3 | `feat(iam): classic-login with 10..16 policy and scrypt hash` | Sin cuerpo; actualiza pruebas IAM y persistencia junto con el cambio de autenticación. | 10/11/2026 |
+| votochain-api-backend | develop | 2234b2a — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/2234b2a | `feat(core): verification recovery, voting acl and cross-context fixes` | Sin cuerpo; incorpora/actualiza pruebas de recuperación y flujos HTTP. | 10/11/2026 |
+| votochain-api-backend | develop | 6bd5288 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/6bd5288 | `feat(verification): challenge elapsed guard, consumer ACLs and real consent gate` | Incluye pruebas del agregado de desafío y su vencimiento, además del gate de consentimiento. Resumen del cuerpo. | 15/10/2026 |
+| votochain-api-backend | develop | b9dcabf — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/b9dcabf | `test(e2e): realign IAM persistence spec to the current model` | Ajusta el round-trip de roles al modelo persistido y retira la relación eliminada. Resumen del cuerpo. | 02/10/2026 |
+| votochain-api-backend | develop | 1ff3bcf — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/1ff3bcf | `test(bdd): add Cucumber feature specs and API steps` | Añade especificaciones Gherkin y pasos de API. | 14/11/2026 |
+| votochain-api-backend | develop | ca55bc3 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/ca55bc3 | `test(api): add sprint one BDD coverage and fixtures` | Amplía la cobertura BDD del Sprint 1 e incorpora fixtures. | 14/11/2026 |
+| votochain-web-frontend — https://github.com/Morocoders-Arq-9056/votochain-web-frontend | develop | e30bbb6 — https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/e30bbb6 | `feat(auth): add login register otp domain and ports` | Sin cuerpo; incluye pruebas de invariantes OTP. | 10/11/2026 |
+| votochain-web-frontend | develop | b1cd9ca — https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/b1cd9ca | `feat(infra): add auth otp http and fake adapters` | Sin cuerpo; incluye tests de adaptadores y mapeo de errores. | 10/11/2026 |
+| votochain-web-frontend | develop | 2c68754 — https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/2c68754 | `feat(ui): add auth identity voting templates organisms and design tokens` | Sin cuerpo; incluye pruebas del formulario de nuevo secreto y componentes. | 10/11/2026 |
 
 La columna Branch identifica la rama local donde se inspeccionó el commit; no presume el nombre de la rama original que lo creó.
 
-##### **Ejecución reproducible y capturas**
+##### **Reproducción de pruebas**
 
-Ejecutar en PowerShell, guardando para cada captura la fecha, SHA, comando y resumen completo de tests aprobados/fallidos/omitidos. Un fallo de instalación o arranque es un bloqueo de ambiente y no un resultado de las aserciones.
+Ejecutar desde la raíz del repositorio indicado en cada bloque. Un fallo de instalación o arranque es un bloqueo de entorno, no un resultado de las aserciones.
 
 **Backend — unitarias del Sprint 1:**
 
 ```powershell
-Set-Location 'C:\Users\jhect\OneDrive\Documentos\GitHub\emergentes\votochain-api-backend'
 pnpm install --frozen-lockfile
 git rev-parse --short HEAD
 pnpm exec vitest run test/unit/verification/aggregates/verification-challenge.aggregate.spec.ts --reporter=verbose
@@ -5798,7 +5808,6 @@ pnpm exec vitest run --config vitest.config.e2e.ts test/iam-persistence.e2e-spec
 **Frontend — subconjunto relacionado con acceso y recuperación:**
 
 ```powershell
-Set-Location 'C:\Users\jhect\OneDrive\Documentos\GitHub\emergentes\votochain-web-frontend'
 pnpm install --frozen-lockfile
 git rev-parse --short HEAD
 pnpm exec vitest run lib/domain/otp/otp.vo.test.ts lib/infrastructure/api/otp.client.test.ts lib/infrastructure/api/auth.client.test.ts lib/infrastructure/api/access-error-mapping.test.ts components/organisms/NewSecretForm.test.tsx --reporter=verbose
@@ -5806,7 +5815,7 @@ pnpm exec vitest run lib/domain/otp/otp.vo.test.ts lib/infrastructure/api/otp.cl
 pnpm test --reporter=verbose
 ```
 
-Guardar capturas como `sprint-01-backend-unit.png`, `sprint-01-backend-http.png`, `sprint-01-backend-persistence.png` y `sprint-01-frontend-tests.png` dentro de `assets/` cuando se obtengan. Actualmente no se enlazan imágenes inexistentes. En la suite de persistencia, configurar también `DB_*` como variables de la consola: ese archivo consulta `process.env` directamente y no carga `.env` por sí mismo. El Compose usa su propia configuración; levantarlo no cambia automáticamente las variables de la consola.
+La suite de persistencia lee `DB_*` de las variables de la consola, no de `.env`. Docker Compose no exporta esas variables a la consola.
 
 **Resultado observado el 14/11/2026:** la suite completa del frontend se ejecutó con Vitest 5.0.5: **35 archivos aprobados, 1 fallido; 146 tests aprobados y 1 fallido, de 147; duración 55,88 s**. El fallo corresponde a `components/atoms/Textarea.test.tsx`, caso “marca el estado inválido cuando hay error”, por timeout de 5000 ms. No se ha determinado su causa ni se modificó el test para ocultar el fallo. Las dependencias locales del frontend se instalaron automáticamente durante la preparación de esa ejecución, sin cambios en sus archivos versionados. El intento de backend terminó antes de ejecutar aserciones porque no existe `node_modules` y `vitest` no está disponible; su estado es **bloqueado por preparación del entorno**, no aprobado ni fallido funcionalmente.
 
@@ -5828,9 +5837,9 @@ El incremento implementado incluye la landing bilingüe con información, térmi
 |---|---|---|---|
 | US-01–US-02 / landing | `votochain-web-landing/index.html` | Hero, navegación, funcionamiento, privacidad y cambio ES/EN en navegador. | Capturas locales de portada, funcionamiento y cambio de idioma obtenidas; privacidad pendiente de captura. |
 | US-03 / contacto | `#contacto` | Validación de campos y consentimiento; mensaje final identificado como demostración local. | No existe transmisión efectiva de la solicitud; no afirmar recepción por el equipo. |
-| US-04 / registro | `/registro` | Datos de ejemplo, validación y transición posterior. | Frontend no envía la contraseña requerida por el backend actual; integración bloqueada hasta alinear contratos. |
+| US-04 / registro | `/registro` | Datos de ejemplo, validación y transición posterior. | El adaptador de la línea base envía correo y contraseña después de 90a1d22 — https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/90a1d22; la captura corresponde al modo simulado. |
 | US-05 / OTP | `/verificar-correo`, `/solicitar-codigo`, `/ingresar-codigo` | Desafío vigente, error recuperable y confirmación real. | Hay UI y adaptador; correo backend `LogOnly`, entrega real pendiente. |
-| US-06 / acceso y cuenta | `/login`, `/cuenta` | Sesión iniciada y estado de cuenta; cierre de sesión. | Login frontend sin contraseña en el contrato actual; sesiones backend con ejecutor `Noop`. |
+| US-06 / acceso y cuenta | `/login`, `/cuenta` | Sesión iniciada y estado de cuenta; cierre de sesión. | El adaptador envía contraseña en el acceso local desde `90a1d22`. El artefacto de sesión de backend usa un adaptador `Noop`; el recorrido integrado no se acredita con la captura. |
 | US-07 / recuperación | Solicitud e ingreso de código y formulario de nuevo secreto | Cambio de secreto después de confirmar el desafío; errores visibles. | Pruebas parciales existentes; recorrido exitoso completo pendiente de demostración. |
 | US-08 / comunidad | API `/communities` y `/communities/{id}/policy` | Alta, política y cambio a `ACTIVE` mediante Swagger. | No se identificó ruta frontend de alta de comunidad entre las páginas actuales; mostrar API no sustituye la pantalla solicitada en T16. |
 
@@ -5864,30 +5873,30 @@ Las capturas se tomaron localmente el 14/11/2026. El frontend se ejecutó con `U
 
 **Figura 7.2.1.5-6.** Landing tras seleccionar el idioma inglés.
 
-**Preparación de la demostración:** servir la landing por HTTP; iniciar backend con `pnpm start:dev` y frontend con `pnpm dev` según 7.1.1. Para revisión visual aislada puede usarse `USE_MOCK_API=true`, identificando visiblemente que es un prototipo. El video del sprint deberá recorrer landing → registro → OTP → acceso/cuenta → comunidad/política, señalar los bloqueos y distinguir pasos simulados de respuestas reales. **Las capturas faltantes y la URL/duración del video siguen pendientes; no existe evidencia suficiente para declarar alcanzado todo el Sprint Goal.**
+**Alcance del Sprint Review:** las capturas documentan la navegación de la landing y las vistas de registro e inicio de sesión de la app en modo simulado. No se registró un enlace a un video del recorrido integrado landing → registro → OTP → acceso → comunidad y política; estas capturas no acreditan el objetivo completo.
 
 #### **7.2.1.6. Services Documentation Evidence for Sprint Review.**
 
 La API dispone de configuración Swagger/OpenAPI en `src/shared/infrastructure/documentation/openapi/configuration/swagger.setup.ts`, con tags, DTOs y anotaciones en los controladores del sprint. El 14/11/2026 se verificó que la documentación generada abre localmente y se inspeccionaron capturas de grupos de endpoints presentadas para esta revisión. Estas imágenes acreditan navegación e inventario documentado, no ejecución de operaciones. Algunos recursos de respuesta, como `ChallengeResource` y `CommunityResource`, no tienen propiedades anotadas con `@ApiProperty`; debe revisarse su representación real antes de declarar completos los esquemas. La declaración de Bearer en Swagger tampoco demuestra que exista un guard de autenticación aplicado.
 
-Repositorio: [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend). Base local propuesta en 7.1.1: `http://localhost:4000/api/v1`; [Swagger local](http://localhost:4000/api/docs). El puerto depende de `SERVER_PORT` y la documentación de `SWAGGER_PATH`; estas URLs son locales y no se ha verificado un despliegue público. En la tabla, `{id}` representa el identificador real devuelto por la operación previa; los cuerpos son JSON.
+Repositorio: votochain-api-backend — https://github.com/Morocoders-Arq-9056/votochain-api-backend. Base local propuesta en 7.1.1: `http://localhost:4000/api/v1`; Swagger local — http://localhost:4000/api/docs. El puerto depende de `SERVER_PORT` y la documentación de `SWAGGER_PATH`; estas URLs son locales y no se ha verificado un despliegue público. En la tabla, `{id}` representa el identificador real devuelto por la operación previa; los cuerpos son JSON.
 
 | US | Método y sintaxis de llamada | Parámetros / cuerpo de ejemplo | Respuesta y significado | Documentación |
 |---|---|---|---|---|
-| US-04 | `POST /api/v1/auth/sign-up` (también `POST /api/v1/users`) | `{"email":"demo@example.test","password":"S3gura-2026"}` | `201`, `UserResource`: identidad registrada, sin token ni contraseña; `400` validación y `409` duplicado. | [Swagger](http://localhost:4000/api/docs), tags `authentication` / `users` según configuración generada. |
-| US-06 | `POST /api/v1/auth/sign-in` | `{"email":"demo@example.test","password":"S3gura-2026","proofKind":"LOCAL"}` | `200`, usuario con `session: "SESSION_OPEN"`; `401` credenciales inválidas. Requiere estado de acceso habilitado. | [Swagger](http://localhost:4000/api/docs) |
-| US-06 | `POST /api/v1/auth/sign-out` | `{"email":"demo@example.test"}` | `204`, sin cuerpo; `404` usuario desconocido y `409` sin sesión abierta. | [Swagger](http://localhost:4000/api/docs) |
-| US-04–US-07 | `GET /api/v1/users/{id}` | Path `id=usr-…` | `200`, datos de usuario, correo verificado, roles y estado de sesión; `404` inexistente. | [Swagger](http://localhost:4000/api/docs) |
-| US-05 | `POST /api/v1/challenges` | `{"personId":"per-…","purpose":"email-verification"}` | `201`, desafío `OPEN`, intentos y vigencia; no devuelve código en claro. | [Swagger](http://localhost:4000/api/docs), tag `challenges`. |
-| US-07 | `POST /api/v1/challenges/by-email` | `{"email":"demo@example.test","purpose":"password-reset"}` | `201`, desafío; `404` correo desconocido, `400` formato inválido. | [Swagger](http://localhost:4000/api/docs) |
-| US-05, US-07 | `GET /api/v1/challenges/{id}` y `GET /api/v1/challenges?email=demo%40example.test&purpose=password-reset` | Path de desafío o query `purpose` y `email`/`personId`. | `200`, desafío o lista; `400` si faltan filtros del listado. | [Swagger](http://localhost:4000/api/docs) |
-| US-05 | `POST /api/v1/challenges/{id}/answers` | `{"code":"482913"}`; sustituir por el código de prueba vigente. | `200`, recurso de desafío con su estado real; `409` conflicto y `410` expiración según anotaciones del controlador. El ejemplo de código no es un OTP operativo. | [Swagger](http://localhost:4000/api/docs), tag `answers`. |
-| US-07 | `POST /api/v1/challenges/{id}/secret` | `{"newSecret":"N3ueva-2026"}`; desafío de recuperación `CONFIRMED`. | `200`, sin cuerpo útil; `404` si el desafío no permite recuperación. | [Swagger](http://localhost:4000/api/docs) |
-| US-07 | `PATCH /api/v1/users/{id}/secret` y `PATCH /api/v1/users/{id}/email` | `{"newSecret":"N3ueva-2026"}` o `{"newEmail":"otro@example.test"}`. | `200`; el cambio de correo deja pendiente su verificación. La vía PATCH directa no se documenta como si exigiera por sí misma el desafío de recuperación. | [Swagger](http://localhost:4000/api/docs) |
-| US-08 | `POST /api/v1/communities` | `{"name":"Comunidad Demo","domicile":"Lima, Peru","contact":"demo@example.test","adminPersonId":"per-…"}` | `201`, comunidad `REGISTERED` con administrador fundador y cabecera `Location`; `409` nombre duplicado. | [Swagger](http://localhost:4000/api/docs) |
-| US-08 | `PUT /api/v1/communities/{id}/policy` | `{"threshold":51,"basis":"members","majorityRule":"simple-majority"}` | `200`, comunidad con política; no cambia instantáneas de propuestas anteriores. | [Swagger](http://localhost:4000/api/docs), tag `policies`. |
-| US-08 | `PATCH /api/v1/communities/{id}/standing` | `{"standing":"ACTIVE"}` | `200`, comunidad activa; la suite espera `422` al activar sin política. Es la ruta actual de activación, no `POST .../activate` del backlog. | [Swagger](http://localhost:4000/api/docs) |
-| US-08 | `GET /api/v1/communities/{id}`, `GET .../{id}/policy`, `GET .../{id}/standing` | Path `id=com-…`. | `200`, comunidad, política o juicio de aceptación; `404` inexistente y política no definida según filtro del dominio. | [Swagger](http://localhost:4000/api/docs) |
+| US-04 | `POST /api/v1/auth/sign-up` (también `POST /api/v1/users`) | `{"email":"demo@example.test","password":"S3gura-2026"}` | `201`, `UserResource`: identidad registrada, sin token ni contraseña; `400` validación y `409` duplicado. | Swagger — http://localhost:4000/api/docs, tags `authentication` / `users` según configuración generada. |
+| US-06 | `POST /api/v1/auth/sign-in` | `{"email":"demo@example.test","password":"S3gura-2026","proofKind":"LOCAL"}` | `200`, usuario con `session: "SESSION_OPEN"`; `401` credenciales inválidas. Requiere estado de acceso habilitado. | Swagger — http://localhost:4000/api/docs |
+| US-06 | `POST /api/v1/auth/sign-out` | `{"email":"demo@example.test"}` | `204`, sin cuerpo; `404` usuario desconocido y `409` sin sesión abierta. | Swagger — http://localhost:4000/api/docs |
+| US-04–US-07 | `GET /api/v1/users/{id}` | Path `id=usr-…` | `200`, datos de usuario, correo verificado, roles y estado de sesión; `404` inexistente. | Swagger — http://localhost:4000/api/docs |
+| US-05 | `POST /api/v1/challenges` | `{"personId":"per-…","purpose":"email-verification"}` | `201`, desafío `OPEN`, intentos y vigencia; no devuelve código en claro. | Swagger — http://localhost:4000/api/docs, tag `challenges`. |
+| US-07 | `POST /api/v1/challenges/by-email` | `{"email":"demo@example.test","purpose":"password-reset"}` | `201`, desafío; `404` correo desconocido, `400` formato inválido. | Swagger — http://localhost:4000/api/docs |
+| US-05, US-07 | `GET /api/v1/challenges/{id}` y `GET /api/v1/challenges?email=demo%40example.test&purpose=password-reset` | Path de desafío o query `purpose` y `email`/`personId`. | `200`, desafío o lista; `400` si faltan filtros del listado. | Swagger — http://localhost:4000/api/docs |
+| US-05 | `POST /api/v1/challenges/{id}/answers` | `{"code":"482913"}`; sustituir por el código de prueba vigente. | `200`, recurso de desafío con su estado real; `409` conflicto y `410` expiración según anotaciones del controlador. El ejemplo de código no es un OTP operativo. | Swagger — http://localhost:4000/api/docs, tag `answers`. |
+| US-07 | `POST /api/v1/challenges/{id}/secret` | `{"newSecret":"N3ueva-2026"}`; desafío de recuperación `CONFIRMED`. | `200`, sin cuerpo útil; `404` si el desafío no permite recuperación. | Swagger — http://localhost:4000/api/docs |
+| US-07 | `PATCH /api/v1/users/{id}/secret` y `PATCH /api/v1/users/{id}/email` | `{"newSecret":"N3ueva-2026"}` o `{"newEmail":"otro@example.test"}`. | `200`; el cambio de correo deja pendiente su verificación. La vía PATCH directa no se documenta como si exigiera por sí misma el desafío de recuperación. | Swagger — http://localhost:4000/api/docs |
+| US-08 | `POST /api/v1/communities` | `{"name":"Comunidad Demo","domicile":"Lima, Peru","contact":"demo@example.test","adminPersonId":"per-…"}` | `201`, comunidad `REGISTERED` con administrador fundador y cabecera `Location`; `409` nombre duplicado. | Swagger — http://localhost:4000/api/docs |
+| US-08 | `PUT /api/v1/communities/{id}/policy` | `{"threshold":51,"basis":"members","majorityRule":"simple-majority"}` | `200`, comunidad con política; no cambia instantáneas de propuestas anteriores. | Swagger — http://localhost:4000/api/docs, tag `policies`. |
+| US-08 | `PATCH /api/v1/communities/{id}/standing` | `{"standing":"ACTIVE"}` | `200`, comunidad activa; la suite espera `422` al activar sin política. Es la ruta actual de activación, no `POST .../activate` del backlog. | Swagger — http://localhost:4000/api/docs |
+| US-08 | `GET /api/v1/communities/{id}`, `GET .../{id}/policy`, `GET .../{id}/standing` | Path `id=com-…`. | `200`, comunidad, política o juicio de aceptación; `404` inexistente y política no definida según filtro del dominio. | Swagger — http://localhost:4000/api/docs |
 
 **Ejemplos de respuestas ilustrativas basados en los recursos, no capturados de una ejecución:**
 
@@ -5918,10 +5927,10 @@ El alta identifica por separado al usuario técnico (`userId`) y a la persona (`
 
 | Repository | Branch examinada | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| votochain-api-backend | develop | [1497195](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/1497195) | `chore(root): add postgres typeorm docker bootstrap chore(shared): add application infrastructure interceptors` | Sin cuerpo. Contiene la configuración OpenAPI examinada; no es evidencia de Swagger desplegado. | 12/09/2026 |
-| votochain-api-backend | develop | [81ef7f3](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/81ef7f3) | `feat(iam): classic-login with 10..16 policy and scrypt hash` | Sin cuerpo. Actualiza contrato y anotaciones IAM relacionadas. | 10/11/2026 |
-| votochain-api-backend | develop | [2234b2a](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/2234b2a) | `feat(core): verification recovery, voting acl and cross-context fixes` | Sin cuerpo. Incluye cambios en los controladores de recuperación. | 10/11/2026 |
-| votochain-api-backend | develop | [c4e882e](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/c4e882e) | `refactor(community): extract standing command and harden persistence` | Extrae el comando de estado y centraliza parsing/persistencia. Resumen del cuerpo. | 02/10/2026 |
+| votochain-api-backend | develop | 1497195 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/1497195 | `chore(root): add postgres typeorm docker bootstrap chore(shared): add application infrastructure interceptors` | Sin cuerpo. Contiene la configuración OpenAPI examinada; no es evidencia de Swagger desplegado. | 12/09/2026 |
+| votochain-api-backend | develop | 81ef7f3 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/81ef7f3 | `feat(iam): classic-login with 10..16 policy and scrypt hash` | Sin cuerpo. Actualiza contrato y anotaciones IAM relacionadas. | 10/11/2026 |
+| votochain-api-backend | develop | 2234b2a — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/2234b2a | `feat(core): verification recovery, voting acl and cross-context fixes` | Sin cuerpo. Incluye cambios en los controladores de recuperación. | 10/11/2026 |
+| votochain-api-backend | develop | c4e882e — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/c4e882e | `refactor(community): extract standing command and harden persistence` | Extrae el comando de estado y centraliza parsing/persistencia. Resumen del cuerpo. | 02/10/2026 |
 
 **Verificación local de Swagger (14/11/2026):** `http://localhost:4000/api/docs` respondió correctamente usando un emulador local limitado para inicializar el servicio de Rekognition. No es un despliegue público ni habilita por sí solo todos los flujos de negocio. Las capturas revisadas muestran el inventario de usuarios, autenticación/notificaciones, consentimientos/desafíos, comunidades, membresías/propuestas, votos/biometría y billeteras/entregas. Son capturas de documentación generada, sin “Try it out” ni respuestas de operaciones.
 
@@ -5939,26 +5948,53 @@ Las siguientes capturas del Swagger local muestran los grupos de operaciones doc
 
 #### **7.2.1.7. Software Deployment Evidence for Sprint Review.**
 
+La publicación histórica acreditada es la landing en GitHub Pages — https://morocoders-arq-9056.github.io/votochain-web-landing/, desde `main`. La ![captura del despliegue](assets/LandingPageDeploy.png) conserva el registro de las ejecuciones de Pages de octubre, y 7.1.4 describe su configuración. Los registros de frontend simulado y Swagger local no acreditan el despliegue de la aplicación web ni de los servicios. No consta en esta línea base una URL de staging de esos componentes ni una dirección verificada del contrato en Amoy.
+
 #### **7.2.1.8. Team Collaboration Insights during Sprint.**
 
+Las métricas y capturas del TB2 registran actividad de los repositorios, no el esfuerzo ni el cumplimiento individual. El backend integró las pruebas BDD en su PR #1 y el frontend incorporó el ajuste de acceso local. En el informe, Héctor Ríos registró la configuración y el diagrama de despliegue (`3f4516d`), la entrevista VAL-01 (`114dcf9`), y las evidencias de pruebas, Swagger y ejecución local (`862870b`, `2c67d90`, `ba83f0e`), además de actualizar el Student Outcome (`f7214df`) y el Registro de Versiones (`75a80b8`). Esta atribución es documental: no le atribuye la implementación de los escenarios Cucumber ni del frontend de otros integrantes.
 
-### **7.2.X. Sprint n**
+### **7.2.2. Sprint 2**
 
-#### **7.2.X.1. Sprint Planning n.**
+**Línea base:** el trabajo ya versionado al 14/11/2026 corresponde al Sprint 1/TB2: informe `01bd26f`, backend `b7d625b` y frontend `90a1d22` en `develop`; landing `77f8a09` en `main`. Esta revisión documental del 02/12/2026 es posterior al corte. El alcance siguiente es una propuesta para TF1; no sustituye la planificación acordada por el equipo ni acredita ejecución.
 
-#### **7.2.X.2. Sprint Backlog n.**
+#### **7.2.2.1. Sprint Planning 2.**
 
-#### **7.2.X.3. Development Evidence for Sprint Review.**
+**Objetivo propuesto:** cerrar y demostrar en un entorno integrado el recorrido desde la landing hasta el acceso con correo verificado y la activación de una comunidad con política; después, validar el recorrido de votación verificable que el equipo comprometa. La retrospectiva técnica parte de la brecha entre vistas simuladas, pruebas aisladas y despliegue: el cierre exige evidencia enlazada por versión, entorno y flujo. No constan acuerdos de fechas, capacidad, velocidad, estimaciones ni responsables de Sprint 2 al corte.
 
-#### **7.2.X.4. Testing Suite Evidence for Sprint Review.**
+#### **7.2.2.2. Sprint Backlog 2.**
 
-#### **7.2.X.5. Execution Evidence for Sprint Review.**
+| Prioridad propuesta | Trabajo | Condición de aceptación |
+|---|---|---|
+| 1 | Integrar acceso desde la landing, registro, OTP y sesión (US-01, US-04–US-07). | La landing abre la app publicada; un usuario de prueba registra su cuenta, recibe y confirma el código e inicia sesión, sin adaptadores simulados en el recorrido acreditado. |
+| 2 | Demostrar alta de comunidad y política (US-08). | Registrar una comunidad, mostrar el rechazo de activación sin requisitos y confirmar el estado activo con una política válida. |
+| 3 | Preparar regresión y despliegue (TS-03, TS-04). | Registrar versiones, URLs, resultados de pruebas en ambiente aislado y capturas OpenAPI con solicitudes y respuestas de muestra. |
+| 4 | Validar el alcance de votación verificable que se comprometa. | Registrar un resultado reproducible de autorización, emisión y verificación de recibo, distinguiendo lo local de lo confirmado en red de pruebas. |
+| 5 | Cerrar la documentación y validación de TF1. | Vincular evidencias nuevas, entrevistas por segmento, videos requeridos y notas de revisión, sin reutilizar evidencia histórica como resultado del sprint. |
 
-#### **7.2.X.6. Services Documentation Evidence for Sprint Review.**
+#### **7.2.2.3. Development Evidence for Sprint Review.**
 
-#### **7.2.X.7. Software Deployment Evidence for Sprint Review.**
+La revisión de Héctor Ríos corrige el informe y reorganiza los artefactos UX. La landing incorporó el reproductor de YouTube del Video About-the-Product en Recursos y conservó el espacio de About-the-Team como próximo. El commit `db13ae3` se publicó en `main`: https://github.com/Morocoders-Arq-9056/votochain-web-landing/commit/db13ae3. Las funcionalidades previas no se contabilizan como desarrollo del Sprint 2.
 
-#### **7.2.X.8. Team Collaboration Insights during Sprint.**
+#### **7.2.2.4. Testing Suite Evidence for Sprint Review.**
+
+Las pruebas de 7.2.1.4 son la base de regresión. Para la landing, en el commit `db13ae3` se verificó la sintaxis de JavaScript y, mediante una prueba de DOM, la URL del reproductor, el enlace alternativo, el cambio ES/EN y la apertura del diálogo del equipo. YouTube devolvió los metadatos del video mediante oEmbed. Estas comprobaciones no sustituyen las pruebas del recorrido integrado del Sprint 2.
+
+#### **7.2.2.5. Execution Evidence for Sprint Review.**
+
+Las capturas de 7.2.1.5 corresponden al Sprint 1. La sección 7.4 incorpora el Video About-the-Product y un cuadro ilustrativo del alta de comunidad. Es una demostración del producto y no sustituye la evidencia del recorrido integrado del Sprint 2 ni acredita persistencia o ejecución del backend.
+
+#### **7.2.2.6. Services Documentation Evidence for Sprint Review.**
+
+El inventario OpenAPI de 7.2.1.6 fue verificado localmente durante el Sprint 1. No se acredita una nueva versión desplegada de la API ni interacciones Swagger de Sprint 2 con datos de muestra.
+
+#### **7.2.2.7. Software Deployment Evidence for Sprint Review.**
+
+La publicación histórica de la landing se conserva en 7.2.1.7. El despliegue de GitHub Pages del commit `db13ae3` finalizó correctamente y se verificó que la página publicada contiene el reproductor. URL: https://morocoders-arq-9056.github.io/votochain-web-landing/#video-producto. No se acredita la publicación final de la app, la API o el contrato.
+
+#### **7.2.2.8. Team Collaboration Insights during Sprint.**
+
+Los aportes documentados en este corte son la revisión del informe y la incorporación del video en la landing por Héctor Ríos (versiones 0.21 y 0.22). No se registran todavía métricas, actas o revisiones de equipo que permitan evaluar la colaboración de todo el Sprint 2.
 
 ## **7.3. Validation Interviews.**
 

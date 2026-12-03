@@ -6001,7 +6001,7 @@ Los aportes documentados en este corte son la revisión del informe y la incorpo
 ### **7.3.1. Diseño de Entrevistas.**
 
 #### Segmento: Propietarios / socios votantes
-- ¿Qué tan fácil te resultó registrarte y entender para qué servía VotaChain como votante?
+- ¿Qué tan fácil te resultó registrarte y entender para qué servía VotoChain como votante?
 - ¿Cómo fue tu experiencia al navegar desde el Landing hasta llegar a crear tu cuenta?
 - Al ver el aviso de “Te enviamos un código”, ¿entendiste para qué era y cuánto tiempo tenías?
 - ¿La pantalla de ingresar código de 6 dígitos te dejó claro cuántos intentos te quedaban?
@@ -6015,18 +6015,18 @@ Los aportes documentados en este corte son la revisión del informe y la incorpo
 - ¿Qué cambiarías en la experiencia visual o funcional para que el registro y verificación sea aún más claro o rápido de usar?
 
 #### Segmento: Directivas y administradores de juntas de propietarios / cooperativas
-- ¿Tu comunidad ya tenía una forma de registrarse y organizarse? ¿Qué cambió con VotaChain?
+- ¿Tu comunidad ya tenía una forma de registrarse y organizarse? ¿Qué cambió con VotoChain?
 - ¿Te resultó fácil registrar tu comunidad con nombre, domicilio y contacto?
 - ¿El formulario de registro te pareció claro para saber qué sigue después: definir política y activar?
 - ¿La opción de definir Política de votación (umbral, base, mayoría) fue fácil de entender?
 - ¿Entendiste que los cambios de política solo aplican a futuras votaciones y no cambian las abiertas?
 - ¿Consideras útil ver el historial de versiones de la política directamente en la plataforma?
-- ¿VotaChain te permite tener control sobre activar, suspender y reactivar tu comunidad?
+- ¿VotoChain te permite tener control sobre activar, suspender y reactivar tu comunidad?
 - ¿Qué tan clara te parece la insignia de estado Registrada / Activa / Suspendida / Archivada?
 - ¿Entendiste que Archivada es terminal solo-lectura y Suspendida bloquea miembros y votaciones?
 - ¿La tabla de Administradores te pareció ágil para nombrar por correo y quitar con confirmación?
 - ¿Crees que el diseño transmite formalidad y confianza suficiente para una junta o asociación?
-- ¿Qué funcionalidades crees que le hacen falta a VotaChain para facilitarte la gestión como admin?
+- ¿Qué funcionalidades crees que le hacen falta a VotoChain para facilitarte la gestión como administrador?
 
 ### **7.3.2. Registro de Entrevistas.**
 
@@ -6034,9 +6034,9 @@ Los aportes documentados en este corte son la revisión del informe y la incorpo
 
 | Código | Fecha | Segmento | Nombres y Apellidos | Edad | Distrito | Rol / relación con el problema | Modalidad | URL | Inicio | Duración | Captura | Estado |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| VAL-01 | 14/11/2026 | Propietarios / socios votantes | Gabriel Gordon | 20 | Lima (detalle pendiente) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-01](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A) | 00:00 | 05:00 min | `assets/VAL-01-captura.jpg` | Completada |
-| VAL-02 | 13/11/2026 | Propietarios / socios votantes | Cristina Sihuas | 21 | Lima (Magdalena) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-02](https://youtu.be/7DG4q57o6ZA) | 05:00 | 13:00 min | `assets/VAL-02-captura.png` | Completada |
-| VAL-03 | 14/11/2026 | Propietarios / socios votantes | Gabriel Mendoza | 22 | Lima (San Miguel) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-03](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt) | 00:00 | 06:50 min | `assets/VAL-03-captura.png` | Completada |
+| VAL-01 | 14/11/2026 | Propietarios / socios votantes | Gabriel Gordon | 20 | Lima (detalle pendiente) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-01 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A | 00:00 | 05:00 min | `assets/VAL-01-captura.jpg` | Completada |
+| VAL-02 | 13/11/2026 | Propietarios / socios votantes | Cristina Sihuas | 21 | Lima (Magdalena) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-02 — https://youtu.be/7DG4q57o6ZA | 05:00 | 13:00 min | `assets/VAL-02-captura.png` | Completada |
+| VAL-03 | 14/11/2026 | Propietarios / socios votantes | Gabriel Mendoza | 22 | Lima (San Miguel) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-03 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt | 00:00 | 06:50 min | `assets/VAL-03-captura.png` | Completada |
 
 
 **Ficha individual - VAL-01 (Propietarios / socios votantes)**
@@ -6044,7 +6044,7 @@ Los aportes documentados en este corte son la revisión del informe y la incorpo
 | Campo | Contenido |
 |---|---|
 | Código de entrevista | **VAL-01** |
-| Datos del participante | Gabriel Gordon. Propietario / socio votante. |
+| Datos del participante | Gabriel Gordon. Propietario / socio votante. Edad y distrito no registrados en la ficha original. |
 | Hora de inicio y duración | Inicio: 00:00 \| Duración: 05:00 min (bloques documentados: 00:00 – 04:57) |
 | Enlace de grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A |
 | Evidencia gráfica | <p align="center"><img src="./assets/VAL-01-captura.jpg" alt="Captura VAL-01" width="500"/></p> |
@@ -6082,123 +6082,18 @@ Los aportes documentados en este corte son la revisión del informe y la incorpo
 | Código de entrevista | **VAL-03** |
 | Datos del participante | Gabriel Mendoza. 22 años. San Miguel, Lima. Propietario / socio votante. |
 | Hora de inicio y duración | Inicio: 00:00 \| Duración: 06:50 min (demostración: 00:00 – 02:50; preguntas y respuestas: 02:50 – 06:50) |
-| Enlace de grabación | [Grabación VAL-03](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt) |
+| Enlace de grabación | Grabación VAL-03 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt |
 | Evidencia gráfica | <p align="center"><img src="./assets/VAL-03-captura.png" alt="Captura VAL-03" width="500"/></p> |
 | Consentimiento | El participante autorizó la realización y grabación de la entrevista de validación con fines académicos. |
 | Contexto narrado | En esta entrevista de validación, Gabriel Mendoza, propietario / socio votante de San Miguel, Lima, observa una demostración de VotoChain mediante pantalla compartida durante los primeros 02:50 minutos y luego responde las preguntas sobre registro, verificación y acceso. Considera que el propósito de la plataforma es claro, que la navegación desde el Landing hasta el registro es fluida y que el diseño transmite formalidad y confianza para participar en votaciones de su edificio o junta sin asistir presencialmente. Identifica oportunidades de mejora en la visibilidad del tiempo de vigencia del código OTP, los intentos restantes, la espera para reenviar el código y la orientación posterior a la verificación del correo. |
-| Observaciones por bloque temporal | Distribución temporal aproximada de las respuestas, pendiente de cotejo con la grabación.<br>• **00:00 – 02:50:** Demostración de la aplicación mediante pantalla compartida, previa al inicio de las preguntas.<br>• **02:50 – 03:25:** Valora el registro como fácil e intuitivo; comprende que VotoChain permite votar de forma transparente y remota en su edificio o junta. Describe la navegación desde el Landing como fluida y directa, con botones de acción visibles y un formulario que solicita lo necesario.<br>• **03:25 – 03:45:** Entiende que el código valida la titularidad de su correo y que tiene una vigencia limitada; propone una cuenta regresiva visible para reconocer cuánto tiempo falta para que expire.<br>• **03:45 – 04:05:** Señala que el contador de intentos pasó desapercibido hasta que ingresó un dígito incorrecto y apareció el aviso; sugiere mostrar los intentos disponibles desde el inicio, debajo de las casillas.<br>• **04:05 – 04:25:** Indica que el reenvío funcionó correctamente y que el nuevo código llegó rápido; recomienda mostrar un contador de espera, como «Reenviar en 30s», para evitar clics repetidos.<br>• **04:25 – 04:55:** Explica que al principio asoció verificar el correo con poder votar, pero al entrar al panel comprendió que también debe estar vinculado o aceptado en una junta. Propone explicar ese siguiente paso con un mensaje breve.<br>• **04:55 – 05:10:** Considera el Login claro y limpio; la estructura habitual de correo y contraseña le permite entender cómo ingresar sin dificultad.<br>• **05:10 – 05:30:** Comprende que iniciar sesión en otro dispositivo cierra la sesión anterior; percibe esta política como una medida de seguridad que le da control sobre su cuenta.<br>• **05:30 – 05:50:** Valora que «Mi cuenta / Seguridad» centralice el estado de verificación, el rol asignado y el historial de accesos; considera que esta información ayuda a reconocer si alguien más usa su cuenta.<br>• **05:50 – 06:10:** La paleta de colores, la tipografía y el orden de los elementos le transmiten seriedad y profesionalismo, acordes con decisiones importantes de una comunidad.<br>• **06:10 – 06:25:** Se siente cómodo verificando su correo desde la plataforma; el código de seis dígitos le resulta seguro y familiar por su similitud con trámites digitales y aplicaciones bancarias.<br>• **06:25 – 06:50:** Resume sus mejoras prioritarias: temporizador visible del código OTP, indicador fijo de intentos restantes y una guía breve de dos pasos tras verificar el correo para entender qué sigue mientras la directiva lo habilita en la comunidad. |
+| Observaciones por bloque temporal | Síntesis de respuestas por intervalos aproximados.<br>• **00:00 – 02:50:** Demostración de la aplicación mediante pantalla compartida, previa al inicio de las preguntas.<br>• **02:50 – 03:25:** Valora el registro como fácil e intuitivo; comprende que VotoChain permite votar de forma transparente y remota en su edificio o junta. Describe la navegación desde el Landing como fluida y directa, con botones de acción visibles y un formulario que solicita lo necesario.<br>• **03:25 – 03:45:** Entiende que el código valida la titularidad de su correo y que tiene una vigencia limitada; propone una cuenta regresiva visible para reconocer cuánto tiempo falta para que expire.<br>• **03:45 – 04:05:** Señala que el contador de intentos pasó desapercibido hasta que ingresó un dígito incorrecto y apareció el aviso; sugiere mostrar los intentos disponibles desde el inicio, debajo de las casillas.<br>• **04:05 – 04:25:** Indica que el reenvío funcionó correctamente y que el nuevo código llegó rápido; recomienda mostrar un contador de espera, como «Reenviar en 30s», para evitar clics repetidos.<br>• **04:25 – 04:55:** Explica que al principio asoció verificar el correo con poder votar, pero al entrar al panel comprendió que también debe estar vinculado o aceptado en una junta. Propone explicar ese siguiente paso con un mensaje breve.<br>• **04:55 – 05:10:** Considera el Login claro y limpio; la estructura habitual de correo y contraseña le permite entender cómo ingresar sin dificultad.<br>• **05:10 – 05:30:** Comprende que iniciar sesión en otro dispositivo cierra la sesión anterior; percibe esta política como una medida de seguridad que le da control sobre su cuenta.<br>• **05:30 – 05:50:** Valora que «Mi cuenta / Seguridad» centralice el estado de verificación, el rol asignado y el historial de accesos; considera que esta información ayuda a reconocer si alguien más usa su cuenta.<br>• **05:50 – 06:10:** La paleta de colores, la tipografía y el orden de los elementos le transmiten seriedad y profesionalismo, acordes con decisiones importantes de una comunidad.<br>• **06:10 – 06:25:** Se siente cómodo verificando su correo desde la plataforma; el código de seis dígitos le resulta seguro y familiar por su similitud con trámites digitales y aplicaciones bancarias.<br>• **06:25 – 06:50:** Resume sus mejoras prioritarias: temporizador visible del código OTP, indicador fijo de intentos restantes y una guía breve de dos pasos tras verificar el correo para entender qué sigue mientras la directiva lo habilita en la comunidad. |
 | Hallazgos | Se valida la claridad de la propuesta de valor para el votante, la facilidad del registro, la fluidez de la navegación desde el Landing, la comprensión del Login y de la política de sesión única, la utilidad de «Mi cuenta / Seguridad» y la confianza visual del diseño. La verificación del correo mediante código de seis dígitos se percibe como segura y familiar. Se detectan oportunidades de mejora en la visibilidad de la vigencia del OTP y los intentos restantes, la indicación del tiempo de espera para reenviar el código y la explicación de la diferencia entre correo verificado y habilitación para votar en una comunidad. |
 | Implicancia para requisitos y UX | 1) Mostrar una cuenta regresiva visible de la vigencia del código OTP en la pantalla de verificación.<br>2) Mantener visible el indicador de intentos restantes desde el inicio, debajo de las casillas de ingreso, sin esperar a que ocurra un error.<br>3) Mostrar el tiempo de espera para el reenvío con una etiqueta clara, como «Reenviar en Xs», para evitar clics repetidos.<br>4) Incorporar una guía breve de dos pasos tras verificar el correo que explique la vinculación o aceptación en la comunidad y la posterior habilitación para participar en sus votaciones. |
 
 
 #### **Segmento: Directivas y administradores de juntas de propietarios / cooperativas**
 
-*(Pendiente de incorporar las fichas y evidencias de validación correspondientes al segmento de directivas y administradores).*
-
-### **7.3.3. Evaluaciones según heurísticas.**
-
-##### SITE o APP A EVALUAR: VotoChain
-
-##### TAREAS A EVALUAR:
-
-- Comprender la propuesta de valor de VotoChain desde la Landing Page
-- Navegar desde la Landing Page hasta el registro de una cuenta
-- Comprender el envío y la vigencia del código OTP
-- Identificar los intentos restantes para ingresar el código de verificación
-- Utilizar la opción de reenvío del código OTP
-- Comprender la diferencia entre verificar el correo y estar habilitado para votar en una comunidad
-- Iniciar sesión y comprender la política de sesión única por dispositivo
-- Consultar el estado de la cuenta, los roles y el historial de sesiones
-
-#### ESCALA DE SEVERIDAD
-
-| Nivel | Descripción                                                                                   |
-| ----- | --------------------------------------------------------------------------------------------- |
-| 1     | Problema superficial: fácilmente superado o poco frecuente. No requiere corrección inmediata. |
-| 2     | Problema menor: puede dificultar algo la experiencia. Se recomienda corregir pronto.          |
-| 3     | Problema mayor: frecuente o difícil de superar. Debe corregirse con prioridad.                |
-| 4     | Problema muy grave: impide el uso normal. Requiere solución inmediata.                        |
-
-#### TABLA RESUMEN DE HALLAZGOS HEURÍSTICOS
-
-| #  | Problema                                                                                                        | Severidad | Heurística violada                                                  |
-| -- | --------------------------------------------------------------------------------------------------------------- | --------- | ------------------------------------------------------------------- |
-| 1  | El temporizador de vigencia del código OTP tiene poca visibilidad.                                              | 3         | Visibilidad del estado del sistema (Nielsen #1)                     |
-| 2  | El indicador de intentos restantes pasa desapercibido.                                                          | 3         | Visibilidad del estado del sistema (Nielsen #1)                     |
-| 3  | El estado de espera para reenviar el código OTP no es suficientemente claro.                                    | 2         | Visibilidad del estado del sistema (Nielsen #1)                     |
-| 4  | No se explica claramente que verificar el correo no habilita automáticamente al usuario para votar.             | 3         | Correspondencia entre el sistema y el mundo real (Nielsen #2)       |
-| 5  | El campo de ingreso del código OTP podría facilitar más su reconocimiento y digitación.                         | 2         | Reconocimiento antes que recuerdo (Nielsen #6)                      |
-| 6  | El botón «Ingresar» de la Landing Page no dirige directamente al acceso o registro.                             | 2         | Consistencia y estándares (Nielsen #4)                              |
-
-<br>
-
-#### PROBLEMA #1: Baja visibilidad del temporizador de vigencia del código OTP
-
-- Severidad: 3 <br>
-- Heurística violada: Visibilidad del estado del sistema (Nielsen #1) <br>
-- Descripción:
-Durante las entrevistas VAL-02 y VAL-03, las participantes identificaron que el tiempo de vigencia del código OTP no destacaba lo suficiente en la pantalla de verificación. Aunque el temporizador estaba presente, era necesario prestar atención para reconocer cuánto tiempo quedaba antes de que el código expirara. Esta situación puede generar incertidumbre, especialmente en usuarios que necesitan más tiempo para leer o ingresar el código, como propietarios de mayor edad.
-- Recomendación:
-Incrementar el tamaño y contraste visual del temporizador, incorporando una cuenta regresiva claramente visible que permita identificar cuánto tiempo queda para utilizar el código OTP.
-
-#### PROBLEMA #2: Baja visibilidad del indicador de intentos restantes
-
-- Severidad: 3 <br>
-- Heurística violada: Visibilidad del estado del sistema (Nielsen #1) <br>
-- Descripción:
-En las entrevistas VAL-02 y VAL-03 se identificó que el indicador de intentos restantes no resulta suficientemente visible desde el inicio del proceso de verificación. En el caso de VAL-03, el participante señaló que recién notó esta información después de ingresar un dígito incorrecto y recibir un aviso. Esto dificulta que el usuario conozca anticipadamente cuántas oportunidades tiene para ingresar correctamente su código, lo que puede generar inseguridad durante el proceso.
-- Recomendación:
-Mantener el indicador de intentos restantes en una posición visible debajo de las casillas del código OTP, utilizando un tamaño de fuente y contraste adecuados para que el usuario pueda reconocer esta información sin necesidad de cometer un error.
-
-#### PROBLEMA #3: Estado de espera poco claro al reenviar el código OTP
-
-- Severidad: 2 <br>
-- Heurística violada: Visibilidad del estado del sistema (Nielsen #1) <br>
-- Descripción:
-Durante las entrevistas VAL-02 y VAL-03 se observó que el botón de reenvío del código OTP puede generar confusión mientras se encuentra activo el tiempo de espera. Aunque la funcionalidad opera correctamente, el usuario puede interpretar que el botón no responde cuando intenta solicitar un nuevo código. La ausencia de una indicación suficientemente explícita sobre el tiempo que debe esperar puede provocar intentos repetidos de interacción.
-- Recomendación:
-Mostrar un contador visible en el propio botón o junto a él, utilizando un mensaje contextual como «Reenviar en 30s». Una vez finalizado el tiempo de espera, el botón debe recuperar su estado habilitado y permitir solicitar un nuevo código.
-
-#### PROBLEMA #4: Falta de orientación sobre la habilitación para votar después de verificar el correo
-
-- Severidad: 3 <br>
-- Heurística violada: Correspondencia entre el sistema y el mundo real (Nielsen #2) <br>
-- Descripción:
-En las entrevistas VAL-02 y VAL-03 se identificó una confusión inicial entre verificar la titularidad del correo electrónico y obtener acceso a las votaciones de una comunidad. Los participantes interpretaron inicialmente que completar la verificación del correo les permitiría acceder directamente a las votaciones. Sin embargo, posteriormente comprendieron que también necesitan estar vinculados o aceptados en el padrón de propietarios de su comunidad por parte de la directiva o administrador. Esta diferencia no se comunica de manera suficientemente explícita durante el flujo, lo que puede generar expectativas incorrectas sobre el funcionamiento de la plataforma.
-- Recomendación:
-Incorporar un mensaje contextual después de verificar el correo que explique que este proceso confirma la titularidad de la cuenta, pero que para participar en las votaciones el propietario debe estar previamente vinculado o aceptado en el padrón de su comunidad. También se recomienda incluir una breve guía de dos pasos que explique qué debe ocurrir después de la verificación.
-
-#### PROBLEMA #5: Distribución poco optimizada del campo de ingreso del código OTP
-
-- Severidad: 2 <br>
-- Heurística violada: Reconocimiento antes que recuerdo (Nielsen #6) <br>
-- Descripción:
-Durante la entrevista VAL-01, el participante propuso dividir el campo de ingreso del código OTP de seis dígitos en seis casillas individuales. Esta observación evidencia una oportunidad para mejorar la legibilidad y facilitar el reconocimiento de cada dígito durante la verificación. Aunque el participante comprendió el funcionamiento del código, una distribución visual más clara podría hacer que el proceso resulte más intuitivo y reducir posibles errores de digitación.
-- Recomendación:
-Implementar seis casillas individuales para el ingreso del código OTP, manteniendo una distribución ordenada y permitiendo que el usuario identifique fácilmente los dígitos ingresados. Se recomienda incorporar el avance automático entre casillas y permitir pegar el código completo.
-
-#### PROBLEMA #6: Acceso indirecto desde el botón «Ingresar» de la Landing Page
-
-- Severidad: 2 <br>
-- Heurística violada: Consistencia y estándares (Nielsen #4) <br>
-- Descripción:
-Durante la entrevista VAL-01, el participante sugirió que el botón «Ingresar», ubicado en el menú principal de la Landing Page, debería dirigir directamente hacia las opciones de inicio de sesión o registro. Aunque la navegación general desde la Landing Page fue considerada clara y fluida, esta interacción representa una oportunidad para hacer más directo el acceso de los usuarios que ya conocen la plataforma o desean crear una cuenta.
-- Recomendación:
-Configurar el botón «Ingresar» para que redirija directamente a la pantalla de inicio de sesión, incorporando desde allí una opción claramente visible para registrarse si el usuario todavía no tiene una cuenta.
-
-<br>
-
-#### SÍNTESIS DE LA EVALUACIÓN
-
-Las entrevistas de validación muestran una percepción favorable de los flujos de acceso de VotoChain. Los tres participantes comprendieron la finalidad de la plataforma y valoraron positivamente la navegación, el diseño visual y la formalidad que transmite el proceso de registro.
-
-También se identificaron aspectos positivos importantes:
-- La propuesta de valor de VotoChain se comprende con facilidad.
-- La navegación desde la Landing Page hasta el registro resulta fluida.
-- El código OTP se percibe como un mecanismo familiar y seguro.
-- La política de sesión única por dispositivo transmite una mayor sensación de seguridad.
-- La sección «Mi cuenta / Seguridad» permite consultar información relevante sobre el estado de la cuenta.
-
+El informe no registra entrevistas de **validación** de este segmento. Las entrevistas de descubrimiento del Capítulo II no se contabilizan como validación del prototipo.
 
 ## **7.4. Video About-the-Product.**
 
@@ -6222,7 +6117,7 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 
 2.- Coherencia arquitectónica y trazabilidad: Se alinearon los requisitos funcionales con los componentes del sistema, manteniendo la separación de responsabilidades y las decisiones de seguridad, privacidad y verificabilidad definidas en la arquitectura estratégica.
 
-3.- Experiencia de usuario estructurada (UX/UI): Se desarrollaron wireframes y mockups para las interfaces web y móviles, aplicando guías de estilo y una arquitectura de información orientada a facilitar la interacción de administradores y votantes.
+3.- Experiencia de usuario estructurada (UX/UI): Se desarrollaron wireframes y mock-ups para las interfaces web, con adaptaciones responsivas para pantallas móviles. No se desarrolló una aplicación móvil nativa.
 
 4.- Flujos funcionales y avance de implementación: Los Wireflow Diagrams y User Flow Diagrams permitieron representar los recorridos e interacciones del sistema. Asimismo, se implementó la Landing Page responsiva, estableciendo una base para el desarrollo posterior de la aplicación.
 
@@ -6236,15 +6131,45 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 
 4.- Validación con usuarios y oportunidades de mejora: Las entrevistas de validación aportan observaciones sobre los flujos de registro, verificación y acceso, y permiten contrastar la experiencia propuesta con las necesidades identificadas. La evidencia reunida constituye una base para priorizar ajustes de usabilidad y continuar la evaluación de los prototipos.
 
-5.- Alcance de las evidencias del entregable: El informe integra diseño, configuración, implementación y validación en una trazabilidad común. Para cerrar la revisión del producto, deben completarse las evidencias aún no incorporadas en las secciones de despliegue, colaboración del sprint, evaluación heurística y video About-the-Product; por tanto, esas actividades no se presentan como resultados concluidos.
+5.- Alcance de las evidencias del entregable: Se registraron pruebas BDD, la publicación de la landing y el Video About-the-Product. El informe no acredita el despliegue integrado de la app y la API ni la confirmación del ledger en Amoy. Los videos About-the-Team y del prototipo están pendientes.
+
+### Contraste con el problema y las hipótesis Lean UX
+
+El problema de partida fue verificar cuórum e identidad, reducir impugnaciones y permitir participar a quienes no asisten presencialmente. La línea base ofrece diseño navegable y componentes para parte de ese problema. Las entrevistas de validación muestran que los participantes comprendieron la propuesta y el acceso, pero detectaron dificultades con la visibilidad de la vigencia del OTP, los intentos restantes y la diferencia entre verificar el correo y ser elegible para votar. Ese resultado orienta ajustes de UX; no mide impacto en una asamblea real.
+
+| Hipótesis | Criterio original | Resultado al corte |
+|---|---|---|
+| H1 · Confianza en la identidad | ≥80 % percibe mayor confianza que con el método anterior. | Se recogieron percepciones favorables del acceso y OTP; no se midió confianza en biometría mediante encuesta postasamblea. |
+| H2 · Menos impugnaciones | Reducción ≥50 % respecto del histórico manual. | El diseño y el código prevén evidencia de voto; no hay datos de una asamblea piloto ni comparación de reclamos. |
+| H3 · Mayor participación remota | Pasar de un cuórum histórico aproximado de 45 % a más de 65 %. | No se efectuó una medición de cuórum en piloto. La navegación web no demuestra aumento de participación. |
+| H4 · Adopción por directivas | ≥70 % configura una asamblea sin soporte adicional. | El prototipo representa la configuración, pero no se registraron pruebas de esa tarea con el segmento de directivas. |
+
+Los supuestos sobre acceso a cámara e internet, disposición a compartir datos bajo consentimiento, posibilidad de cogestión, reglas internas, costos y latencia tampoco quedan confirmados por las capturas o las pruebas automatizadas.
+
+### Papel de las tecnologías emergentes
+
+- **Polygon y EIP-712:** el contrato versionado — https://github.com/Morocoders-Arq-9056/votochain-api-backend/blob/b7d625b/contracts/contracts/VotoChainLedger.sol incorpora firma de datos de voto estructurados y registro de compromisos. EIP-712 vincula el mensaje al dominio del contrato y la cadena; no verifica identidad ni elegibilidad por sí solo. Polygon Amoy permite comprobar la entrega y el recibo en una red de pruebas, pero la configuración versionada no prueba que se haya ejecutado una transacción. Antes de un piloto se debe revisar la posibilidad de vincular una dirección con un voto revelado.
+- **Verificación biométrica:** el cambio de integración — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/e5238c4 incorpora adaptadores para OCR documental y comparación facial. El OTP solo acredita acceso al canal de correo; no reemplaza la verificación de identidad. La precisión, la accesibilidad del flujo, el consentimiento y el tratamiento de datos deben validarse en un entorno controlado.
+
+### Recomendaciones para el Roadmap
+
+1. Cerrar primero la integración de ingreso, OTP, sesión y activación de comunidad en staging; documentar los casos de aceptación y el video de navegación.
+2. Validar el flujo de votación y su recibo en una red de pruebas, midiendo latencia, costo y fallos de entrega; revisar el diseño de privacidad antes de incorporar datos reales.
+3. Reclutar directivas y propietarios para un piloto consentido. Registrar una línea base de asambleas manuales y medir los cuatro criterios Lean UX sin extrapolar resultados de prototipo.
+
+### Video About-the-Team
+
+El Video About-the-Team aún no se ha producido. Su grabación, publicación y registro en el informe están pendientes. El Video About-the-Product y la exposición parcial no lo sustituyen.
 
 # **Anexos**
 
 ## Anexo A – Videos de Exposiciones
 | Entrega | Título | URL | Duración | Integrantes |
 |---|---|---|---|---|
-| TB1 | Sustentación TB1 – VotoChain | Pendiente TF | Pendiente TF | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
-| TF | Sustentación TF – VotoChain (presentación a cámara + demo en herramienta/YouTube) | Pendiente TF | Pendiente TF | Equipo completo |
+| TB1 | Sustentación TB1 – VotoChain | No consta enlace | No registrada | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
+| Entrega parcial | Video de entrega parcial | Ver en YouTube — https://youtu.be/T7yzk-yKodk | No registrada | No registrados en el anexo original |
+| TB2 | Sustentación TB2 – VotoChain | No consta enlace | No registrada | No registrados |
+| TF1 | Sustentación final – VotoChain | No consta enlace | No registrada | Equipo completo (previsto) |
 
 Nomenclatura exigida: `TF_1ASI0728_202620_TF`, `TF_1ASI0728_202620_KEYNOTE`, `TF_1ASI0728_202620_PERFORMANCE`, `TF_1ASI0728_202620_VIDEO`.
 
@@ -6261,7 +6186,7 @@ Nomenclatura exigida: `TF_1ASI0728_202620_TF`, `TF_1ASI0728_202620_KEYNOTE`, `TF
 
 https://youtu.be/T7yzk-yKodk
 
-# **Referencias**
+# **Bibliografía**
 
 | Referencia | Uso en el informe |
 |---|---|

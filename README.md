@@ -261,6 +261,15 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
       - 7.2.1.6. Services Documentation Evidence for Sprint Review.
       - 7.2.1.7. Software Deployment Evidence for Sprint Review.
       - 7.2.1.8. Team Collaboration Insights during Sprint.
+    - 7.2.2. Sprint 2
+      - 7.2.2.1. Sprint Planning 2.
+      - 7.2.2.2. Sprint Backlog 2.
+      - 7.2.2.3. Development Evidence for Sprint Review.
+      - 7.2.2.4. Testing Suite Evidence for Sprint Review.
+      - 7.2.2.5. Execution Evidence for Sprint Review.
+      - 7.2.2.6. Services Documentation Evidence for Sprint Review.
+      - 7.2.2.7. Software Deployment Evidence for Sprint Review.
+      - 7.2.2.8. Team Collaboration Insights during Sprint.
   - 7.3. Validation Interviews.
     - 7.3.1. Diseño de Entrevistas.
     - 7.3.2. Registro de Entrevistas.
@@ -960,7 +969,7 @@ El Product Backlog prioriza valor de negocio y aprendizaje del producto. Por esa
 | 18 | US-28 | Auditar resultados y evidencia | Permitir comprobar conteos, cuórum, firmas y referencias blockchain. | 5 |
 | 19 | US-02 | Explorar funcionamiento, confianza y privacidad | Explicar el flujo completo, la protección de datos y el valor para cada segmento. | 3 |
 | 20 | US-04 | Registrar una cuenta | Crear la identidad técnica desde una persona y un correo disponibles. | 3 |
-| 21 | US-05 | Verificar el correo mediante   | Confirmar la posesión del canal mediante desafíos temporales de un solo uso. | 5 |
+| 21 | US-05 | Verificar el correo mediante OTP | Confirmar la posesión del canal mediante desafíos temporales de un solo uso. | 5 |
 | 22 | US-06 | Iniciar y cerrar sesión | Gestionar una única sesión abierta y respetar el estado de acceso. | 5 |
 | 23 | US-09 | Mantener datos y administradores de la comunidad | Actualizar la configuración y las personas encargadas de administrar la comunidad. | 5 |
 | 24 | US-13 | Asignar unidad y rol comunitario | Representar la unidad y la función de cada miembro sin mezclar tipos de rol. | 3 |
@@ -975,6 +984,13 @@ El Product Backlog prioriza valor de negocio y aprendizaje del producto. Por esa
 
 
 
+**Versión pública:** https://github.com/Morocoders-Arq-9056/votochain-project-document/blob/develop/README.md?plain=1#L944-L981.
+
+Las capturas del tablero de Trello muestran cómo se distribuyeron las historias entre el Sprint Backlog 1 (7.2.1.2) y el Sprint Backlog 2 (7.2.2.2).
+
+![Tablero de Trello de VotoChain con las listas de los sprints 1 y 2](assets/evidencia_sprint_backlog_2.png)
+
+**Figura 3.4-1.** Vista del tablero de Trello con historias de VotoChain organizadas por sprint.
 
 # **Capítulo IV: Strategic-Level Software Design.**
 
@@ -5981,6 +5997,155 @@ La sección inicial **Project Report Collaboration Insights** reúne las captura
 
 Las métricas y capturas del TB2 registran actividad de los repositorios, no el esfuerzo ni el cumplimiento individual. El backend integró las pruebas BDD en su PR #1 y el frontend incorporó el ajuste de acceso local. En el informe, Héctor Ríos registró la configuración y el diagrama de despliegue (`3f4516d`), la entrevista VAL-01 (`114dcf9`), y las evidencias de pruebas, Swagger y ejecución local (`862870b`, `2c67d90`, `ba83f0e`), además de actualizar el Student Outcome (`f7214df`) y el Registro de Versiones (`75a80b8`). Esta atribución es documental: no le atribuye la implementación de los escenarios Cucumber ni del frontend de otros integrantes.
 
+### **7.2.2. Sprint 2**
+
+El periodo de referencia del Sprint 2 es del **16/11/2026 al 03/12/2026** (UTC−05:00). Empieza el lunes siguiente a la entrega TB2 del 14/11 y abarca los cambios publicados hasta el corte del informe.
+
+#### **7.2.2.1. Sprint Planning 2.**
+
+| Sprint \# | Sprint 2 |
+| :---- | :---- |
+| **Sprint Planning Background:** | El equipo revisó los resultados del Sprint 1, las entrevistas VAL-01 a VAL-03 y las historias del Product Backlog. El segundo incremento amplía la gestión de comunidades y membresías, la privacidad, la verificación de identidad y la votación. |
+| Date | 16/11/2026 |
+| Time | 20:00 (hora de Lima) |
+| Location | Reunión virtual por Discord. |
+| Prepared By | Sebastián Rodríguez Macedo. |
+| Attendees (to planning meeting) | Ethan Aliaga Aguirre, Mathias Bueno Perales, Fabrizio Paredes Santos, Héctor Ríos Pacheco y Sebastián Rodríguez Macedo. |
+| Sprint 1 Review Summary | Se revisaron el acceso, la verificación OTP y el registro y la activación de comunidades. El informe del Sprint 1 registra 20 escenarios y 80 pasos aprobados en Cucumber. Las entrevistas identificaron mejoras en el temporizador, los intentos de OTP y la orientación posterior a la verificación. |
+| Sprint 1 Retrospective Summary | El equipo mantuvo GitFlow, Conventional Commits y ramas de funcionalidades. Para el Sprint 2 acordó revisar los contratos de API al integrar las pantallas y registrar el commit y el resultado de las pruebas. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | Ampliar la configuración inicial del Sprint 1 con la gestión de comunidades y membresías, privacidad, identidad, propuestas y voto verificable. El alcance comprende US-09 a US-28 y TS-01 a TS-04 según el Sprint Backlog 2. |
+| Sum of Story Points | 109 Story Points de historias de usuario y 29 de historias técnicas, según el Product Backlog. |
+
+#### **7.2.2.2. Sprint Backlog 2.**
+
+Para este segundo Sprint, nuestro objetivo principal es desarrollar **las funcionalidades centrales de VotoChain**: gestión completa de comunidades y membresías, verificación biométrica de identidad, votación verificable con registro en blockchain, custodia de wallets, relay de transacciones y notificaciones. Para lograrlo, hemos creado tareas específicas para cada historia de usuario relacionada con estos módulos y las hemos asignado entre los integrantes del equipo. Además, para una mejor organización y seguimiento del Backlog, estamos utilizando la herramienta **Trello**.
+
+*Figura* <br>
+*Sprint 2 de VotoChain*
+<p align="center">
+  <img src="assets/evidencia_sprint_backlog_2.png" alt="Tablero de Trello del Sprint 2" width="850">
+</p>
+
+[Tablero de Trello con las listas del Sprint 1 y del Sprint 2](https://trello.com/invite/b/6af8a081a686e39249e92fe5/ATTI2eaa94e361ed9fc3d5a592ca5143e41830ED0562/votochain-sprint-backlog-1)
+
+
+| Sprint # | Sprint 2 |  |  |  |  |  |  |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| User Story |  | Work Item/Task |  |  |  |  |  |
+| Id | Title | Id | Title | Description | Estimation (Hours) | Assigned To | Status |
+| US-09 | Mantener datos y administradores de la comunidad | T17 | Implementar endpoint PUT /communities/{id} y POST/DELETE /communities/{id}/admins | Crear los comandos updateSettings, appointAdmin y removeAdmin en Community Management: actualizar configuración y gestionar administradores sin dejar la comunidad sin al menos uno. | 4 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T18 | Implementar pantallas de edición de comunidad y administradores | Desarrollar las vistas de edición de datos generales y gestión de administradores con búsqueda por correo/ID y confirmación de nombramiento. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-10 | Definir la política de votación | T19 | Implementar endpoint POST /communities/{id}/policies | Crear el comando definePolicy en Community Management: validar umbral, base y regla de mayoría, establecer política vigente y conservar historial. | 3 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T20 | Implementar pantalla de política de votación | Desarrollar el formulario de definición de política con campos de cuórum, base de cálculo y regla de mayoría, y confirmación de guardado. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-11 | Suspender, reactivar o archivar una comunidad | T21 | Implementar endpoint POST /communities/{id}/suspend, /reactivate y /archive | Crear los comandos suspend, reactivate y archive en Community Management: controlar el estado operativo e impedir nuevos procesos sin reescribir historial. | 3 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T22 | Implementar pantalla de gestión de estado de comunidad | Desarrollar las vistas de confirmación de suspensión, reactivación y archivado con indicación del estado terminal. | 2 | Ríos Pacheco, Héctor | To-do |
+| US-12 | Registrar y activar una membresía | T23 | Implementar endpoint POST /memberships y POST /memberships/{id}/activate | Crear los comandos register y activate en Membership: validar par persona-comunidad único, crear membresía solicitada y activarla al confirmar la directiva. | 5 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T24 | Implementar pantalla de solicitud de membresía | Desarrollar el formulario de solicitud de unirse a una comunidad y la vista de confirmación de activación por parte de la directiva. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-13 | Asignar unidad y rol comunitario | T25 | Implementar endpoint PUT /memberships/{id}/unit y /memberships/{id}/role | Crear los comandos assignUnit y assignRole en Membership: vincular unidad y registrar rol comunitario sin convertirlo en permiso global. | 3 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T26 | Implementar pantalla de asignación de unidad y rol | Desarrollar las vistas de edición de unidad y selección de rol comunitario dentro del detalle de membresía. | 2 | Ríos Pacheco, Héctor | To-do |
+| US-14 | Mantener el estado de una membresía | T27 | Implementar endpoints POST /memberships/{id}/delinquency, /clear, /suspend, /reinstate y /terminate | Crear los comandos markDelinquent, clearDelinquency, suspend, reinstate y terminate en Membership: reflejar morosidad, suspensión y término sin reescribir juicios congelados. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T28 | Implementar pantallas de gestión de estado de membresía | Desarrollar las vistas de confirmación de morosidad, regularización, suspensión, reincorporación y terminación con indicación de estados terminales. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-15 | Consultar padrón y determinar elegibilidad | T29 | Implementar endpoint GET /memberships?community=ACTIVE y POST /memberships/eligibility | Crear los servicios getRoster y judgeEligibility en Membership: devolver padrón activo y producir EligibilitySnapshot inmutable sin reescribir juicios anteriores. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T30 | Implementar pantalla de padrón y elegibilidad | Desarrollar la vista de padrón con filtros por estado y unidad, y la pantalla de estado de elegibilidad del miembro. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-16 | Otorgar y revocar consentimiento por alcance | T31 | Implementar endpoint POST /consents y POST /consents/{id}/revoke | Crear los comandos grant y revoke en Consent & Compliance: registrar alcance, versión y fecha, e impedir nuevos tratamientos tras revocación sin alterar hechos históricos. | 4 | Bueno Perales, Mathias | To-do |
+|  |  | T32 | Implementar pantalla de gestión de consentimientos | Desarrollar la vista de permisos por finalidad con controles de otorgamiento y revocación por alcance. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-17 | Solicitar y seguir la supresión de datos | T33 | Implementar endpoint POST /erasures y POST /erasures/{id}/confirm | Crear los comandos de solicitud y coordinación de supresión en Consent & Compliance: registrar la solicitud, coordinar con contextos propietarios y marcar completa sin afirmar borrado del ledger. | 5 | Bueno Perales, Mathias | To-do |
+|  |  | T34 | Implementar pantalla de solicitud y seguimiento de borrado | Desarrollar las vistas de solicitud de supresión con confirmación de dos pasos y seguimiento del estado por contexto propietario. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-18 | Administrar políticas de retención | T35 | Implementar endpoint POST /retentions y GET /retentions | Crear los comandos de definición y consulta de políticas de retención en Consent & Compliance: versionar reglas por categoría y conservar historial de versiones anteriores. | 3 | Bueno Perales, Mathias | To-do |
+| US-19 | Examinar documento y rostro para el enrollment | T36 | Implementar endpoint POST /examinations y POST /examinations/{id}/extraction, /comparison y /verdict | Crear los comandos del flujo de examen documental en Document OCR Provider: extraer datos, comparar rostros, producir veredicto ternario y purgar imágenes al concluir. | 5 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T37 | Implementar pantallas de captura de documento y resultado documental | Desarrollar las vistas de instrucción de posicionamiento del DNI, previsualización y estados de resultado MATCH, NO_MATCH y UNREADABLE. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-20 | Crear la referencia biométrica | T38 | Implementar endpoint POST /biometric/profiles | Crear el comando enroll en Biometric Identity Verification: crear referencia biométrica a partir de un MATCH válido no consumido, sin almacenar imágenes crudas. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T39 | Implementar pantalla de referencia biométrica | Desarrollar las vistas de confirmación de enrollment exitoso y estado cuando la referencia ya existe. | 2 | Ríos Pacheco, Héctor | To-do |
+| US-21 | Verificar presencia e identidad antes del voto | T40 | Implementar endpoint POST /biometric/attempts y POST /biometric/attempts/{id}/liveness, /comparison y /verdict | Crear los comandos del flujo de verificación en Biometric: evaluar liveness primero, luego comparación facial, y producir veredicto VERIFIED con ventana de frescura. | 5 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T41 | Implementar pantallas de prueba de vida y mi verificación | Desarrollar las vistas de instrucción de liveness con guía ovalada, indicador de progreso y estados de verificación vigente o vencida con CTA de re-verificación. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-22 | Preparar una propuesta | T42 | Implementar endpoint POST /proposals | Crear el comando draft en Voting: registrar propuesta en borrador con opciones válidas y no duplicadas, sin aceptar votos. | 3 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T43 | Implementar pantalla de creación de propuesta | Desarrollar el formulario de redacción de propuesta con opciones de votación y validación de duplicados. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-23 | Abrir y consultar propuestas | T44 | Implementar endpoint POST /proposals/{id}/open y GET /proposals | Crear el comando open en Voting: congelar política como QuorumSnapshot al abrir y exponer listado filtrable por estado sin datos de otras comunidades. | 4 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T45 | Implementar pantalla de propuestas y detalle | Desarrollar las vistas de listado de propuestas con filtros por estado y la pantalla de detalle con información del QuorumSnapshot. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-24 | Obtener autorización de voto | T46 | Implementar endpoint POST /proposals/{id}/authorizations | Crear el comando request en Voting: verificar propuesta abierta, EligibilitySnapshot y veredicto biométrico fresco para conceder autorización breve de un solo uso. | 5 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T47 | Implementar pantalla de autorización de voto | Desarrollar la vista de checklist de elegibilidad con estados de identidad verificada, membresía activa y propuesta abierta antes de habilitar el voto. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-25 | Emitir un voto sin gestionar una wallet | T48 | Implementar endpoint POST /authorizations/{id}/votes | Crear el comando cast en Voting: consumir autorización atómicamente, construir contenido EIP-712, solicitar firma a Wallet Custody y registrar intención pendiente de entrega. | 5 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T49 | Implementar pantalla de emisión de voto | Desarrollar las vistas de selección de opción, resumen de intención con confirmación de dos pasos y pantalla de voto en proceso de registro. | 4 | Ríos Pacheco, Héctor | To-do |
+| US-26 | Consultar el comprobante del voto | T50 | Implementar endpoint GET /proposals/{id}/receipt y GET /votes/{id}/proof | Crear los servicios getReceipt y getProof en Voting: exponer el recorrido del voto por estados y la referencia verificable de transacción sin revelar secretos criptográficos. | 3 | Bueno Perales, Mathias | To-do |
+|  |  | T51 | Implementar pantalla de comprobante del voto | Desarrollar la vista de recibo con línea de tiempo de estados (emitido, enviado, confirmado, fallido) y código de constancia con QR verificable. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-27 | Cerrar y contabilizar una propuesta | T52 | Implementar endpoint POST /proposals/{id}/close y GET /proposals/{id}/tally | Crear los comandos close y tallyVotes en Voting: cerrar recepción de votos y contabilizar solo VoteConfirmedOnChain evaluando el QuorumSnapshot congelado. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T53 | Implementar pantalla de cierre y escrutinio | Desarrollar las vistas de confirmación de cierre, resultado con conteos por opción, participación y veredicto de cuórum. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-28 | Auditar resultados y evidencia | T54 | Implementar endpoint GET /proposals/{id}/tally con referencias verificables | Extender el servicio getTally para exponer firma EIP-712, tx hash y bloque de cada voto confirmado, verificable mediante ecrecover() sin depender del operador. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T55 | Implementar pantalla de auditoría de resultados | Desarrollar la vista de resultados con conteos, cuórum, referencias blockchain y acceso al verificador público por código de constancia o hash. | 3 | Ríos Pacheco, Héctor | To-do |
+| TS-01 | Proveer wallet y firmar contenido de forma efímera | T56 | Implementar endpoint POST /wallets/provision y POST /wallets/{id}/sign | Crear los comandos provision y sign en Wallet Custody: derivar wallet HD/BIP-32 por posición única, reconstruir clave, firmar contenido específico y olvidar la clave en la misma operación. | 8 | Aliaga Aguirre, Ethan | To-do |
+| TS-02 | Entregar votos firmados a blockchain | T57 | Implementar endpoint POST /deliveries/accept y worker de relay | Crear el comando accept en Blockchain Relay: encolar orden secuencial por pagador, publicar en Polygon vía relayer, registrar confirmación idempotente y marcar abandono tras un reintento fallido. | 8 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T58 | Implementar endpoint GET /deliveries y POST /deliveries/{id}/observations | Crear los servicios de consulta y registro de observaciones en Relay: exponer estado de entrega y procesar confirmación o fallo de forma idempotente. | 4 | Rodriguez Macedo, Sebastian | To-do |
+| TS-03 | Entregar notificaciones por correo | T59 | Implementar endpoint POST /dispatches y worker de notificaciones | Crear el comando de despacho en Notifications: validar consentimiento de contacto, registrar intento con idempotency key y entregar por SMTP sin duplicar ante misma clave. | 5 | Bueno Perales, Mathias | To-do |
+|  |  | T60 | Implementar endpoint GET /dispatches y POST /dispatches/{id}/confirm, /fail y /retry | Crear los servicios de consulta y actualización de estado de despacho en Notifications: exponer historial de intentos y procesar confirmación, fallo y reintento. | 3 | Bueno Perales, Mathias | To-do |
+| TS-04 | Publicar APIs RESTful consistentes | T61 | Implementar filtro global de errores uniformes y soporte de idempotency key | Crear el filtro de excepciones global en la capa compartida: mapear errores de dominio a códigos HTTP uniformes, incluir trazabilidad y procesar idempotency keys para operaciones repetidas. | 5 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T62 | Implementar soporte de operaciones asíncronas con ID consultable | Crear el patrón de respuesta 202 con referencia consultable para comandos asincrónicos como entrega blockchain y despacho de notificaciones. | 4 | Aliaga Aguirre, Ethan | To-do |
+
+La tabla registra 46 tareas y 172 horas estimadas. La captura muestra 24 tarjetas en Done a nivel de historia. Las tareas conservan el estado To-do de la tabla publicada.
+
+#### **7.2.2.3. Development Evidence for Sprint Review.**
+
+Los siguientes commits corresponden al periodo de revisión. Sus cambios se compararon con el alcance del Sprint 1, centrado en la landing, acceso, OTP y configuración inicial de comunidades. Las fechas se expresan en UTC−05:00.
+
+| Repository | Branch examinada | Commit Id | Commit | Message Body | Committed on (Date) |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| [votochain-web-landing](https://github.com/Morocoders-Arq-9056/votochain-web-landing) | main | [db13ae3](https://github.com/Morocoders-Arq-9056/votochain-web-landing/commit/db13ae364cb0abe2369e7290a3b06f59b06da913) | `feat(landing): embed about-the-product video` | Sin cuerpo. El código incluye el video del producto mediante iframe y enlace a YouTube; el video del equipo conserva el estado «Próximamente». | 02/12/2026 |
+| [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend) | main | [cc03987](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/cc0398798af6e1953bd54e21aabb79507f342c1f) | `add some fixes for standing-update` | Sin cuerpo. El diff diferencia nombres de esquemas Swagger, incorpora configuración de host y manejo de puerto ocupado, corrige el ABI de lectura del ledger y agrega pruebas de codificación/decodificación. | 03/12/2026 |
+| [votochain-web-frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend) | main / develop | [ac330f0](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/ac330f074ff3e854a78017b6a14553f3692de3f5) | `add base mock` | El diff incorpora pantallas y adaptadores HTTP para padrón, propuestas, consentimientos y supresión, además de mejoras en acceso, OTP, examen documental y recibo. | 03/12/2026 |
+
+| Área | Avance respecto al Sprint 1 |
+|---|---|
+| Acceso, US-04–US-07 | Cambio de correo desde la cuenta, tratamiento de cuentas pendientes en login, temporizador de reenvío y mejoras en el ingreso del OTP. |
+| Membresías, US-12–US-15 | Alta y detalle de membresía, asignación de unidad y rol, y cambios de estado. Con `USE_MOCK_API=false`, el padrón selecciona el adaptador HTTP. |
+| Permisos e identidad, US-16–US-17 y US-19 | Consentimiento por alcance, solicitud y seguimiento de supresión y consulta y reintento de examen documental. |
+| Propuestas y comprobante, US-22–US-23 y US-26 | Listado, borrador, detalle y apertura de propuestas, además de actualización del recibo y enlace configurable al explorador. |
+| API y blockchain, TS-02 y TS-04 | Nombres de esquemas OpenAPI diferenciados, ajustes de arranque y corrección de la decodificación de lecturas del contrato en Polygon Amoy. |
+| Landing | Publicación del video About-the-Product en la sección de recursos. |
+
+El frontend previo era `90a1d22`. En el backend, `main` en `cc03987` contiene las correcciones de diciembre y `develop` en `b7d625b` contiene las features y los Steps de Cucumber incorporados en noviembre.
+
+#### **7.2.2.4. Testing Suite Evidence for Sprint Review.**
+
+Se ejecutaron dos archivos de backend en `cc03987` y seis de frontend en `ac330f0` con Vitest. Las pruebas comprueban reglas locales y contratos con respuestas simuladas.
+
+| Tipo / referencia funcional | Archivo o recurso verificable | Alcance de la evidencia disponible | Resultado para Sprint 2 |
+|---|---|---|---|
+| Backend / ABI, TS-02 | `ledger-abi.spec.ts` | Construcción de la interfaz y codificación/decodificación de lecturas y escritura. | **4 aprobadas**. |
+| Backend / conteo, US-27 | `vote-confirmed-only-tally.spec.ts` | Exclusión de estados pendientes y conteo de confirmados con objetos locales. | **2 aprobadas**. |
+| Frontend / activación y padrón, US-05 y US-12–US-15 | `activation-status.test.ts`, `member-actions.test.ts` y `membership.client.test.ts` | Estado de activación, transiciones de membresía y contrato del padrón usando respuestas simuladas. | **23 aprobadas**. |
+| Frontend / propuestas y privacidad, US-16–US-17 y US-22–US-23 | `proposal.client.test.ts`, `consent.client.test.ts` y `erasure.client.test.ts` | Contratos HTTP simulados de propuestas, consentimiento y supresión. | **19 aprobadas**. |
+
+El frontend aprobó **42 pruebas en 6 archivos (7,21 s)** y el backend aprobó **6 pruebas en 2 archivos (1,42 s)**. Los comandos, versiones y resultados por caso se conservan en el [registro de Vitest](assets/sprint-02-vitest.txt).
+
+#### **7.2.2.5. Execution Evidence for Sprint Review.**
+
+#### **7.2.2.6. Services Documentation Evidence for Sprint Review.**
+
+La configuración OpenAPI continúa en `src/shared/infrastructure/documentation/openapi/configuration/swagger.setup.ts`, con ruta predeterminada `api/docs`. En `main`, el commit `cc03987` diferencia los nombres de esquemas de estado de IAM y Community y los recursos de entrega de Notifications y Relay mediante `@ApiSchema`. El diff confirma esos cambios en el código fuente.
+
+La tabla reúne los métodos, parámetros y códigos HTTP declarados en los controladores bajo el prefijo `/api/v1`.
+
+| Referencia funcional | Método y sintaxis de llamada | Parámetros / cuerpo | Respuesta declarada y significado |
+|---|---|---|---|
+| US-12 | `POST /api/v1/memberships` | Consultar `RegisterMembershipResource` en Swagger y usar persona y comunidad existentes. | `201`, recurso de membresía y `Location`. |
+| US-12 | `POST /api/v1/memberships/{id}/activate` | Identificador de membresía solicitada; sin cuerpo. | `200`, membresía actualizada; documenta `404` y `409`. |
+| US-15 | `GET /api/v1/memberships?communityId={id}` | Query de comunidad. | `200`, padrón de membresías activas según el controlador. |
+| US-15 | `POST /api/v1/memberships/judge-eligibility` | `{"personId":"per-…","communityId":"com-…"}` | `200`, resultado de elegibilidad. |
+| US-22 | `POST /api/v1/proposals` | `{"communityId":"com-…","options":["SI","NO"]}` | `201`, propuesta y `Location`. |
+| US-23 | `POST /api/v1/proposals/{id}/open` | Identificador de propuesta; sin cuerpo. | `200`, propuesta abierta cuando se cumplen las reglas. |
+| US-23 | `GET /api/v1/proposals?communityId={id}&status=OPEN` | Comunidad y filtro opcional de estado. | `200`, propuestas. |
+| US-24 | `POST /api/v1/authorizations` | `{"proposalId":"prop-…","personId":"per-…","voterAddress":"0x…"}`; `walletHint` es opcional. | `201`, recurso de autorización; el recurso contiene el resultado de autorización. |
+| US-25 | `POST /api/v1/votes` | Cabecera `Idempotency-Key`; cuerpo `{"authorizationId":"auth-…","choice":"SI"}`. | `201`, recibo del voto y `Location`; la clave identifica la solicitud de forma idempotente. |
+| US-26 | `GET /api/v1/votes/receipt?proposal={id}&voter={address}` | Propuesta y dirección pública del votante. | `200`, recibo; `404` documentado para voto inexistente. |
+| US-27 | `POST /api/v1/proposals/{id}/close` y `POST /api/v1/proposals/{id}/tally` | Identificador de propuesta; operaciones separadas, sin cuerpo. | `200`, propuesta actualizada tras cierre y cómputo, respectivamente. |
+| US-27–US-28 | `GET /api/v1/proposals/{id}/tally` | Identificador de propuesta contabilizada. | `200`, resultado del conteo; `404` documentado para propuesta/conteo inexistente. |
+| US-16 | `POST /api/v1/consents`, `POST /api/v1/consents/{scope}/revoke` y `GET /api/v1/consents/state` | Persona y alcance de prueba. La consulta filtra por `personId` y `scope`. | `201` para otorgar y `200` para revocar o consultar el estado. |
+| US-17 | `POST /api/v1/erasure-requests` y `GET /api/v1/erasure-requests/standing` | Persona de prueba. La consulta filtra por `personId`. | `202` con identificador de solicitud y `200` con estado y confirmaciones. |
+
+#### **7.2.2.7. Software Deployment Evidence for Sprint Review.**
+
+#### **7.2.2.8. Team Collaboration Insights during Sprint.**
+
 ## **7.3. Validation Interviews.**
 
 ### **7.3.1. Diseño de Entrevistas.**
@@ -6019,7 +6184,7 @@ Las métricas y capturas del TB2 registran actividad de los repositorios, no el 
 
 | Código | Fecha | Segmento | Nombres y Apellidos | Edad | Distrito | Rol / relación con el problema | Modalidad | URL | Inicio | Duración | Captura | Estado |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| VAL-01 | 14/11/2026 | Propietarios / socios votantes | Gabriel Gordon | 20 | Lima (detalle pendiente) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-01 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A | 00:00 | 05:00 min | `assets/VAL-01-captura.jpg` | Completada |
+| VAL-01 | 14/11/2026 | Propietarios / socios votantes | Gabriel Gordon | 20 | Lima (distrito no registrado) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-01 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A | 00:00 | 05:00 min | `assets/VAL-01-captura.jpg` | Completada |
 | VAL-02 | 13/11/2026 | Propietarios / socios votantes | Cristina Sihuas | 21 | Lima (Magdalena) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-02 — https://youtu.be/7DG4q57o6ZA | 05:00 | 13:00 min | `assets/VAL-02-captura.png` | Completada |
 | VAL-03 | 14/11/2026 | Propietarios / socios votantes | Gabriel Mendoza | 22 | Lima (San Miguel) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-03 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt | 00:00 | 06:50 min | `assets/VAL-03-captura.png` | Completada |
 
@@ -6029,7 +6194,7 @@ Las métricas y capturas del TB2 registran actividad de los repositorios, no el 
 | Campo | Contenido |
 |---|---|
 | Código de entrevista | **VAL-01** |
-| Datos del participante | Gabriel Gordon. Propietario / socio votante. Edad y distrito no registrados en la ficha original. |
+| Datos del participante | Gabriel Gordon. 20 años. Lima (distrito no registrado). Propietario / socio votante. |
 | Hora de inicio y duración | Inicio: 00:00 \| Duración: 05:00 min (bloques documentados: 00:00 – 04:57) |
 | Enlace de grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A |
 | Evidencia gráfica | <p align="center"><img src="./assets/VAL-01-captura.jpg" alt="Captura VAL-01" width="500"/></p> |
@@ -6100,7 +6265,7 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 | Duración de la versión privada documentada | 02:30 min |
 | Formato | .mp4, 1-3 min, orientación promocional según Anexo C |
 
-La copia privada se conserva como referencia. El video de YouTube está incorporado en la landing dentro de Recursos. La captura ilustra el recorrido de demostración.
+La copia privada se conserva como referencia y la captura ilustra el recorrido de demostración. GitHub Pages publicó la actualización de la landing el 02/12/2026. El 03/12/2026 se verificó que la página pública respondía con HTTP 200 y contenía el reproductor incrustado. Registro de publicación: https://github.com/Morocoders-Arq-9056/votochain-web-landing/actions/runs/47003398536.
 
 # **Conclusiones y recomendaciones**
 
@@ -6154,13 +6319,19 @@ Los supuestos sobre acceso a cámara e internet, disposición a compartir datos 
 
 El Video About-the-Team aún no se ha producido. Su grabación, publicación y registro en el informe están pendientes. El Video About-the-Product y la exposición parcial no lo sustituyen.
 
+**TF**
+
+1. El Sprint 2 amplió el alcance del producto con gestión de membresías, propuestas y permisos. El código incorporó adaptadores HTTP para esos flujos y ajustes en la verificación de correo y el comprobante de voto.
+2. Las entrevistas con propietarios identificaron fricciones concretas en el acceso. Los cambios de frontend añadieron un temporizador visible para el reenvío y mejoraron el ingreso del OTP. La elegibilidad para votar también se consulta desde el padrón.
+3. Las pruebas de Vitest aprobaron 42 casos del frontend y 6 del backend. Los resultados respaldan las reglas locales y los contratos probados mediante respuestas simuladas. La landing pública incorporó el video About-the-Product en la sección de recursos.
+
 # **Anexos**
 
 ## Anexo A – Videos de Exposiciones
 | Entrega | Título | URL | Duración | Integrantes |
 |---|---|---|---|---|
 | TB1 | Sustentación TB1 – VotoChain | No consta enlace | No registrada | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
-| Entrega parcial | Video de entrega parcial | Ver en YouTube — https://youtu.be/T7yzk-yKodk | No registrada | No registrados en el anexo original |
+| TP1 | Sustentación de entrega parcial – VotoChain | https://youtu.be/T7yzk-yKodk | No registrada | No registrados en el anexo original |
 | TB2 | Sustentación TB2 – VotoChain | No consta enlace | No registrada | No registrados |
 | TF1 | Sustentación final – VotoChain | No consta enlace | No registrada | Equipo completo (previsto) |
 

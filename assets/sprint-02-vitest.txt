@@ -1,0 +1,67 @@
+VotoChain — Sprint 2 — Evidencia de pruebas unitarias
+Corte documental: 03/12/2026
+
+Frontend · Vitest 5.0.5
+Commit: ac330f074ff3e854a78017b6a14553f3692de3f5
+pnpm exec vitest run lib/application/activation-status.test.ts lib/ui/member-actions.test.ts lib/infrastructure/api/membership.client.test.ts lib/infrastructure/api/proposal.client.test.ts lib/infrastructure/api/consent.client.test.ts lib/infrastructure/api/erasure.client.test.ts --reporter=verbose
+
+ ✓ lib/ui/member-actions.test.ts > availableTransitions > REQUESTED ofrece activar o terminar 4ms
+ ✓ lib/ui/member-actions.test.ts > availableTransitions > ACTIVE ofrece morosidad, suspensión o término 0ms
+ ✓ lib/ui/member-actions.test.ts > availableTransitions > DELINQUENT ofrece limpiar, suspender o terminar 0ms
+ ✓ lib/ui/member-actions.test.ts > availableTransitions > SUSPENDED ofrece rehabilitar o terminar 0ms
+ ✓ lib/ui/member-actions.test.ts > availableTransitions > TERMINATED no ofrece transiciones 0ms
+ ✓ lib/ui/member-actions.test.ts > transitionNeedsReason > morosidad, suspensión y término exigen motivo 0ms
+ ✓ lib/ui/member-actions.test.ts > transitionNeedsReason > activar, limpiar y rehabilitar no piden motivo 1ms
+ ✓ lib/application/activation-status.test.ts > createActivationStatusService.resolveAfterFailedLogin > VERIFIED pasa sin emitir código 5ms
+ ✓ lib/application/activation-status.test.ts > createActivationStatusService.resolveAfterFailedLogin > UNKNOWN pasa sin emitir código 1ms
+ ✓ lib/application/activation-status.test.ts > createActivationStatusService.resolveAfterFailedLogin > PENDING con OPEN reutiliza el código sin emitir 1ms
+ ✓ lib/application/activation-status.test.ts > createActivationStatusService.resolveAfterFailedLogin > PENDING sin OPEN emite un código nuevo 1ms
+ ✓ lib/application/activation-status.test.ts > createActivationStatusService.resolveAfterFailedLogin > si la emisión falla, igual redirige PENDING sin código asegurado 1ms
+ ✓ lib/application/activation-status.test.ts > createActivationStatusService.resolveAfterFailedLogin > email inválido es UNKNOWN sin llamar a la red 1ms
+ ✓ lib/application/activation-status.test.ts > createActivationStatusService.resolveAfterFailedLogin > fallo de red del estado degrada a UNAVAILABLE 1ms
+ ✓ lib/infrastructure/api/consent.client.test.ts > HttpConsentAdapter.grant > hace POST /consents con personId+scope+policyVersion 9ms
+ ✓ lib/infrastructure/api/consent.client.test.ts > HttpConsentAdapter.grant > 409 ya otorgado es éxito, no fallo 1ms
+ ✓ lib/infrastructure/api/consent.client.test.ts > HttpConsentAdapter.grant > red caída es UNAVAILABLE 1ms
+ ✓ lib/infrastructure/api/consent.client.test.ts > HttpConsentAdapter.state/revoke > lee GET /consents/state?personId&scope 3ms
+ ✓ lib/infrastructure/api/consent.client.test.ts > HttpConsentAdapter.state/revoke > revoca con POST /consents/:scope/revoke 1ms
+ ✓ lib/infrastructure/api/proposal.client.test.ts > HttpProposalAdapter.draft > hace POST /proposals con communityId+options 13ms
+ ✓ lib/infrastructure/api/proposal.client.test.ts > HttpProposalAdapter.open > hace POST /proposals/:id/open sin body 2ms
+ ✓ lib/infrastructure/api/proposal.client.test.ts > HttpProposalAdapter.open > 404 es NOT_FOUND 2ms
+ ✓ lib/infrastructure/api/proposal.client.test.ts > HttpProposalAdapter.list/getById > lista filtra por comunidad y estado 2ms
+ ✓ lib/infrastructure/api/proposal.client.test.ts > HttpProposalAdapter.list/getById > getById 404 es null 2ms
+ ✓ lib/infrastructure/api/proposal.client.test.ts > HttpProposalAdapter.list/getById > rechaza estados fuera del ciclo DRAFT→OPEN→CLOSED→TALLIED 3ms
+ ✓ lib/infrastructure/api/proposal.client.test.ts > toProposalErrorCode > mapea 404/red a códigos de dominio 0ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > HttpMembershipAdapter.roster > hace GET /memberships?communityId= y valida registros 12ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > HttpMembershipAdapter.roster > rechaza roles fuera del set cerrado del backend 5ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > HttpMembershipAdapter.judgeEligibility > hace POST /memberships/judge-eligibility y nunca 404 2ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > HttpMembershipAdapter.register > hace POST /memberships con el par y devuelve el registro 2ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > HttpMembershipAdapter.register > 409 de par duplicado es ALREADY_MEMBER 2ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > HttpMembershipAdapter transitions > suspend hace POST /memberships/:id/suspend con reason 1ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > HttpMembershipAdapter transitions > assignRole hace PATCH con el rol del set cerrado 1ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > HttpMembershipAdapter transitions > getById 404 es null, no excepción 1ms
+ ✓ lib/infrastructure/api/membership.client.test.ts > toMembershipErrorCode > mapea 404/409/422/red a códigos de dominio 1ms
+ ✓ lib/infrastructure/api/erasure.client.test.ts > HttpErasureAdapter.submit > hace POST /erasure-requests con personId y devuelve el id (202) 12ms
+ ✓ lib/infrastructure/api/erasure.client.test.ts > HttpErasureAdapter.submit > 409 con solicitud abierta es ALREADY_OPEN 2ms
+ ✓ lib/infrastructure/api/erasure.client.test.ts > HttpErasureAdapter.submit > 500 es UNAVAILABLE y cuerpo inválido es UNEXPECTED 2ms
+ ✓ lib/infrastructure/api/erasure.client.test.ts > HttpErasureAdapter.confirm > hace POST /erasure-requests/:id/confirm 1ms
+ ✓ lib/infrastructure/api/erasure.client.test.ts > HttpErasureAdapter.confirm > 404 es NOT_FOUND 1ms
+ ✓ lib/infrastructure/api/erasure.client.test.ts > HttpErasureAdapter.standing > hace GET /erasure-requests/standing?personId= y valida 3ms
+ ✓ lib/infrastructure/api/erasure.client.test.ts > HttpErasureAdapter.standing > cuerpo inválido degrada a NONE 2ms
+ Test Files  6 passed (6)
+      Tests  42 passed (42)
+   Duration  7.21s (environment 68%, setup 25%, import 3%, transform 2%, worker 1%)
+
+Backend · Vitest 4.1.11
+Commit: cc0398798af6e1953bd54e21aabb79507f342c1f
+pnpm exec vitest run src/blockchain-relay-transaction-delivery/infrastructure/ledger/polygon-amoy/ledger-abi.spec.ts test/unit/voting/aggregates/vote-confirmed-only-tally.spec.ts --reporter=verbose
+
+ ✓ test/unit/voting/aggregates/vote-confirmed-only-tally.spec.ts > CONFIRMED-only tally (TECH-DEBT-01) > counts only CONFIRMED votes against the frozen snapshot 5ms
+ ✓ test/unit/voting/aggregates/vote-confirmed-only-tally.spec.ts > CONFIRMED-only tally (TECH-DEBT-01) > tallies a CONFIRMED vote once it is confirmed on-chain 1ms
+ ✓ src/blockchain-relay-transaction-delivery/infrastructure/ledger/polygon-amoy/ledger-abi.spec.ts > VOTACHAIN_LEDGER_ABI > builds an ethers Interface with all expected functions 6ms
+ ✓ src/blockchain-relay-transaction-delivery/infrastructure/ledger/polygon-amoy/ledger-abi.spec.ts > VOTACHAIN_LEDGER_ABI > encodes submitVote (write path unchanged) 4ms
+ ✓ src/blockchain-relay-transaction-delivery/infrastructure/ledger/polygon-amoy/ledger-abi.spec.ts > VOTACHAIN_LEDGER_ABI > round-trips getVote through encode/decode (read path) 4ms
+ ✓ src/blockchain-relay-transaction-delivery/infrastructure/ledger/polygon-amoy/ledger-abi.spec.ts > VOTACHAIN_LEDGER_ABI > round-trips getVotes array through encode/decode 4ms
+
+ Test Files  2 passed (2)
+      Tests  6 passed (6)
+   Duration  1.42s (transform 337ms, setup 0ms, import 1.24s, tests 26ms, environment 0ms)

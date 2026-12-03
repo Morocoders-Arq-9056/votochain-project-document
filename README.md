@@ -6439,10 +6439,10 @@ El Video About-the-Team presenta al equipo de VotoChain y sus aportes al proyect
 ## Anexo A – Videos de Exposiciones
 | Entrega | Título | URL | Duración | Integrantes |
 |---|---|---|---|---|
-| TB1 | Sustentación TB1 – VotoChain | No consta enlace | No registrada | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
-| TP1 | Sustentación de entrega parcial – VotoChain | https://youtu.be/T7yzk-yKodk | No registrada | No registrados en el anexo original |
-| TB2 | Sustentación TB2 – VotoChain | No consta enlace | No registrada | No registrados |
-| TF1 | Sustentación final – VotoChain | No consta enlace | No registrada | Equipo completo (previsto) |
+| TB1 | Sustentación TB1 – VotoChain | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310914_upc_edu_pe/IQDKKeLJl74xRItfopVy7RnYAVfZyr0b4REwYW6_xpaZpnA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LLaTnm | 15 minutos | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
+| TP1 | Sustentación de entrega parcial – VotoChain |https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310914_upc_edu_pe/IQC7AP4OjZu8RZd3OddaimVOAR-cGQr1grQCzI63r1Lv50s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NOhYbN | 15:43 minutos | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
+| TB2 | Sustentación TB2 – VotoChain | No se realizo | No hubo | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
+| TF1 | Sustentación final – VotoChain | No consta enlace | No registrada | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
 
 Nomenclatura exigida: `TF_1ASI0728_202620_TF`, `TF_1ASI0728_202620_KEYNOTE`, `TF_1ASI0728_202620_PERFORMANCE`, `TF_1ASI0728_202620_VIDEO`.
 

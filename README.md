@@ -200,6 +200,7 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
     - 4.1.3. Architectural Drivers Backlog.
     - 4.1.4. Architectural Design Decisions.
     - 4.1.5. Quality Attribute Scenario Refinements.
+    - 4.1.6. Extensión hipotética: seguimiento de acuerdos con n8n.
   - 4.2. Strategic-Level Domain-Driven Design.
     - 4.2.1. EventStorming.
     - 4.2.2. Candidate Context Discovery.
@@ -1248,6 +1249,56 @@ Al finalizar el QAW se priorizan 6 escenarios refinados. Ordenados por riesgo pa
 | **Scenario Components – Response Measure:** | 0 propuestas en vuelo mutadas; sustitución de proveedor ≤2 semanas-hombre con 0 cambios en `Proposal`/`Vote`/`BiometricProfile`. |
 | **Questions:** | ¿Frescura del roster: live por autorización o rollo periódico (O6)? ¿Catálogo de plantillas y reintentos de notificación (O9)? |
 | **Issues:** | Versionar `RetentionPolicy` y snapshots; mantener `PersonId`/`SignedContentRef` como único Shared Kernel y no promover snapshots a kernel. |
+
+### **4.1.6. Extensión hipotética: seguimiento de acuerdos con n8n.**
+
+Esta propuesta amplía el alcance de VotoChain después del escrutinio. El cierre, el conteo y la consulta de resultados ya pertenecen al dominio de votación, y el diseño de experiencia contempla la generación de actas (6.2). La extensión no reemplaza el acta: permite dar seguimiento a **la ejecución de un acuerdo ya aprobado**, registrando acciones, responsables, plazos y evidencia de cumplimiento. No forma parte del alcance implementado ni constituye un requisito del MVP.
+
+#### **Design Purpose & Attribute-Driven Design Inputs**
+
+| Entrada ADD | Aplicación a la extensión |
+|---|---|
+| Propósito (4.1.1) | Que la directiva pueda saber qué queda por ejecutar y que los propietarios autorizados consulten el avance desde el acuerdo original, sin depender de mensajes dispersos. |
+| Funcionalidad primaria (4.1.2.1) | La directiva crea y asigna tareas después de un escrutinio que ya registra la aprobación. La persona responsable actualiza el avance y adjunta evidencia en VotoChain. La directiva valida el cumplimiento; los propietarios autorizados consultan un resumen. |
+| Atributos de calidad (4.1.2.2) | Integridad del resultado de votación, disponibilidad de la gestión manual, trazabilidad de avisos y minimización de datos. |
+| Restricciones (4.1.2.3) | Mantener el monolito modular y la separación de responsabilidades. No exponer n8n al frontend ni dar a la automatización acceso a votos individuales, credenciales de usuarios, biometría, claves de firma o archivos adjuntos. |
+
+#### **Architectural Drivers Backlog & Design Decisions**
+
+| Driver propuesto | Prioridad | Decisión arquitectónica |
+|---|---|---|
+| EXT-01 · Integridad del escrutinio | Alta | El módulo de seguimiento consulta el resultado definitivo por referencia. Solo permite crear un seguimiento sobre una propuesta aprobada; no modifica votos, cuórum, resultados ni actas. |
+| EXT-02 · Disponibilidad ante fallos de automatización | Alta | NestJS conserva las tareas en PostgreSQL antes de avisar a n8n. El frontend lee y modifica tareas únicamente a través del backend. Si n8n se cae, se retrasan los avisos, pero las tareas siguen disponibles. |
+| EXT-03 · Trazabilidad sin avisos duplicados | Alta | El backend controla las transiciones, registra las solicitudes de notificación y aplica deduplicación. n8n coordina el momento del aviso, pero no decide permisos ni cambia el estado de una tarea. |
+| EXT-04 · Sustitución del automatizador | Media | n8n se integra detrás de un puerto de automatización asíncrona. El módulo no depende de su SDK ni de sus tablas internas, en línea con 4.1.4. |
+
+Se propone desplegar **n8n como un servicio interno independiente**, en la misma red privada que la API. Se descarta exponer un tablero externo obligatorio a los usuarios porque duplicaría la gestión de acceso y sacaría el seguimiento de VotoChain. También se descarta llamar a n8n de forma bloqueante al cerrar la votación o guardar una tarea, porque una falla de automatización no debe impedir una operación del dominio.
+
+#### **Process Design & Hypothetical Configuration**
+
+| Etapa | Procesamiento propuesto |
+|---|---|
+| Registro y asignación | El panel muestra **Crear seguimiento** a la directiva autorizada si el escrutinio quedó finalizado con resultado aprobado. El backend valida la comunidad y el responsable, y guarda la tarea y su evento `AgreementTaskAssigned.v1` en la misma transacción (patrón **Transactional Outbox**). La tarea transita por `PENDING` → `IN_PROGRESS` → `IN_REVIEW` → `COMPLETED`; solo la directiva valida el último paso. Los adjuntos quedan bajo control de la API. |
+| Aviso inicial | Un proceso del backend entrega el evento al webhook privado de n8n. El mensaje contiene el identificador del evento, el identificador opaco de la tarea y su versión. n8n solicita a la API que registre el aviso. La API comprueba que la asignación siga vigente y resuelve los destinatarios permitidos sin compartir sus datos de contacto con n8n. El flujo confirma el evento únicamente después de que la API acepte el aviso para procesamiento. |
+| Recordatorios | Un segundo flujo de n8n consulta cada hora las tareas con avisos exigibles mediante una API interna paginada. Se propone avisar una vez al entrar en las 24 horas anteriores al vencimiento y una vez al superar el plazo, si la tarea sigue pendiente o en curso. El backend guarda fechas en UTC, presenta plazos en `America/Lima` y vuelve a validar estado y versión antes de registrar el aviso. |
+| Reintentos y recuperación | El emisor de la outbox conserva el evento hasta recibir confirmación. Ante fallas transitorias, reintenta con espera creciente y registra los fallos persistentes para reproceso operativo. La API registra la solicitud de aviso con una clave única por `taskId + versión + tipoDeAviso`, en la misma transacción que la incorpora a su cola. Una respuesta perdida o una ejecución simultánea no crea una segunda solicitud. |
+
+| Configuración hipotética | Valor o criterio inicial |
+|---|---|
+| Red y acceso | Tráfico interno cifrado entre NestJS y n8n. Editor de n8n restringido a operación; sin acceso desde el navegador del usuario. Credenciales separadas para el webhook y para la API interna, con permisos limitados a consultar recordatorios y solicitar avisos. |
+| Persistencia y ejecución | PostgreSQL con una base y usuario exclusivos de n8n, sin acceso a tablas de VotoChain. Una instancia en modo `EXECUTIONS_MODE=regular` para el piloto, con workflows versionados sin secretos y separados entre pruebas y producción. |
+| Zona horaria y secretos | `GENERIC_TIMEZONE=America/Lima` y zona horaria del workflow alineada. `N8N_ENCRYPTION_KEY` persistente por entorno, almacenada y respaldada fuera del repositorio junto con los secretos de integración. |
+| Retención y observabilidad | No conservar payloads de ejecuciones exitosas ni fallidas en n8n (`EXECUTIONS_DATA_SAVE_ON_SUCCESS=none`, `EXECUTIONS_DATA_SAVE_ON_ERROR=none`); desactivar también la persistencia del progreso y de ejecuciones manuales. Registrar en VotoChain identificadores de correlación, estados de entrega y errores operativos sin datos personales. |
+
+Referencias técnicas: Webhook de n8n — https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/; ejecución programada — https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/; configuración de ejecuciones — https://docs.n8n.io/hosting/configuration/environment-variables/executions/; cifrado de credenciales — https://docs.n8n.io/hosting/configuration/configuration-examples/encryption-key/.
+
+#### **Quality Attribute Scenario Refinements**
+
+| Escenario | Respuesta esperada | Medida propuesta para el piloto |
+|---|---|---|
+| n8n no está disponible cuando la directiva asigna una tarea. | La API confirma el guardado y conserva el evento para reintento; el panel permite consultar y actualizar la tarea. | 0 tareas ni eventos perdidos en una prueba de caída y recuperación; 0 cambios en el escrutinio. |
+| Se repite un evento o se ejecutan dos consultas programadas simultáneamente. | El backend reconoce la clave del aviso y devuelve el registro existente. | 1 solicitud de aviso por tarea, versión y tipo de aviso, incluso tras repetir la entrega. |
+| Cambia el plazo, se completa la tarea o se solicita un recurso fuera del alcance de n8n. | La API invalida el aviso obsoleto y rechaza accesos no autorizados. | 0 avisos obsoletos registrados después de la actualización y 0 accesos a votos individuales, biometría, adjuntos o claves. |
 
 ## **4.2. Strategic-Level Domain-Driven Design.**
 

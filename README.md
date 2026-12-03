@@ -6168,6 +6168,18 @@ Se ejecutaron dos archivos de backend en `cc03987` y seis de frontend en `ac330f
 
 El frontend aprobó **42 pruebas en 6 archivos (7,21 s)** y el backend aprobó **6 pruebas en 2 archivos (1,42 s)**. Los comandos, versiones y resultados por caso se conservan en el [registro de Vitest](assets/sprint-02-vitest.txt).
 
+##### **Unit Tests**
+
+![Resumen de Vitest de las pruebas unitarias del backend](assets/unit-tests-sprint2.png)
+
+**Figura 7.2.2.4-1.** Backend con `pnpm test`: 21 archivos aprobados, 111 pruebas aprobadas y 1 omitida en 4,55 s.
+
+##### **Integration Tests**
+
+![Resumen de Vitest de las pruebas de integración del backend](assets/integration-tests-sprint2.png)
+
+**Figura 7.2.2.4-2.** Integración del backend: 5 archivos y 34 pruebas aprobadas en 35,68 s.
+
 #### **7.2.2.5. Execution Evidence for Sprint Review.**
 
 #### **7.2.2.6. Services Documentation Evidence for Sprint Review.**

@@ -967,7 +967,7 @@ El Product Backlog prioriza valor de negocio y aprendizaje del producto. Por esa
 | 18 | US-28 | Auditar resultados y evidencia | Permitir comprobar conteos, cuórum, firmas y referencias blockchain. | 5 |
 | 19 | US-02 | Explorar funcionamiento, confianza y privacidad | Explicar el flujo completo, la protección de datos y el valor para cada segmento. | 3 |
 | 20 | US-04 | Registrar una cuenta | Crear la identidad técnica desde una persona y un correo disponibles. | 3 |
-| 21 | US-05 | Verificar el correo mediante   | Confirmar la posesión del canal mediante desafíos temporales de un solo uso. | 5 |
+| 21 | US-05 | Verificar el correo mediante OTP | Confirmar la posesión del canal mediante desafíos temporales de un solo uso. | 5 |
 | 22 | US-06 | Iniciar y cerrar sesión | Gestionar una única sesión abierta y respetar el estado de acceso. | 5 |
 | 23 | US-09 | Mantener datos y administradores de la comunidad | Actualizar la configuración y las personas encargadas de administrar la comunidad. | 5 |
 | 24 | US-13 | Asignar unidad y rol comunitario | Representar la unidad y la función de cada miembro sin mezclar tipos de rol. | 3 |
@@ -982,8 +982,13 @@ El Product Backlog prioriza valor de negocio y aprendizaje del producto. Por esa
 
 
 
-- **URL pública:** `[Pendiente de incorporar el enlace público del Product Backlog]`
-- **Captura:** `[Pendiente de incorporar la captura del Product Backlog publicado]`
+**Versión pública:** [Product Backlog de VotoChain en GitHub](https://github.com/Morocoders-Arq-9056/votochain-project-document/blob/develop/README.md?plain=1#L944-L981).
+
+Las capturas del tablero de Trello muestran cómo se distribuyeron las historias entre el [Sprint Backlog 1](#7212-sprint-backlog-1) y el [Sprint Backlog 2](#7222-sprint-backlog-2).
+
+![Tablero de Trello de VotoChain con las listas de los sprints 1 y 2](assets/evidencia_sprint_backlog_2.png)
+
+**Figura 3.4-1.** Vista del tablero de Trello con historias de VotoChain organizadas por sprint.
 
 # **Capítulo IV: Strategic-Level Software Design.**
 
@@ -5885,7 +5890,7 @@ La tabla reúne los métodos, parámetros y códigos HTTP declarados en los cont
 
 | Código | Fecha | Segmento | Nombres y Apellidos | Edad | Distrito | Rol / relación con el problema | Modalidad | URL | Inicio | Duración | Captura | Estado |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| VAL-01 | 14/11/2026 | Propietarios / socios votantes | Gabriel Gordon | 20 | Lima (detalle pendiente) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-01](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A) | 00:00 | 05:00 min | `assets/VAL-01-captura.jpg` | Completada |
+| VAL-01 | 14/11/2026 | Propietarios / socios votantes | Gabriel Gordon | 20 | Lima | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-01](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A) | 00:00 | 05:00 min | `assets/VAL-01-captura.jpg` | Completada |
 | VAL-02 | 13/11/2026 | Propietarios / socios votantes | Cristina Sihuas | 21 | Lima (Magdalena) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-02](https://youtu.be/7DG4q57o6ZA) | 05:00 | 13:00 min | `assets/VAL-02-captura.png` | Completada |
 | VAL-03 | 14/11/2026 | Propietarios / socios votantes | Gabriel Mendoza | 22 | Lima (San Miguel) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-03](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt) | 00:00 | 06:50 min | `assets/VAL-03-captura.png` | Completada |
 
@@ -5895,7 +5900,7 @@ La tabla reúne los métodos, parámetros y códigos HTTP declarados en los cont
 | Campo | Contenido |
 |---|---|
 | Código de entrevista | **VAL-01** |
-| Datos del participante | Gabriel Gordon. Propietario / socio votante. |
+| Datos del participante | Gabriel Gordon. 20 años. Lima. Propietario / socio votante. |
 | Hora de inicio y duración | Inicio: 00:00 \| Duración: 05:00 min (bloques documentados: 00:00 – 04:57) |
 | Enlace de grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A |
 | Evidencia gráfica | <p align="center"><img src="./assets/VAL-01-captura.jpg" alt="Captura VAL-01" width="500"/></p> |
@@ -6065,6 +6070,8 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 | Duración | 02:30 min |
 | Formato | .mp4, 1-3 min, orientación promocional según Anexo C |
 
+El video también está disponible en la [sección de recursos de la landing](https://morocoders-arq-9056.github.io/votochain-web-landing/#video-producto). GitHub Pages publicó la actualización el 02/12/2026 y el 03/12/2026 se verificó que la página pública respondía con HTTP 200 y contenía el reproductor incrustado. [Registro de publicación](https://github.com/Morocoders-Arq-9056/votochain-web-landing/actions/runs/47003398536).
+
 # **Conclusiones**
 
 **TP**
@@ -6089,13 +6096,20 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 
 5.- Alcance de las evidencias del entregable: El informe integra diseño, configuración, implementación y validación en una trazabilidad común. Para cerrar la revisión del producto, deben completarse las evidencias aún no incorporadas en las secciones de despliegue, colaboración del sprint, evaluación heurística y video About-the-Product; por tanto, esas actividades no se presentan como resultados concluidos.
 
+**TF**
+
+1. El Sprint 2 amplió el alcance del producto con gestión de membresías, propuestas y permisos. El código incorporó adaptadores HTTP para esos flujos y ajustes en la verificación de correo y el comprobante de voto.
+2. Las entrevistas con propietarios identificaron fricciones concretas en el acceso. Los cambios de frontend añadieron un temporizador visible para el reenvío y mejoraron el ingreso del OTP. La elegibilidad para votar también se consulta desde el padrón.
+3. Las pruebas de Vitest aprobaron 42 casos del frontend y 6 del backend. Los resultados respaldan las reglas locales y los contratos probados mediante respuestas simuladas. La landing pública incorporó el video About-the-Product en la sección de recursos.
+
 # **Anexos**
 
 ## Anexo A – Videos de Exposiciones
 | Entrega | Título | URL | Duración | Integrantes |
 |---|---|---|---|---|
-| TB1 | Sustentación TB1 – VotoChain | Pendiente TF | Pendiente TF | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
-| TF | Sustentación TF – VotoChain (presentación a cámara + demo en herramienta/YouTube) | Pendiente TF | Pendiente TF | Equipo completo |
+| TB1 | Sustentación TB1 – VotoChain | | | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
+| TP1 | Sustentación de entrega parcial – VotoChain | [Video TP1](https://youtu.be/T7yzk-yKodk) | | |
+| TF | Sustentación TF – VotoChain (presentación a cámara + demo en herramienta/YouTube) | | | Equipo completo |
 
 Nomenclatura exigida: `TF_1ASI0728_202620_TF`, `TF_1ASI0728_202620_KEYNOTE`, `TF_1ASI0728_202620_PERFORMANCE`, `TF_1ASI0728_202620_VIDEO`.
 

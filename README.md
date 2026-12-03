@@ -6103,13 +6103,21 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 
 **Figura 7.4-1.** Cuadro representativo del Video About-the-Product.
 
+![Captura del video: formulario de registro de comunidad de VotoChain con datos ficticios](assets/sprint-02-about-the-product.jpg)
+
+**Figura 7.4-2.** Demostración de la pantalla «Registrar comunidad» con datos ficticios. Se ve el formulario y la navegación prevista hacia Política, Administradores y Activación.
+
 | Elemento | Detalle |
 |---|---|
-| URL (Microsoft Stream, privado) | [Video About-the-Product — VotoChain](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318323_upc_edu_pe/IQCry4rUkzrVTYIeR6nOswjrASYDGEJAISL0yggopu-S_P8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KFR1Ho) |
-| Duración | 02:30 min |
+| URL de YouTube | https://youtu.be/2r9c_2SZAds |
+| Reproductor en la Landing Page | https://morocoders-arq-9056.github.io/votochain-web-landing/#video-producto |
+| URL (Microsoft Stream, privado) | Video About-the-Product — VotoChain — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318323_upc_edu_pe/IQCry4rUkzrVTYIeR6nOswjrASYDGEJAISL0yggopu-S_P8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KFR1Ho |
+| Duración de la versión privada documentada | 02:30 min |
 | Formato | .mp4, 1-3 min, orientación promocional según Anexo C |
 
-# **Conclusiones**
+La copia privada se conserva como referencia. El video de YouTube está incorporado en la landing dentro de Recursos. La captura ilustra el recorrido de demostración.
+
+# **Conclusiones y recomendaciones**
 
 **TP**
 

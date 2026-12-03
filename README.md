@@ -6172,6 +6172,25 @@ El frontend aprobó **42 pruebas en 6 archivos (7,21 s)** y el backend aprobó *
 
 #### **7.2.2.5. Execution Evidence for Sprint Review.**
 
+<p align="center">
+  <img src="assets/execution_evidence1_sprint2.jpeg" alt="Evidencias de Ejecucion - 1" width="850">
+</p>
+
+Se observa la sección de  respuestas de /sign aparecen los códigos 200 (con cuerpo de ejemplo {}) y 404 ("Unknown wallet").   En la segunda imagen se presenta la simulación de ejecución exitosa para POST /api/v1/wallets/{id}/sign. El parámetro id aparece completado con el valor de ejemplo wallet-01, se muestran los botones de acción "Execute" y "Cancel", y bajo el bloque de respuestas figura una respuesta de servidor con código 200, las cabeceras de respuesta y un Response body en formato JSON simulando la firma ("status": "signed" y un valor de "signature")
+
+<p align="center">
+  <img src="assets/execution_evidence2_sprint2.jpeg" alt="Evidencias de Ejecucion - 2" width="850">
+</p>
+
+La imagen muestra la documentación y validación de los endpoints encargados de gestionar el registro de votos y la consulta de sus respectivos comprobantes. Mediante el endpoint POST, se realiza el envío de la información necesaria para registrar un voto, utilizando una clave de idempotencia para evitar operaciones duplicadas. Asimismo, mediante GET, se permite consultar el comprobante asociado a un votante y una propuesta. Ambos endpoints presentan respuestas satisfactorias con código HTTP 200.  La imagen presenta los endpoints responsables de gestionar el proceso de verificación biométrica. Inicialmente, mediante POST, se registra un intento de verificación asociado a una persona, generando un identificador único para su seguimiento. Posteriormente, mediante POST, se envía el resultado de la prueba de vivacidad (liveness) para validar que la persona se encuentra presente durante el proceso de autenticación. Ambos endpoints muestran respuestas satisfactorias con código HTTP 200.
+
+<p align="center">
+  <img src="assets/execution_evidence3_sprint2.jpeg" alt="Evidencias de Ejecucion - 3" width="850">
+</p>
+
+POST /api/v1/proposals/{id}/open: Abre o habilita una propuesta específica identificada por su id para su etapa activa (por ejemplo, votación o participación), devolviendo 200 en caso de éxito o 404 (Unknown proposal) si el identificador no existe.   
+POST /api/v1/proposals/{id}/close: Cierra o finaliza una propuesta específica identificada por su id, deteniendo su ciclo activo y retornando 200 si se procesa correctamente o 404 (Unknown proposal) si la propuesta no se encuentra.
+
 #### **7.2.2.6. Services Documentation Evidence for Sprint Review.**
 
 La configuración OpenAPI continúa en `src/shared/infrastructure/documentation/openapi/configuration/swagger.setup.ts`, con ruta predeterminada `api/docs`. En `main`, el commit `cc03987` diferencia los nombres de esquemas de estado de IAM y Community y los recursos de entrega de Notifications y Relay mediante `@ApiSchema`. El diff confirma esos cambios en el código fuente.

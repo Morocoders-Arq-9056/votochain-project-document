@@ -1,4 +1,4 @@
-
+﻿
 <p align="center">
   <img src="./assets/upc-logo.png" alt="UPC Logo" width="200"/>
 </p>
@@ -6341,7 +6341,7 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 |---|---|
 | URL de YouTube | https://youtu.be/2r9c_2SZAds |
 | Reproductor en la Landing Page | https://morocoders-arq-9056.github.io/votochain-web-landing/#video-producto |
-| URL (Microsoft Stream, privado) | Video About-the-Product — VotoChain — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318323_upc_edu_pe/IQCry4rUkzrVTYIeR6nOswjrASYDGEJAISL0yggopu-S_P8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KFR1Ho |
+| URL (Microsoft Stream) | Video About-the-Product — VotoChain — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318323_upc_edu_pe/IQCry4rUkzrVTYIeR6nOswjrASYDGEJAISL0yggopu-S_P8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KFR1Ho |
 | Duración de la versión privada documentada | 02:30 min |
 | Formato | .mp4, 1-3 min, orientación promocional según Anexo C |
 
@@ -6369,7 +6369,7 @@ La copia privada se conserva como referencia y la captura ilustra el recorrido d
 
 4.- Validación con usuarios y oportunidades de mejora: Las entrevistas de validación aportan observaciones sobre los flujos de registro, verificación y acceso, y permiten contrastar la experiencia propuesta con las necesidades identificadas. La evidencia reunida constituye una base para priorizar ajustes de usabilidad y continuar la evaluación de los prototipos.
 
-5.- Alcance de las evidencias del entregable: Se registraron pruebas BDD, la publicación de la landing y el Video About-the-Product. El informe no acredita el despliegue integrado de la app y la API ni la confirmación del ledger en Amoy. Los videos About-the-Team y del prototipo están pendientes.
+5.- Alcance de las evidencias del entregable: Se registraron pruebas BDD, la publicación de la landing y los videos About-the-Product y About-the-Team. El informe no acredita el despliegue integrado de la app y la API ni la confirmación del ledger en Amoy. El video del prototipo está pendiente.
 
 ### Contraste con el problema y las hipótesis Lean UX
 
@@ -6397,7 +6397,16 @@ Los supuestos sobre acceso a cámara e internet, disposición a compartir datos 
 
 ### Video About-the-Team
 
-El Video About-the-Team aún no se ha producido. Su grabación, publicación y registro en el informe están pendientes. El Video About-the-Product y la exposición parcial no lo sustituyen.
+El Video About-the-Team presenta al equipo de VotoChain y sus aportes al proyecto. Se encuentra disponible en las siguientes versiones:
+
+![Captura de la portada del video About-the-Team de VotoChain](assets/about-the-team-captura.jpg)
+
+**Figura.** Portada del Video About-the-Team.
+
+| Versión | URL |
+|---|---|
+| Microsoft Stream| https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQDPR1LA5ATNRJTx_vO9VrzkAa7AsV7-kWixnLhWLFm-wfI?e=MFPDc7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| YouTube | https://youtu.be/F09OjlvHHDc |
 
 **TF**
 

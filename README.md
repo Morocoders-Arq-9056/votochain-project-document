@@ -170,6 +170,26 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
 
 
 
+### **TF1**
+
+Para TF1, el equipo consolidó el informe final con la planificación y el backlog del Sprint 2, las evidencias de desarrollo, pruebas, ejecución y despliegue, y la actualización de los materiales de sustentación. Los cambios se prepararon en ramas de trabajo y se integraron mediante pull requests. El detalle por repositorio, rama y commit se encuentra en el registro de versiones y en la sección 7.2.2.8.
+
+**Figura TF1-1. GitHub Insights – Pulse del repositorio del informe.**
+
+<p align="center">
+  <img src="./assets/CollaborationInsightsTF1-Document-Pulse.jpg" alt="GitHub Pulse del informe del 26 de noviembre al 3 de diciembre de 2026" width="850"/>
+</p>
+
+Del 26 de noviembre al 3 de diciembre de 2026, GitHub Pulse registró siete pull requests integradas por dos personas y 21 commits en `main` de tres autores, sin contar merges. En esa rama se modificaron 31 archivos, con 948 adiciones y 323 eliminaciones.
+
+**Figura TF1-2. GitHub Insights – Contributors del repositorio del informe.**
+
+<p align="center">
+  <img src="./assets/CollaborationInsightsTF1-Document-Contributors.jpg" alt="GitHub Contributors del informe: cinco cuentas con aportes en main durante la ventana de tres meses" width="850"/>
+</p>
+
+La vista Contributors muestra cinco cuentas con aportes en `main` durante la ventana de tres meses seleccionada, sin contar merges. Esta vista abarca más de una entrega; para identificar la actividad de la semana de cierre de TF1 se usa la captura de Pulse.
+
 | URL del repositorio del reporte |
 | :-----------------------------------: |
 | https://github.com/Morocoders-Arq-9056/votochain-project-document |

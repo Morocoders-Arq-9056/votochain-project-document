@@ -170,6 +170,26 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
 
 
 
+### **TF1**
+
+Para TF1, el equipo consolidó el informe final con la planificación y el backlog del Sprint 2, las evidencias de desarrollo, pruebas, ejecución y despliegue, y la actualización de los materiales de sustentación. Los cambios se prepararon en ramas de trabajo y se integraron mediante pull requests. El detalle por repositorio, rama y commit se encuentra en el registro de versiones y en la sección 7.2.2.8.
+
+**Figura TF1-1. GitHub Insights – Pulse del repositorio del informe.**
+
+<p align="center">
+  <img src="./assets/CollaborationInsightsTF1-Document-Pulse.jpg" alt="GitHub Pulse del informe del 26 de noviembre al 3 de diciembre de 2026" width="850"/>
+</p>
+
+Del 26 de noviembre al 3 de diciembre de 2026, GitHub Pulse registró siete pull requests integradas por dos personas y 21 commits en `main` de tres autores, sin contar merges. En esa rama se modificaron 31 archivos, con 948 adiciones y 323 eliminaciones.
+
+**Figura TF1-2. GitHub Insights – Contributors del repositorio del informe.**
+
+<p align="center">
+  <img src="./assets/CollaborationInsightsTF1-Document-Contributors.jpg" alt="GitHub Contributors del informe: cinco cuentas con aportes en main durante la ventana de tres meses" width="850"/>
+</p>
+
+La vista Contributors muestra cinco cuentas con aportes en `main` durante la ventana de tres meses seleccionada, sin contar merges. Esta vista abarca más de una entrega; para identificar la actividad de la semana de cierre de TF1 se usa la captura de Pulse.
+
 | URL del repositorio del reporte |
 | :-----------------------------------: |
 | https://github.com/Morocoders-Arq-9056/votochain-project-document |
@@ -6455,9 +6475,9 @@ La copia privada se conserva como referencia y la captura ilustra el recorrido d
 
 2.- Coherencia arquitectónica y trazabilidad: Se alinearon los requisitos funcionales con los componentes del sistema, manteniendo la separación de responsabilidades y las decisiones de seguridad, privacidad y verificabilidad definidas en la arquitectura estratégica.
 
-3.- Experiencia de usuario estructurada (UX/UI): Se desarrollaron wireframes y mock-ups para las interfaces web, con adaptaciones responsivas para pantallas móviles. No se desarrolló una aplicación móvil nativa.
+3.- Experiencia de usuario estructurada (UX/UI): Se desarrollaron wireframes y mock-ups para interfaces web y sus adaptaciones móviles, aplicando guías de estilo y una arquitectura de información orientada a facilitar la interacción de administradores y votantes. No se desarrolló una aplicación móvil nativa.
 
-4.- Flujos funcionales y avance de implementación: Los Wireflow Diagrams y User Flow Diagrams permitieron representar los recorridos e interacciones del sistema. Asimismo, se implementó la Landing Page responsiva, estableciendo una base para el desarrollo posterior de la aplicación.
+4.- Flujos funcionales y avance de implementación: Los diagramas de flujo representaron los recorridos del sistema y se desarrollaron componentes para los casos de uso priorizados. La solución incorpora tecnologías emergentes en su diseño y código, como blockchain y verificación biométrica; su integración y funcionamiento de extremo a extremo requieren validación adicional.
 
 **TB2**
 
@@ -6491,9 +6511,10 @@ Los supuestos sobre acceso a cámara e internet, disposición a compartir datos 
 
 ### Recomendaciones para el Roadmap
 
-1. Cerrar primero la integración de ingreso, OTP, sesión y activación de comunidad en staging; documentar los casos de aceptación y el video de navegación.
-2. Validar el flujo de votación y su recibo en una red de pruebas, midiendo latencia, costo y fallos de entrega; revisar el diseño de privacidad antes de incorporar datos reales.
-3. Reclutar directivas y propietarios para un piloto consentido. Registrar una línea base de asambleas manuales y medir los cuatro criterios Lean UX sin extrapolar resultados de prototipo.
+1. Consolidar la integración entre frontend, backend y servicios externos, verificando los flujos de acceso, gestión de comunidades y votación de extremo a extremo.
+2. Evaluar y mejorar el uso de blockchain y biometría en función de la seguridad, privacidad, accesibilidad, costos y desempeño observados en pruebas controladas.
+3. Continuar la validación con directivas y propietarios, aplicar las mejoras de usabilidad identificadas y medir las hipótesis Lean UX en un piloto consentido.
+4. Considerar n8n como una expansión futura para automatizar el seguimiento de acuerdos, manteniendo las reglas de negocio y la información sensible bajo control de VotoChain. Esta propuesta no forma parte de la implementación actual.
 
 ### Video About-the-Team
 

@@ -6475,9 +6475,9 @@ La copia privada se conserva como referencia y la captura ilustra el recorrido d
 
 2.- Coherencia arquitectónica y trazabilidad: Se alinearon los requisitos funcionales con los componentes del sistema, manteniendo la separación de responsabilidades y las decisiones de seguridad, privacidad y verificabilidad definidas en la arquitectura estratégica.
 
-3.- Experiencia de usuario estructurada (UX/UI): Se desarrollaron wireframes y mock-ups para las interfaces web, con adaptaciones responsivas para pantallas móviles. No se desarrolló una aplicación móvil nativa.
+3.- Experiencia de usuario estructurada (UX/UI): Se desarrollaron wireframes y mock-ups para interfaces web y sus adaptaciones móviles, aplicando guías de estilo y una arquitectura de información orientada a facilitar la interacción de administradores y votantes. No se desarrolló una aplicación móvil nativa.
 
-4.- Flujos funcionales y avance de implementación: Los Wireflow Diagrams y User Flow Diagrams permitieron representar los recorridos e interacciones del sistema. Asimismo, se implementó la Landing Page responsiva, estableciendo una base para el desarrollo posterior de la aplicación.
+4.- Flujos funcionales y avance de implementación: Los diagramas de flujo representaron los recorridos del sistema y se desarrollaron componentes para los casos de uso priorizados. La solución incorpora tecnologías emergentes en su diseño y código, como blockchain y verificación biométrica; su integración y funcionamiento de extremo a extremo requieren validación adicional.
 
 **TB2**
 
@@ -6511,9 +6511,10 @@ Los supuestos sobre acceso a cámara e internet, disposición a compartir datos 
 
 ### Recomendaciones para el Roadmap
 
-1. Cerrar primero la integración de ingreso, OTP, sesión y activación de comunidad en staging; documentar los casos de aceptación y el video de navegación.
-2. Validar el flujo de votación y su recibo en una red de pruebas, midiendo latencia, costo y fallos de entrega; revisar el diseño de privacidad antes de incorporar datos reales.
-3. Reclutar directivas y propietarios para un piloto consentido. Registrar una línea base de asambleas manuales y medir los cuatro criterios Lean UX sin extrapolar resultados de prototipo.
+1. Consolidar la integración entre frontend, backend y servicios externos, verificando los flujos de acceso, gestión de comunidades y votación de extremo a extremo.
+2. Evaluar y mejorar el uso de blockchain y biometría en función de la seguridad, privacidad, accesibilidad, costos y desempeño observados en pruebas controladas.
+3. Continuar la validación con directivas y propietarios, aplicar las mejoras de usabilidad identificadas y medir las hipótesis Lean UX en un piloto consentido.
+4. Considerar n8n como una expansión futura para automatizar el seguimiento de acuerdos, manteniendo las reglas de negocio y la información sensible bajo control de VotoChain. Esta propuesta no forma parte de la implementación actual.
 
 ### Video About-the-Team
 

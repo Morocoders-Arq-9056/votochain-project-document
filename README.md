@@ -94,6 +94,28 @@
 | 0.20 | 13–14/11/2026 | Ríos Pacheco, Héctor Javier | TB2 — Sprint 1. **13/11:** documenté el entorno de desarrollo, GitFlow, convenciones y el diagrama de despliegue (7.1; `3f4516d`). **14/11:** registré VAL-01 con captura (7.3.2; `114dcf9`), los resultados y límites de pruebas y ejecución (7.2.1.4–7.2.1.5; `862870b`), las capturas de Swagger/OpenAPI (7.2.1.6; `2c67d90`) y las de la landing y la app en modo simulado (7.2.1.5; `ba83f0e`). Actualicé el Student Outcome (`f7214df`) y el registro (`75a80b8`). |
 | 0.21 | 02/12/2026 | Ríos Pacheco, Héctor Javier | Corrección posterior del informe TB2 según las observaciones del docente: formato, descripciones de mock-ups, trazabilidad y evidencias del Sprint 1. |
 | 0.22 | 02/12/2026 | Ríos Pacheco, Héctor Javier | Subsanación de la observación sobre el Video About-the-Product: incorporación del reproductor en la landing y registro de la URL de YouTube y una captura en 7.4. |
+| 0.23 | 03/12/2026 | Bueno Perales, Mathias Eduardo | Sprint Planning y Backlog 2; Student Outcome, enlaces de exposición y evidencias de ejecución (PR #22, #26–#28). |
+| 0.24 | 03/12/2026 | Rodríguez Macedo, Sebastián | Evidencias de desarrollo, pruebas, servicios y conclusiones del TF (PR #23–#25); regresiones del backend (PR #2). |
+| 0.25 | 03/12/2026 | Aliaga Aguirre, Ethan Matias | Avances del frontend y backend (`ac330f0`, `574760e`, `cc03987`) y evidencia de publicación del frontend en Vercel (7.2.2.7). |
+| 0.26 | 03/12/2026 | Ríos Pacheco, Héctor Javier | Integración del Sprint 2 en el informe, propuesta hipotética de n8n (4.1.6), evidencias de colaboración y actualización de los videos del producto, equipo y prototipo. |
+| 0.27 | 03/12/2026 | Ríos Pacheco, Héctor Javier | Actualización de las evidencias de despliegue y colaboración del Sprint 2 (`8c053c4`) y revisión del historial de los cuatro repositorios para completar este registro. |
+
+El Student Outcome de TF1 registra la participación de Fabrizio Paredes Santos en las correcciones de mejora continua y la sustentación de pruebas del Sprint 2 (7.2.2.4). Este aporte se mantiene como declarado, sin atribuirle una revisión específica del informe que no pudo vincularse a un commit.
+
+**Trazabilidad del registro de versiones — del 18/11 al 03/12/2026 (hora de Lima).** Se revisaron todas las ramas locales y las ramas publicadas en GitHub al corte. La tabla reúne los 35 commits previos a esta actualización (27 del informe, 3 del backend, 2 del frontend y 3 de la landing), incluidos los merges. Cada SHA se registra una sola vez por repositorio; las ramas indicadas identifican dónde se constató el trabajo o su integración, no necesariamente dónde se creó cada commit. Las fechas de la tabla corresponden a los commits, no a la fecha de la revisión documental.
+
+| Repositorio | Fecha | Autor | Ramas de referencia | Commits y aporte |
+|---|---|---|---|---|
+| Informe | 02/12/2026 | Héctor Ríos (`Khafna09`) | `feat/rios`, `develop` | `09857db`, `54bced6`, `3957b23`, `6fcbe84`, `6901d91`, `a5aa8b7`: formato y contribuciones de TB2, descripción de mockups, evidencias y alcance de Sprint 1, validación, conclusiones y demostración del producto. |
+| Informe | 03/12/2026 | Héctor Ríos (`Khafna09`) | `feat/rios`, `develop` | `e1ae20a`, `f832a3c`: integración y colaboración del Sprint 2. `f883b4d`, `d3daf46`, `32125a9` (verificados en `develop`): propuesta de n8n y actualización de los videos del equipo, producto y prototipo. |
+| Informe | 03/12/2026 | Mathias Bueno (`MathiasBueno`) | `feature/bueno` → `develop` | `1627a3c`, `c9320f3`, `4e8cd98`, `e8801c1`, `2f6badf`: planificación, backlog, Student Outcome, enlaces de exposición y ejecución. Merges: `37b2e00` (#22), `80e534d` (#26), `e1877c3` (#27), `f302409` (#28). |
+| Informe | 03/12/2026 | Sebastián Rodríguez (`Sebastiaan_/`) | `feature/rodriguez` → `develop` | `4f6b984`, `4a96d75`, `a1b2ac3`, `26024ce`: planificación y evidencias verificadas, conclusiones, capturas de pruebas y cobertura de regresión. Merges: `29587cc` (#23), `111c3bf` (#24), `6fe24b8` (#25). |
+| Backend | 03/12/2026 | Ethan Aliaga (`MatFragg`) | `main`, `test/main-backend-regressions` | `cc03987`: correcciones del API, OpenAPI y arranque. |
+| Backend | 03/12/2026 | Sebastián Rodríguez (`Sebastiaan_/`) | `test/main-backend-regressions` → `main` | `8b8c83b`: pruebas de regresión de la API. Merge: `c2545fb` (#2). |
+| Frontend | 03/12/2026 | Ethan Aliaga (`MatFragg`) | `main`, `develop`, `develop-2` | `ac330f0`: base de vistas y adaptadores de padrón, propuestas y permisos. |
+| Frontend | 03/12/2026 | Ethan Aliaga (`MatFragg`) | `develop-2` | `574760e`: cambios en cuenta, usuarios y solicitudes de membresía, no integrados en `develop` ni `main` al corte. |
+| Landing | 02/12/2026 | Héctor Ríos (`Khafna09`) | `main` | `db13ae3`: incorporación del video About-the-Product. |
+| Landing | 03/12/2026 | Héctor Ríos (`Khafna09`) | `main` | `9ebbc48`, `7b55d4a`: incorporación de About-the-Team y actualización de About-the-Product con testimonio. |
 
 
 

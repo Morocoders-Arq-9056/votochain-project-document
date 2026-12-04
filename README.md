@@ -61,11 +61,9 @@
 <br><br>
 
 <p align="center">
-  <strong>Septiembre, 2026</strong> <br>
+  <strong>Diciembre, 2026</strong> <br>
   <strong>URL del proyecto:</strong>
-  <a href="https://github.com/Morocoders-Arq-9056">
     https://github.com/Morocoders-Arq-9056
-  </a>
 </p>
 
 
@@ -82,10 +80,9 @@
 | 0.5 | 16/09/2026 | Aliaga Aguirre, Ethan Matias | Capítulo IV ADD (drivers D-01..D-22, QAS) y diagramas C4 Landscape/Context/Container/Deployment. |
 | 0.6 | 19/09/2026 | Rodriguez Macedo, Sebastian | Capítulo IV DDD: EventStorming, Candidate Discovery, Message Flows, Context Mapping. |
 | 0.7 | 02/10/2026 | Aliaga Aguirre, Ethan Matias | Correcciones forma TB1 + Student Outcome + control versiones GitFlow. |
-| 0.8 | 05-06/10/2026 | Ríos Pacheco, Héctor Javier | Capítulo VI UX: Information Architecture, wireframes/mock-ups landing desktop/mobile. |
+| 0.8 / 0.11 | 05-06/10/2026 | Ríos Pacheco, Héctor Javier | TP1, Capítulo VI: arquitectura de información y diseño de wireframes y mock-ups de la Landing Page para escritorio y pantallas móviles. Las dos versiones registraban el mismo aporte. |
 | 0.9 | 06/10/2026 | Aliaga Aguirre, Ethan Matias | Capítulo V para TP1: diseño táctico de la solución y documentación de sus componentes de software. |
 | 0.10 | 06/10/2026 | Rodriguez Macedo, Sebastian | Capítulo VI para TP1: elaboración de las guías de estilo de la aplicación. |
-| 0.11 | 06/10/2026 | Ríos Pacheco, Héctor Javier | Capítulo VI para TP1: arquitectura de información, wireframes y mock-ups de la landing page para escritorio y dispositivos móviles. |
 | 0.12 | 06/10/2026 | Paredes Santos, Fabrizio Alberto | Implementación de la Landing Page para TP1, integrada mediante la PR #8 (`feat/paredes`). |
 | 0.13 | 08/10/2026 | Aliaga Aguirre, Ethan Matias | Corrección de observaciones docentes: trazabilidad ENT→US, User Task Matrix As-Is, canvas, Domain Storytelling, granularidad de contextos, diagramas C4, conclusiones y anexos. |
 | 0.14 | 09/10/2026 | Aliaga Aguirre, Ethan Matias | Desarrollo del Capítulo V táctico (5.1–5.11): diagramas C4, clases, contratos REST, modelos de datos y componentes por bounded context. |
@@ -94,7 +91,31 @@
 | 0.17 | 14/11/2026 | Aliaga Aguirre, Ethan Matias | TB2: Diseño de las preguntas para las entrevistas de validación con nuestros usuarios enfoncandonos únicamente en lo desarrollado dentro del Sprint. |
 | 0.18 | 14/11/2026 | Rodriguez Macedo, Sebastian | TB2: documentación de los tres flujos del prototipo interactivo (6.5) con sus capturas, registro de la entrevista de validación VAL-03 (7.3.2), corrección de errores y ajustes de formato. |
 | 0.19 | 14/11/2026 | Bueno Perales, Mathias Eduardo | TB2: documentación del Sprint Planning 1, Sprint Backlog 1 y Development Evidence for Sprint Review; registro formal de entrevista de validación con perfil del entrevistado, hallazgos y relación con hipótesis Lean UX. |
-| 0.20 | 13-14/11/2026 | Ríos Pacheco, Héctor Javier | TB2: documentación de gestión de configuración del software (entorno, convenciones GitFlow y diagrama de despliegue); registro de evidencias de testing, ejecución local, capturas de Swagger/OpenAPI, Landing Page y aplicación del Sprint 1; registro de la entrevista de validación VAL-01 con captura de evidencia y actualización del Student Outcome. |
+| 0.20 | 13–14/11/2026 | Ríos Pacheco, Héctor Javier | TB2 — Sprint 1. **13/11:** documenté el entorno de desarrollo, GitFlow, convenciones y el diagrama de despliegue (7.1; `3f4516d`). **14/11:** registré VAL-01 con captura (7.3.2; `114dcf9`), los resultados y límites de pruebas y ejecución (7.2.1.4–7.2.1.5; `862870b`), las capturas de Swagger/OpenAPI (7.2.1.6; `2c67d90`) y las de la landing y la app en modo simulado (7.2.1.5; `ba83f0e`). Actualicé el Student Outcome (`f7214df`) y el registro (`75a80b8`). |
+| 0.21 | 02/12/2026 | Ríos Pacheco, Héctor Javier | Corrección posterior del informe TB2 según las observaciones del docente: formato, descripciones de mock-ups, trazabilidad y evidencias del Sprint 1. |
+| 0.22 | 02/12/2026 | Ríos Pacheco, Héctor Javier | Subsanación de la observación sobre el Video About-the-Product: incorporación del reproductor en la landing y registro de la URL de YouTube y una captura en 7.4. |
+| 0.23 | 03/12/2026 | Bueno Perales, Mathias Eduardo | Sprint Planning y Backlog 2; Student Outcome, enlaces de exposición y evidencias de ejecución (PR #22, #26–#28). |
+| 0.24 | 03/12/2026 | Rodríguez Macedo, Sebastián | Evidencias de desarrollo, pruebas, servicios y conclusiones del TF (PR #23–#25); regresiones del backend (PR #2). |
+| 0.25 | 03/12/2026 | Aliaga Aguirre, Ethan Matias | Avances del frontend y backend (`ac330f0`, `574760e`, `cc03987`) y evidencia de publicación del frontend en Vercel (7.2.2.7). |
+| 0.26 | 03/12/2026 | Ríos Pacheco, Héctor Javier | Integración del Sprint 2 en el informe, propuesta hipotética de n8n (4.1.6), evidencias de colaboración y actualización de los videos del producto, equipo y prototipo. |
+| 0.27 | 03/12/2026 | Ríos Pacheco, Héctor Javier | Actualización de las evidencias de despliegue y colaboración del Sprint 2 (`8c053c4`) y revisión del historial de los cuatro repositorios para completar este registro. |
+
+El Student Outcome de TF1 registra la participación de Fabrizio Paredes Santos en las correcciones de mejora continua y la sustentación de pruebas del Sprint 2 (7.2.2.4). Este aporte se mantiene como declarado, sin atribuirle una revisión específica del informe que no pudo vincularse a un commit.
+
+**Trazabilidad del registro de versiones — del 18/11 al 03/12/2026 (hora de Lima).** Se revisaron todas las ramas locales y las ramas publicadas en GitHub al corte. La tabla reúne los 35 commits previos a esta actualización (27 del informe, 3 del backend, 2 del frontend y 3 de la landing), incluidos los merges. Cada SHA se registra una sola vez por repositorio; las ramas indicadas identifican dónde se constató el trabajo o su integración, no necesariamente dónde se creó cada commit. Las fechas de la tabla corresponden a los commits, no a la fecha de la revisión documental.
+
+| Repositorio | Fecha | Autor | Ramas de referencia | Commits y aporte |
+|---|---|---|---|---|
+| Informe | 02/12/2026 | Héctor Ríos (`Khafna09`) | `feat/rios`, `develop` | `09857db`, `54bced6`, `3957b23`, `6fcbe84`, `6901d91`, `a5aa8b7`: formato y contribuciones de TB2, descripción de mockups, evidencias y alcance de Sprint 1, validación, conclusiones y demostración del producto. |
+| Informe | 03/12/2026 | Héctor Ríos (`Khafna09`) | `feat/rios`, `develop` | `e1ae20a`, `f832a3c`: integración y colaboración del Sprint 2. `f883b4d`, `d3daf46`, `32125a9` (verificados en `develop`): propuesta de n8n y actualización de los videos del equipo, producto y prototipo. |
+| Informe | 03/12/2026 | Mathias Bueno (`MathiasBueno`) | `feature/bueno` → `develop` | `1627a3c`, `c9320f3`, `4e8cd98`, `e8801c1`, `2f6badf`: planificación, backlog, Student Outcome, enlaces de exposición y ejecución. Merges: `37b2e00` (#22), `80e534d` (#26), `e1877c3` (#27), `f302409` (#28). |
+| Informe | 03/12/2026 | Sebastián Rodríguez (`Sebastiaan_/`) | `feature/rodriguez` → `develop` | `4f6b984`, `4a96d75`, `a1b2ac3`, `26024ce`: planificación y evidencias verificadas, conclusiones, capturas de pruebas y cobertura de regresión. Merges: `29587cc` (#23), `111c3bf` (#24), `6fe24b8` (#25). |
+| Backend | 03/12/2026 | Ethan Aliaga (`MatFragg`) | `main`, `test/main-backend-regressions` | `cc03987`: correcciones del API, OpenAPI y arranque. |
+| Backend | 03/12/2026 | Sebastián Rodríguez (`Sebastiaan_/`) | `test/main-backend-regressions` → `main` | `8b8c83b`: pruebas de regresión de la API. Merge: `c2545fb` (#2). |
+| Frontend | 03/12/2026 | Ethan Aliaga (`MatFragg`) | `main`, `develop`, `develop-2` | `ac330f0`: base de vistas y adaptadores de padrón, propuestas y permisos. |
+| Frontend | 03/12/2026 | Ethan Aliaga (`MatFragg`) | `develop-2` | `574760e`: cambios en cuenta, usuarios y solicitudes de membresía, no integrados en `develop` ni `main` al corte. |
+| Landing | 02/12/2026 | Héctor Ríos (`Khafna09`) | `main` | `db13ae3`: incorporación del video About-the-Product. |
+| Landing | 03/12/2026 | Héctor Ríos (`Khafna09`) | `main` | `9ebbc48`, `7b55d4a`: incorporación de About-the-Team y actualización de About-the-Product con testimonio. |
 
 
 
@@ -122,23 +143,36 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
 
 **Figura TB2-1. GitHub Insights – Pulse del repositorio del informe.**
 
-<!-- Espacio para imagen: ./assets/CollaborationInsightsTB2-Document-Pulse.png -->
+<p align="center">
+  <img src="./assets/MoroCodersCollaborationInsightsTB2Pulse.png" alt="GitHub Insights - Pulse del repositorio" width="850"/>
+</p>
+
 
 **Figura TB2-2. GitHub Insights – Contributors del repositorio del informe.**
 
-<!-- Espacio para imagen: ./assets/CollaborationInsightsTB2-Document-Contributors.png -->
+<p align="center">
+  <img src="./assets/CollaborationInsightsTB2-Document-Contributors.png" alt="GitHub Insights - Contribuitors TB2 Document" width="850"/>
+</p>
+
 
 **Figura TB2-3. GitHub Insights – actividad del backend.**
 
-<!-- Espacio para imagen: ./assets/CollaborationInsightsTB2-Backend.png -->
+<p align="center">
+  <img src="./assets/CollaborationInsightsTB2-Backend.jpeg" alt="GitHub Insights - Contribuitors TB2 Backend" width="850"/>
+</p>
+
 
 **Figura TB2-4. GitHub Insights – actividad del frontend.**
 
-<!-- Espacio para imagen: ./assets/CollaborationInsightsTB2-Frontend.png -->
+<p align="center">
+  <img src="./assets/CollaborationInsightsTB2-Frontend.jpeg" alt="GitHub Insights - Contribuitors TB2 Frontend" width="850"/>
+</p>
+
+
 
 | URL del repositorio del reporte |
 | :-----------------------------------: |
-| [https://github.com/Morocoders-Arq-9056/votochain-project-document](https://github.com/Morocoders-Arq-9056/votochain-project-document) |
+| https://github.com/Morocoders-Arq-9056/votochain-project-document |
 
 ## Contenido
 
@@ -188,6 +222,7 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
     - [4.1.3. Architectural Drivers Backlog.](#413-architectural-drivers-backlog)
     - [4.1.4. Architectural Design Decisions.](#414-architectural-design-decisions)
     - [4.1.5. Quality Attribute Scenario Refinements.](#415-quality-attribute-scenario-refinements)
+    - [4.1.6. Extensión hipotética: seguimiento de acuerdos con n8n.](#416-extensión-hipotética-seguimiento-de-acuerdos-con-n8n)
   - [4.2. Strategic-Level Domain-Driven Design.](#42-strategic-level-domain-driven-design)
     - [4.2.1. EventStorming.](#421-eventstorming)
     - [4.2.2. Candidate Context Discovery.](#422-candidate-context-discovery)
@@ -249,22 +284,26 @@ Durante TB2, el equipo continuó el informe y los productos mediante cambios ver
       - [7.2.1.6. Services Documentation Evidence for Sprint Review.](#7216-services-documentation-evidence-for-sprint-review)
       - [7.2.1.7. Software Deployment Evidence for Sprint Review.](#7217-software-deployment-evidence-for-sprint-review)
       - [7.2.1.8. Team Collaboration Insights during Sprint.](#7218-team-collaboration-insights-during-sprint)
-    - [7.2.X. Sprint n](#72x-sprint-n)
-      - [7.2.X.1. Sprint Planning n.](#72x1-sprint-planning-n)
-      - [7.2.X.2. Sprint Backlog n.](#72x2-sprint-backlog-n)
-      - [7.2.X.3. Development Evidence for Sprint Review.](#72x3-development-evidence-for-sprint-review)
-      - [7.2.X.4. Testing Suite Evidence for Sprint Review.](#72x4-testing-suite-evidence-for-sprint-review)
-      - [7.2.X.5. Execution Evidence for Sprint Review.](#72x5-execution-evidence-for-sprint-review)
-      - [7.2.X.6. Services Documentation Evidence for Sprint Review.](#72x6-services-documentation-evidence-for-sprint-review)
-      - [7.2.X.7. Software Deployment Evidence for Sprint Review.](#72x7-software-deployment-evidence-for-sprint-review)
-      - [7.2.X.8. Team Collaboration Insights during Sprint.](#72x8-team-collaboration-insights-during-sprint)
+    - [7.2.2. Sprint 2](#722-sprint-2)
+      - [7.2.2.1. Sprint Planning 2.](#7221-sprint-planning-2)
+      - [7.2.2.2. Sprint Backlog 2.](#7222-sprint-backlog-2)
+      - [7.2.2.3. Development Evidence for Sprint Review.](#7223-development-evidence-for-sprint-review)
+      - [7.2.2.4. Testing Suite Evidence for Sprint Review.](#7224-testing-suite-evidence-for-sprint-review)
+      - [7.2.2.5. Execution Evidence for Sprint Review.](#7225-execution-evidence-for-sprint-review)
+      - [7.2.2.6. Services Documentation Evidence for Sprint Review.](#7226-services-documentation-evidence-for-sprint-review)
+      - [7.2.2.7. Software Deployment Evidence for Sprint Review.](#7227-software-deployment-evidence-for-sprint-review)
+      - [7.2.2.8. Team Collaboration Insights during Sprint.](#7228-team-collaboration-insights-during-sprint)
   - [7.3. Validation Interviews.](#73-validation-interviews)
     - [7.3.1. Diseño de Entrevistas.](#731-diseño-de-entrevistas)
     - [7.3.2. Registro de Entrevistas.](#732-registro-de-entrevistas)
     - [7.3.3. Evaluaciones según heurísticas.](#733-evaluaciones-según-heurísticas)
   - [7.4. Video About-the-Product.](#74-video-about-the-product)
 
-- [Referencias](#referencias)
+- [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
+  - [Video About-the-Team](#video-about-the-team)
+- [Anexos](#anexos)
+- [Bibliografía](#bibliografía)
+
 
 
 
@@ -279,8 +318,8 @@ En Ingeniería de Software, un Student Outcome representa las capacidades, conoc
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Ríos Pacheco, Héctor Javier**<br>**TB1**<br>Expuse ante el equipo los hallazgos de User Personas y Empathy Maps.<br>Sustenté la transición del flujo As-is al To-be.<br>Presenté la priorización de las User Stories y el Product Backlog.<br>**TP1**<br>Expuse la Arquitectura de Información y los subsistemas de navegación del sistema.<br>Sustenté el Style Guide y los wireframes de la Landing Page (Desktop y Mobile).<br>Presenté la demostración funcional e interactiva de la Landing Page desplegada.<br><br> **TB2**<br>Realicé el testing sprint review  al igual que la documentacion de las evidencias realizadas y  la docuemtnacion de las ejecuciones  **Bueno Perales, Mathias Eduardo**<br>**TB1**<br>Participé en el diseño de las guías de entrevista para ambos segmentos.<br>Coordiné el registro de las entrevistas ENT-01 a ENT-06.<br>Expuse los hallazgos del análisis ante el equipo.<br>**TP**<br>Presenté ante el equipo los mock-ups de la Landing Page y expliqué las decisiones de diseño visual aplicadas en cada sección.Expuse los wireframes de la aplicación (6.4.1) y los wireflow diagrams (6.4.2), comunicando los flujos de usuario y la lógica de navegación entre pantallas a una audiencia con distintos niveles técnicos.<br>**TB2**<br>Documenté el Sprint Planning 1 (7.2.1.1) con los objetivos, la capacidad del equipo y las historias comprometidas. Elaboré el Sprint Backlog 1 (7.2.1.2) con la trazabilidad entre las User Stories y las tareas de implementación. Registré la Development Evidence for Sprint Review (7.2.1.3) con los commits, ramas y funcionalidades desarrolladas durante el sprint. Documenté la entrevista de validación con su registro formal, incluyendo el perfil del entrevistado, los hallazgos obtenidos y su relación con las hipótesis Lean UX planteadas en el Capítulo I.<br><br>**Aliaga Aguirre, Ethan Matias**<br>**TB1**<br>Expuse oralmente en el video de sustentación los artefactos que documenté: la estructura de capítulos del informe, los diagramas base y los diagramas C4 de arquitectura (Landscape, Context, Container y Deployment en GCP).<br>Presenté la redacción del Capítulo IV estratégico (ADD y escenarios QAW).<br>Expliqué ante cámara cómo las decisiones arquitectónicas —monolito modular NestJS, wallet custodio Modelo B con signer/payer separados y snapshots congelados— responden a la problemática de las juntas de propietarios.<br>Adapté el nivel técnico del discurso a una audiencia mixta (jurado académico y perfiles no técnicos).<br>**TP1**<br>Expuse el diseño táctico del Capítulo V por bounded contexts y sus componentes principales.<br>Sustenté las decisiones de identidad, verificación biométrica y notificaciones ante el equipo.<br>Presenté los diagramas de arquitectura y el flujo completo del voto verificable en la sustentación.<br>Adapté la explicación técnica para que fuera clara tanto para el jurado como para perfiles no técnicos. <br> **TB2** <br> Expliqué al equipo la documentación de los servicios desarrollados , presentando sus principales características y funcionamiento como parte de las evidencias del Sprint Review. Asimismo, expuse las evidencias de configuración y despliegue del software, comunicando los resultados obtenidos durante la implementación. Presenté el diseño de las entrevistas de validación, explicando su estructura, las preguntas planteadas y su relación con los objetivos e hipótesis del proyecto. <br> **Paredes Santos, Fabrizio Alberto**<br>**TB1**<br>Presenté ante el equipo el perfil de la startup y de la solución, expliqué el proceso Lean UX y sustenté el Impact Mapping, comunicando los principales hallazgos y su relación con los objetivos y necesidades del proyecto.<br>**TB2**<br>Expliqué al equipo la configuración de gestión del software definida para VotoChain, incluyendo el entorno de desarrollo, el control de código fuente, las convenciones y la configuración de despliegue documentadas en el Capítulo 7.1.<br>**Rodríguez Macedo, Sebastián**<br>**TB1**<br>Comuniqué de manera clara y objetiva con usuarios de diferentes perfiles, lo que permitió comprender sus necesidades y trasladar sus aportes al diseño funcional y arquitectónico del proyecto.<br>**TP1**<br>Expliqué al equipo los recorridos de usuario y las decisiones de navegación de la aplicación, relacionándolos con las necesidades identificadas. Comuniqué las observaciones de la revisión de pantallas y propuse ajustes para facilitar la comprensión de los flujos por parte de usuarios con distintos niveles de experiencia digital.<br>**TB2**<br>Expliqué los flujos del prototipo de VotoChain y guié su demostración durante las entrevistas de validación, empleando un lenguaje claro para los participantes. Recogí sus observaciones sobre registro, verificación y acceso, y comuniqué al equipo las oportunidades de mejora y las correcciones necesarias para esta entrega. | **TB1**<br>Como grupo, en el TB1 comunicamos oralmente los resultados del proyecto mediante el video de exposición, en el que cada integrante presentó ante cámara los artefactos que documentó: problemática y Lean UX, requisitos y backlog, diseño ADD con sus escenarios de calidad, los 11 bounded contexts con su context mapping y la arquitectura C4 con despliegue en GCP. El reparto por capítulos permitió que cada miembro expusiera con dominio lo que implementó o investigó, adaptando el lenguaje técnico (wallets, snapshots, relayer, EIP-712) a una audiencia mixta de jurado académico y perfiles no técnicos. Concluimos que el equipo comunica oralmente con objetividad ante distintos niveles jerárquicos, quedando como mejora ensayar los tiempos de cada bloque para la sustentación sincrónica del siguiente hito.<br><br>**TP1**<br>En el TP1, el equipo comunicó oralmente el diseño táctico (Capítulo V), el diseño UX y arquitectura de información (Capítulo VI) y la demo de la Landing Page, exponiendo con objetividad y dominio técnico ante perfiles académicos y de negocio.<br><br>**TB2**<br>En el TB2, el equipo comunicó los avances de diseño, configuración, implementación y validación del producto mediante la revisión de prototipos y evidencias del Sprint 1. La explicación de los flujos durante las entrevistas permitió recoger observaciones de los participantes y compartirlas con el equipo para orientar mejoras. Se concluye que la comunicación oral facilitó la comprensión de los avances y la discusión de oportunidades de mejora; queda pendiente completar el video About-the-Product como evidencia conjunta del entregable.|
-| Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Ríos Pacheco, Héctor Javier**<br>**TB1**<br>Documenté formalmente los artefactos de Needfinding (User Personas y Empathy Maps).<br>Elaboré el mapeo de escenarios As-is y To-be.<br>Redacté las User Stories con criterios de aceptación y el Product Backlog.<br>**TP1**<br>Documenté las Guías de Estilo (6.1) y la Arquitectura de Información formal (6.2).<br>Elaboré los wireframes de fidelidad media de la Landing Page en versiones Desktop y Mobile (6.3.1).<br>Desarrollé e implementé el código de la Landing Page responsiva con accesibilidad y SEO.<br><br> **TB2**<br>Realicé el testing sprint review  al igual que la documentacion de las evidencias realizadas y  la docuemtnacion de las ejecuciones <br><br> **Bueno Perales, Mathias Eduardo**<br>**TB1**<br>Redacté el diseño de entrevistas (guías, criterios de reclutamiento, hipótesis a contrastar).<br>Documenté el registro de las 6 entrevistas con sus fichas individuales.<br>Elaboré el análisis de entrevistas con la tabla de hallazgos y la síntesis.<br>**TP**<br>Elaboré los mock-ups de la Landing Page (6.3.2), documentando las decisiones de diseño visual con coherencia respecto a las guías de estilo definidas en 6.1. Diseñé y documenté los wireframes de la aplicación (6.4.1) con las principales vistas por rol, y los wireflow diagrams (6.4.2) con los flujos de usuario y sus condiciones de navegación, manteniendo trazabilidad con las User Stories del Capítulo III.<br>**TB2**<br>Documenté el Sprint Planning 1 (7.2.1.1) con los objetivos, la capacidad del equipo y las historias comprometidas.Elaboré el Sprint Backlog 1 (7.2.1.2) con la trazabilidad entre las User Stories y las tareas de implementación. Registré la Development Evidence for Sprint Review (7.2.1.3) con los commits, ramas y funcionalidades desarrolladas durante el sprint.Documenté la entrevista de validación con su registro formal, incluyendo el perfil del entrevistado, los hallazgos obtenidos y su relación con las hipótesis Lean UX planteadas en el Capítulo I.<br><br>**Aliaga Aguirre, Ethan Matias**<br>**TB1**<br>Redacté y organicé la estructura de capítulos y títulos del informe.<br>Incorporé mi perfil y fotografía al Startup Profile (1.1.2).<br>Elaboré los diagramas C4 coherentes con los drivers D-01..D-22 y restricciones C-01..C-07.<br>Redacté la documentación del ADD con sus escenarios de atributos de calidad.<br>Armé la tabla inicial del Student Outcome y apliqué correcciones de control de versiones con conventional commits y GitFlow.<br>Redacté con precisión técnica sin perder claridad.<br>**TP1**<br>Documenté el diseño táctico del Capítulo V con sus capas, componentes y reglas por contexto.<br>Elaboré los diagramas de clases, los endpoints y el modelo de datos de cada bounded context.<br>Organicé la trazabilidad entre historias, decisiones y arquitectura en todo el informe.<br>Apliqué correcciones de forma, estilo y versionado para dejar el documento consistente. <br> **TB2** <br> Documenté los servicios desarrollados y sus respectivas evidencias para la revisión del Sprint 1, organizando la información necesaria para comprender su funcionamiento. Elaboré la documentación de las evidencias de despliegue del software, registrando los aspectos relevantes de su configuración y puesta en funcionamiento. Asimismo, diseñé y documenté las entrevistas de validación , estructurando las preguntas y los criterios de evaluación en función de los objetivos e hipótesis planteados para el proyecto. <br> **Paredes Santos Fabrizio**<br>**TB1**<br>Comuniqué de manera clara y objetiva los resultados del análisis de la startup, la solución, el proceso Lean UX y el Impact Mapping, facilitando la comprensión y alineación del equipo respecto al enfoque y alcance de la solución.<br>**TB2**<br>Documenté la gestión de configuración del software en el Capítulo 7.1, describiendo el entorno de desarrollo, el control de código fuente, las convenciones de estilo y la configuración de despliegue. Además, realicé correcciones transversales en el informe para mejorar la coherencia, claridad y uniformidad de sus contenidos.<br>**Rodríguez Macedo, Sebastián**<br>**TB1**<br>Organicé la información obtenida durante la investigación en documentos y modelos claros y estructurados, facilitando la comprensión de las necesidades de los usuarios, las responsabilidades de cada contexto y las relaciones existentes dentro de la arquitectura del sistema.<br>**TP1**<br>Contribuí a la revisión de la documentación del diseño de la aplicación, verificando la coherencia entre las pantallas, los flujos de navegación y los requisitos del proyecto. Organicé las observaciones y apoyé los ajustes de redacción y presentación para comunicar con claridad el funcionamiento de la solución en esta entrega.<br>**TB2**<br>Documenté los tres flujos del prototipo interactivo con sus recorridos y capturas de evidencia. Registré la entrevista de validación VAL-03 con el perfil del participante, consentimiento, observaciones y hallazgos. Apliqué correcciones de errores y ajustes de formato para mejorar la claridad y coherencia del informe en esta entrega. | **TB1**<br>Por escrito, el equipo produjo en el TB1 un informe coherente de punta a punta (Capítulos I–IV) con trazabilidad verificable: la problemática con 5W+2H alimenta las hipótesis Lean UX H1–H4, estas alimentan las épicas e historias de usuario, y estas a su vez los drivers D-01..D-22, las decisiones de diseño y las vistas C4. Cada capítulo combina narrativa accesible con artefactos técnicos rigurosos (tablas de escenarios QA, R1–R16 del context mapping, diagramas mermaid + capturas de Miro/Structurizr), y los commits con conventional commits bajo GitFlow evidencian la autoría de cada aporte. Concluimos que el equipo comunica por escrito con objetividad y rigor ante audiencias de distintas especialidades, quedando como mejora uniformar el tono entre capítulos y completar las evidencias de entrevistas reales antes del siguiente hito.<br><br>**TP1**<br>En el TP1, el equipo documentó formalmente el diseño táctico, la arquitectura de información, los wireframes/mock-ups y la implementación de la Landing Page, manteniendo trazabilidad rigurosa y claridad técnica en todo el informe.<br><br>**TB2**<br>En el TB2, el informe articuló los artefactos de experiencia de usuario, la configuración de gestión del software, la planificación y evidencias del Sprint 1, la documentación de servicios y las entrevistas de validación. La relación entre historias de usuario, tareas y evidencias aporta trazabilidad al avance y permite distinguir los resultados verificados de las actividades aún pendientes. Se concluye que la documentación comunica con claridad el estado del proyecto y sus límites, aunque debe completarse la evidencia de despliegue, colaboración del sprint y evaluación heurística.|
+| Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Ríos Pacheco, Héctor Javier**<br>**TB1**<br>Expuse ante el equipo los hallazgos de User Personas y Empathy Maps.<br>Sustenté la transición del flujo As-is al To-be.<br>Presenté la priorización de las User Stories y el Product Backlog.<br>**TP1**<br>Expuse la Arquitectura de Información y los subsistemas de navegación del sistema.<br>Sustenté el Style Guide y los wireframes de la Landing Page (Desktop y Mobile).<br>Presenté la demostración funcional e interactiva de la Landing Page desplegada.<br> **TB2**<br>Preparé la síntesis de pruebas y ejecución para la revisión del Sprint 1, diferenciando los resultados verificados de las limitaciones del entorno.<br>**TF1**<br> Presenté al equipo la propuesta de extensión hipotética con n8n (4.1.6), explicando su integración con la arquitectura existente y su valor para el seguimiento de acuerdos. Adicionalmente, comuniqué las correcciones y la documentación de evidencias del Sprint 1 (7.2.1.5–7.2.1.7) y los insights de colaboración del equipo durante el Sprint 2 (7.2.2.8).<br> <br> **Bueno Perales, Mathias Eduardo**<br>**TB1**<br>Participé en el diseño de las guías de entrevista para ambos segmentos.<br>Coordiné el registro de las entrevistas ENT-01 a ENT-06.<br>Expuse los hallazgos del análisis ante el equipo.<br>**TP**<br>Presenté ante el equipo los mock-ups de la Landing Page y expliqué las decisiones de diseño visual aplicadas en cada sección.Expuse los wireframes de la aplicación (6.4.1) y los wireflow diagrams (6.4.2), comunicando los flujos de usuario y la lógica de navegación entre pantallas a una audiencia con distintos niveles técnicos.<br>**TB2**<br>Documenté el Sprint Planning 1 (7.2.1.1) con los objetivos, la capacidad del equipo y las historias comprometidas. Elaboré el Sprint Backlog 1 (7.2.1.2) con la trazabilidad entre las User Stories y las tareas de implementación. Registré la Development Evidence for Sprint Review (7.2.1.3) con los commits, ramas y funcionalidades desarrolladas durante el sprint. Documenté la entrevista de validación con su registro formal, incluyendo el perfil del entrevistado, los hallazgos obtenidos y su relación con las hipótesis Lean UX planteadas en el Capítulo I. <br>**TF1**<br> Lideré la presentación del Sprint Planning 2 ante el equipo, detallando los objetivos, la capacidad disponible y las historias comprometidas. Asimismo, expliqué la estructura del Sprint Backlog 2, comunicando la trazabilidad entre las User Stories y las tareas de implementación planificadas.<br><br>**Aliaga Aguirre, Ethan Matias**<br>**TB1**<br>Expuse oralmente en el video de sustentación los artefactos que documenté: la estructura de capítulos del informe, los diagramas base y los diagramas C4 de arquitectura (Landscape, Context, Container y Deployment en GCP).<br>Presenté la redacción del Capítulo IV estratégico (ADD y escenarios QAW).<br>Expliqué ante cámara cómo las decisiones arquitectónicas —monolito modular NestJS, wallet custodio Modelo B con signer/payer separados y snapshots congelados— responden a la problemática de las juntas de propietarios.<br>Adapté el nivel técnico del discurso a una audiencia mixta (jurado académico y perfiles no técnicos).<br>**TP1**<br>Expuse el diseño táctico del Capítulo V por bounded contexts y sus componentes principales.<br>Sustenté las decisiones de identidad, verificación biométrica y notificaciones ante el equipo.<br>Presenté los diagramas de arquitectura y el flujo completo del voto verificable en la sustentación.<br>Adapté la explicación técnica para que fuera clara tanto para el jurado como para perfiles no técnicos. <br> **TB2** <br> Expliqué al equipo la documentación de los servicios desarrollados , presentando sus principales características y funcionamiento como parte de las evidencias del Sprint Review. Asimismo, expuse las evidencias de configuración y despliegue del software, comunicando los resultados obtenidos durante la implementación. Presenté el diseño de las entrevistas de validación, explicando su estructura, las preguntas planteadas y su relación con los objetivos e hipótesis del proyecto. <br> **TF1** <br> Compartí con el equipo las observaciones de mejora continua identificadas y argumenté las decisiones de corrección aplicadas al informe. Durante la revisión del Sprint 2, presenté las evidencias de despliegue de servicios (7.2.2.7), comunicando el estado del entorno y los resultados obtenidos. <br>  <br> **Paredes Santos, Fabrizio Alberto**<br>**TB1**<br>Presenté ante el equipo el perfil de la startup y de la solución, expliqué el proceso Lean UX y sustenté el Impact Mapping, comunicando los principales hallazgos y su relación con los objetivos y necesidades del proyecto.<br>**TB2**<br>Expliqué al equipo la configuración de gestión del software definida para VotoChain, incluyendo el entorno de desarrollo, el control de código fuente, las convenciones y la configuración de despliegue documentadas en el Capítulo 7.1. <br>**TF1**<br> Informé al equipo sobre las correcciones aplicadas a partir de las observaciones de mejora continua, justificando cada ajuste realizado. También sustenté las evidencias de pruebas del Sprint 2 (7.2.2.4), describiendo los escenarios cubiertos y los resultados obtenidos durante la revisión. <br>  <br>**Rodríguez Macedo, Sebastián**<br>**TB1**<br>Comuniqué de manera clara y objetiva con usuarios de diferentes perfiles, lo que permitió comprender sus necesidades y trasladar sus aportes al diseño funcional y arquitectónico del proyecto.<br>**TP1**<br>Expliqué al equipo los recorridos de usuario y las decisiones de navegación de la aplicación, relacionándolos con las necesidades identificadas. Comuniqué las observaciones de la revisión de pantallas y propuse ajustes para facilitar la comprensión de los flujos por parte de usuarios con distintos niveles de experiencia digital.<br>**TB2**<br>Expliqué los flujos del prototipo de VotoChain y guié su demostración durante las entrevistas de validación, empleando un lenguaje claro para los participantes. Recogí sus observaciones sobre registro, verificación y acceso, y comuniqué al equipo las oportunidades de mejora y las correcciones necesarias para esta entrega. <br>**TF1**<br> Conduje la presentación del Sprint Planning 2 y la evidencia de desarrollo del Sprint 2 (7.2.2.3), comunicando las funcionalidades implementadas y su relación con las historias comprometidas. También expuse la documentación de servicios (7.2.2.6) y las correcciones finales del informe, adaptando el nivel técnico del discurso a una audiencia mixta. | **TB1**<br>Como grupo, en el TB1 comunicamos oralmente los resultados del proyecto mediante el video de exposición, en el que cada integrante presentó ante cámara los artefactos que documentó: problemática y Lean UX, requisitos y backlog, diseño ADD con sus escenarios de calidad, los 11 bounded contexts con su context mapping y la arquitectura C4 con despliegue en GCP. El reparto por capítulos permitió que cada miembro expusiera con dominio lo que implementó o investigó, adaptando el lenguaje técnico (wallets, snapshots, relayer, EIP-712) a una audiencia mixta de jurado académico y perfiles no técnicos. Concluimos que el equipo comunica oralmente con objetividad ante distintos niveles jerárquicos, quedando como mejora ensayar los tiempos de cada bloque para la sustentación sincrónica del siguiente hito.<br><br>**TP1**<br>En el TP1, el equipo comunicó oralmente el diseño táctico (Capítulo V), el diseño UX y arquitectura de información (Capítulo VI) y la demo de la Landing Page, exponiendo con objetividad y dominio técnico ante perfiles académicos y de negocio.<br><br>**TB2**<br>En el TB2, el equipo comunicó los avances de diseño, configuración, implementación y validación del producto mediante la revisión de prototipos y evidencias del Sprint 1. La explicación de los flujos durante las entrevistas permitió recoger observaciones de los participantes y compartirlas con el equipo para orientar mejoras. Se concluye que la comunicación oral facilitó la comprensión de los avances y la discusión de oportunidades de mejora. <br>**TF1**<br> En el TF, el equipo comunicó oralmente la planificación y los resultados del Sprint 2 mediante la presentación del backlog, las evidencias de desarrollo, pruebas y despliegue, y los insights de colaboración. Las correcciones de mejora continua también fueron sustentadas ante el equipo por cada integrante, adaptando el nivel técnico del discurso a audiencias mixtas. Se concluye que el equipo consolidó su capacidad de comunicación oral con objetividad y claridad a lo largo del ciclo.|
+| Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Ríos Pacheco, Héctor Javier**<br>**TB1**<br>Documenté formalmente los artefactos de Needfinding (User Personas y Empathy Maps).<br>Elaboré el mapeo de escenarios As-is y To-be.<br>Redacté las User Stories con criterios de aceptación y el Product Backlog.<br>**TP1**<br>Documenté las Guías de Estilo (6.1) y la Arquitectura de Información formal (6.2).<br>Elaboré los wireframes de fidelidad media de la Landing Page en versiones Desktop y Mobile (6.3.1).<br>Desarrollé e implementé el código de la Landing Page responsiva con accesibilidad y SEO.<br> **TB2**<br>Documenté la configuración del software y el diagrama de despliegue. Registré los resultados y límites de las pruebas del Sprint 1, las capturas de ejecución local de la landing y la app, y las de Swagger/OpenAPI. Elaboré la ficha de validación VAL-01 y adjunté su evidencia gráfica. <br> **TF1**<br> Redacté la propuesta de extensión hipotética con n8n (4.1.6), detallando su integración con la arquitectura y su aporte al seguimiento de acuerdos de asamblea. Complementé la documentación con las correcciones y evidencias del Sprint 1 (7.2.1.5–7.2.1.7) y los insights de colaboración del equipo durante el Sprint 2 (7.2.2.8). <br><br> **Bueno Perales, Mathias Eduardo**<br>**TB1**<br>Redacté el diseño de entrevistas (guías, criterios de reclutamiento, hipótesis a contrastar).<br>Documenté el registro de las 6 entrevistas con sus fichas individuales.<br>Elaboré el análisis de entrevistas con la tabla de hallazgos y la síntesis.<br>**TP**<br>Elaboré los mock-ups de la Landing Page (6.3.2), documentando las decisiones de diseño visual con coherencia respecto a las guías de estilo definidas en 6.1. Diseñé y documenté los wireframes de la aplicación (6.4.1) con las principales vistas por rol, y los wireflow diagrams (6.4.2) con los flujos de usuario y sus condiciones de navegación, manteniendo trazabilidad con las User Stories del Capítulo III.<br>**TB2**<br>Documenté el Sprint Planning 1 (7.2.1.1) con los objetivos, la capacidad del equipo y las historias comprometidas.Elaboré el Sprint Backlog 1 (7.2.1.2) con la trazabilidad entre las User Stories y las tareas de implementación. Registré la Development Evidence for Sprint Review (7.2.1.3) con los commits, ramas y funcionalidades desarrolladas durante el sprint.Documenté la entrevista de validación con su registro formal, incluyendo el perfil del entrevistado, los hallazgos obtenidos y su relación con las hipótesis Lean UX planteadas en el Capítulo I. <br>**TF1**<br> Redacté el Sprint Planning 2 (7.2.2.1) con los objetivos, la capacidad del equipo y las historias comprometidas. Complementariamente, estructuré el Sprint Backlog 2 (7.2.2.2) estableciendo la trazabilidad entre las User Stories y las tareas de implementación planificadas para el segundo sprint <br><br>**Aliaga Aguirre, Ethan Matias**<br>**TB1**<br>Redacté y organicé la estructura de capítulos y títulos del informe.<br>Incorporé mi perfil y fotografía al Startup Profile (1.1.2).<br>Elaboré los diagramas C4 coherentes con los drivers D-01..D-22 y restricciones C-01..C-07.<br>Redacté la documentación del ADD con sus escenarios de atributos de calidad.<br>Armé la tabla inicial del Student Outcome y apliqué correcciones de control de versiones con conventional commits y GitFlow.<br>Redacté con precisión técnica sin perder claridad.<br>**TP1**<br>Documenté el diseño táctico del Capítulo V con sus capas, componentes y reglas por contexto.<br>Elaboré los diagramas de clases, los endpoints y el modelo de datos de cada bounded context.<br>Organicé la trazabilidad entre historias, decisiones y arquitectura en todo el informe.<br>Apliqué correcciones de forma, estilo y versionado para dejar el documento consistente. <br> **TB2** <br> Documenté los servicios desarrollados y sus respectivas evidencias para la revisión del Sprint 1, organizando la información necesaria para comprender su funcionamiento. Elaboré la documentación de las evidencias de despliegue del software, registrando los aspectos relevantes de su configuración y puesta en funcionamiento. Asimismo, diseñé y documenté las entrevistas de validación , estructurando las preguntas y los criterios de evaluación en función de los objetivos e hipótesis planteados para el proyecto. <br>**TF1**<br> Registré las observaciones de mejora continua y apliqué las correcciones correspondientes en el informe. Para el Sprint 2, elaboré las evidencias de despliegue de servicios (7.2.2.7), detallando los aspectos relevantes de la configuración y puesta en funcionamiento del entorno. <br> **Paredes Santos Fabrizio**<br>**TB1**<br>Comuniqué de manera clara y objetiva los resultados del análisis de la startup, la solución, el proceso Lean UX y el Impact Mapping, facilitando la comprensión y alineación del equipo respecto al enfoque y alcance de la solución.<br>**TB2**<br>Documenté la gestión de configuración del software en el Capítulo 7.1, describiendo el entorno de desarrollo, el control de código fuente, las convenciones de estilo y la configuración de despliegue. Además, realicé correcciones transversales en el informe para mejorar la coherencia, claridad y uniformidad de sus contenidos. <br>**TF1**<br> Realicé correcciones transversales al informe a partir de las observaciones de mejora continua, fortaleciendo la coherencia, claridad y uniformidad de los contenidos. Asimismo, consolidé las evidencias de pruebas del Sprint 2 (7.2.2.4), registrando los escenarios cubiertos y los resultados obtenidos. <br>**Rodríguez Macedo, Sebastián**<br>**TB1**<br>Organicé la información obtenida durante la investigación en documentos y modelos claros y estructurados, facilitando la comprensión de las necesidades de los usuarios, las responsabilidades de cada contexto y las relaciones existentes dentro de la arquitectura del sistema.<br>**TP1**<br>Contribuí a la revisión de la documentación del diseño de la aplicación, verificando la coherencia entre las pantallas, los flujos de navegación y los requisitos del proyecto. Organicé las observaciones y apoyé los ajustes de redacción y presentación para comunicar con claridad el funcionamiento de la solución en esta entrega.<br>**TB2**<br>Documenté los tres flujos del prototipo interactivo con sus recorridos y capturas de evidencia. Registré la entrevista de validación VAL-03 con el perfil del participante, consentimiento, observaciones y hallazgos. Apliqué correcciones de errores y ajustes de formato para mejorar la claridad y coherencia del informe en esta entrega. <br>**TF1**<br> Consolidé el Sprint Planning 2 (7.2.2.1) y la evidencia de desarrollo del Sprint 2 (7.2.2.3), registrando los commits, ramas y funcionalidades implementadas. Complementé el informe con la documentación de servicios del Sprint 2 (7.2.2.6) y aplicó correcciones finales para mejorar la claridad, trazabilidad y coherencia del documento en su versión final. | **TB1**<br>Por escrito, el equipo produjo en el TB1 un informe coherente de punta a punta (Capítulos I–IV) con trazabilidad verificable: la problemática con 5W+2H alimenta las hipótesis Lean UX H1–H4, estas alimentan las épicas e historias de usuario, y estas a su vez los drivers D-01..D-22, las decisiones de diseño y las vistas C4. Cada capítulo combina narrativa accesible con artefactos técnicos rigurosos (tablas de escenarios QA, R1–R16 del context mapping, diagramas mermaid + capturas de Miro/Structurizr), y los commits con conventional commits bajo GitFlow evidencian la autoría de cada aporte. Concluimos que el equipo comunica por escrito con objetividad y rigor ante audiencias de distintas especialidades, quedando como mejora uniformar el tono entre capítulos y completar las evidencias de entrevistas reales antes del siguiente hito.<br><br>**TP1**<br>En el TP1, el equipo documentó formalmente el diseño táctico, la arquitectura de información, los wireframes/mock-ups y la implementación de la Landing Page, manteniendo trazabilidad rigurosa y claridad técnica en todo el informe.<br><br>**TB2**<br>En el TB2, el informe articuló los artefactos de experiencia de usuario, la configuración de gestión del software, la planificación y evidencias del Sprint 1, la documentación de servicios y las entrevistas de validación. La relación entre historias de usuario, tareas y evidencias aporta trazabilidad al avance y permite distinguir los resultados verificados de las actividades aún pendientes. Se concluye que la documentación comunica con claridad el estado del proyecto y sus límites, aunque debe completarse la evidencia de despliegue y colaboración del sprint. <br>**TF1**<br> En el TF, el informe integró la documentación del Sprint 2 en su totalidad: planificación, backlog, evidencias de desarrollo, pruebas, despliegue de servicios e insights de colaboración. Las correcciones transversales aplicadas por cada integrante fortalecieron la trazabilidad, coherencia y uniformidad del documento en su versión final. Se concluye que el equipo comunica por escrito con rigor técnico y claridad ante audiencias de distintas especialidades, cerrando el ciclo con un informe consistente y bien fundamentado.|
 
 <br>
 
@@ -955,7 +994,7 @@ El Product Backlog prioriza valor de negocio y aprendizaje del producto. Por esa
 | 18 | US-28 | Auditar resultados y evidencia | Permitir comprobar conteos, cuórum, firmas y referencias blockchain. | 5 |
 | 19 | US-02 | Explorar funcionamiento, confianza y privacidad | Explicar el flujo completo, la protección de datos y el valor para cada segmento. | 3 |
 | 20 | US-04 | Registrar una cuenta | Crear la identidad técnica desde una persona y un correo disponibles. | 3 |
-| 21 | US-05 | Verificar el correo mediante   | Confirmar la posesión del canal mediante desafíos temporales de un solo uso. | 5 |
+| 21 | US-05 | Verificar el correo mediante OTP | Confirmar la posesión del canal mediante desafíos temporales de un solo uso. | 5 |
 | 22 | US-06 | Iniciar y cerrar sesión | Gestionar una única sesión abierta y respetar el estado de acceso. | 5 |
 | 23 | US-09 | Mantener datos y administradores de la comunidad | Actualizar la configuración y las personas encargadas de administrar la comunidad. | 5 |
 | 24 | US-13 | Asignar unidad y rol comunitario | Representar la unidad y la función de cada miembro sin mezclar tipos de rol. | 3 |
@@ -970,8 +1009,13 @@ El Product Backlog prioriza valor de negocio y aprendizaje del producto. Por esa
 
 
 
-- **URL pública:** `[Pendiente de incorporar el enlace público del Product Backlog]`
-- **Captura:** `[Pendiente de incorporar la captura del Product Backlog publicado]`
+**Versión pública:** https://github.com/Morocoders-Arq-9056/votochain-project-document/blob/develop/README.md?plain=1#L944-L981.
+
+Las capturas del tablero de Trello muestran cómo se distribuyeron las historias entre el Sprint Backlog 1 (7.2.1.2) y el Sprint Backlog 2 (7.2.2.2).
+
+![Tablero de Trello de VotoChain con las listas de los sprints 1 y 2](assets/evidencia_sprint_backlog_2.png)
+
+**Figura 3.4-1.** Vista del tablero de Trello con historias de VotoChain organizadas por sprint.
 
 # **Capítulo IV: Strategic-Level Software Design.**
 
@@ -1230,6 +1274,56 @@ Al finalizar el QAW se priorizan 6 escenarios refinados. Ordenados por riesgo pa
 | **Questions:** | ¿Frescura del roster: live por autorización o rollo periódico (O6)? ¿Catálogo de plantillas y reintentos de notificación (O9)? |
 | **Issues:** | Versionar `RetentionPolicy` y snapshots; mantener `PersonId`/`SignedContentRef` como único Shared Kernel y no promover snapshots a kernel. |
 
+### **4.1.6. Extensión hipotética: seguimiento de acuerdos con n8n.**
+
+Esta propuesta amplía el alcance de VotoChain después del escrutinio. El cierre, el conteo y la consulta de resultados ya pertenecen al dominio de votación, y el diseño de experiencia contempla la generación de actas (6.2). La extensión no reemplaza el acta: permite dar seguimiento a **la ejecución de un acuerdo ya aprobado**, registrando acciones, responsables, plazos y evidencia de cumplimiento. No forma parte del alcance implementado ni constituye un requisito del MVP.
+
+#### **Design Purpose & Attribute-Driven Design Inputs**
+
+| Entrada ADD | Aplicación a la extensión |
+|---|---|
+| Propósito (4.1.1) | Que la directiva pueda saber qué queda por ejecutar y que los propietarios autorizados consulten el avance desde el acuerdo original, sin depender de mensajes dispersos. |
+| Funcionalidad primaria (4.1.2.1) | La directiva crea y asigna tareas después de un escrutinio que ya registra la aprobación. La persona responsable actualiza el avance y adjunta evidencia en VotoChain. La directiva valida el cumplimiento; los propietarios autorizados consultan un resumen. |
+| Atributos de calidad (4.1.2.2) | Integridad del resultado de votación, disponibilidad de la gestión manual, trazabilidad de avisos y minimización de datos. |
+| Restricciones (4.1.2.3) | Mantener el monolito modular y la separación de responsabilidades. No exponer n8n al frontend ni dar a la automatización acceso a votos individuales, credenciales de usuarios, biometría, claves de firma o archivos adjuntos. |
+
+#### **Architectural Drivers Backlog & Design Decisions**
+
+| Driver propuesto | Prioridad | Decisión arquitectónica |
+|---|---|---|
+| EXT-01 · Integridad del escrutinio | Alta | El módulo de seguimiento consulta el resultado definitivo por referencia. Solo permite crear un seguimiento sobre una propuesta aprobada; no modifica votos, cuórum, resultados ni actas. |
+| EXT-02 · Disponibilidad ante fallos de automatización | Alta | NestJS conserva las tareas en PostgreSQL antes de avisar a n8n. El frontend lee y modifica tareas únicamente a través del backend. Si n8n se cae, se retrasan los avisos, pero las tareas siguen disponibles. |
+| EXT-03 · Trazabilidad sin avisos duplicados | Alta | El backend controla las transiciones, registra las solicitudes de notificación y aplica deduplicación. n8n coordina el momento del aviso, pero no decide permisos ni cambia el estado de una tarea. |
+| EXT-04 · Sustitución del automatizador | Media | n8n se integra detrás de un puerto de automatización asíncrona. El módulo no depende de su SDK ni de sus tablas internas, en línea con 4.1.4. |
+
+Se propone desplegar **n8n como un servicio interno independiente**, en la misma red privada que la API. Se descarta exponer un tablero externo obligatorio a los usuarios porque duplicaría la gestión de acceso y sacaría el seguimiento de VotoChain. También se descarta llamar a n8n de forma bloqueante al cerrar la votación o guardar una tarea, porque una falla de automatización no debe impedir una operación del dominio.
+
+#### **Process Design & Hypothetical Configuration**
+
+| Etapa | Procesamiento propuesto |
+|---|---|
+| Registro y asignación | El panel muestra **Crear seguimiento** a la directiva autorizada si el escrutinio quedó finalizado con resultado aprobado. El backend valida la comunidad y el responsable, y guarda la tarea y su evento `AgreementTaskAssigned.v1` en la misma transacción (patrón **Transactional Outbox**). La tarea transita por `PENDING` → `IN_PROGRESS` → `IN_REVIEW` → `COMPLETED`; solo la directiva valida el último paso. Los adjuntos quedan bajo control de la API. |
+| Aviso inicial | Un proceso del backend entrega el evento al webhook privado de n8n. El mensaje contiene el identificador del evento, el identificador opaco de la tarea y su versión. n8n solicita a la API que registre el aviso. La API comprueba que la asignación siga vigente y resuelve los destinatarios permitidos sin compartir sus datos de contacto con n8n. El flujo confirma el evento únicamente después de que la API acepte el aviso para procesamiento. |
+| Recordatorios | Un segundo flujo de n8n consulta cada hora las tareas con avisos exigibles mediante una API interna paginada. Se propone avisar una vez al entrar en las 24 horas anteriores al vencimiento y una vez al superar el plazo, si la tarea sigue pendiente o en curso. El backend guarda fechas en UTC, presenta plazos en `America/Lima` y vuelve a validar estado y versión antes de registrar el aviso. |
+| Reintentos y recuperación | El emisor de la outbox conserva el evento hasta recibir confirmación. Ante fallas transitorias, reintenta con espera creciente y registra los fallos persistentes para reproceso operativo. La API registra la solicitud de aviso con una clave única por `taskId + versión + tipoDeAviso`, en la misma transacción que la incorpora a su cola. Una respuesta perdida o una ejecución simultánea no crea una segunda solicitud. |
+
+| Configuración hipotética | Valor o criterio inicial |
+|---|---|
+| Red y acceso | Tráfico interno cifrado entre NestJS y n8n. Editor de n8n restringido a operación; sin acceso desde el navegador del usuario. Credenciales separadas para el webhook y para la API interna, con permisos limitados a consultar recordatorios y solicitar avisos. |
+| Persistencia y ejecución | PostgreSQL con una base y usuario exclusivos de n8n, sin acceso a tablas de VotoChain. Una instancia en modo `EXECUTIONS_MODE=regular` para el piloto, con workflows versionados sin secretos y separados entre pruebas y producción. |
+| Zona horaria y secretos | `GENERIC_TIMEZONE=America/Lima` y zona horaria del workflow alineada. `N8N_ENCRYPTION_KEY` persistente por entorno, almacenada y respaldada fuera del repositorio junto con los secretos de integración. |
+| Retención y observabilidad | No conservar payloads de ejecuciones exitosas ni fallidas en n8n (`EXECUTIONS_DATA_SAVE_ON_SUCCESS=none`, `EXECUTIONS_DATA_SAVE_ON_ERROR=none`); desactivar también la persistencia del progreso y de ejecuciones manuales. Registrar en VotoChain identificadores de correlación, estados de entrega y errores operativos sin datos personales. |
+
+Referencias técnicas: Webhook de n8n — https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/; ejecución programada — https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/; configuración de ejecuciones — https://docs.n8n.io/hosting/configuration/environment-variables/executions/; cifrado de credenciales — https://docs.n8n.io/hosting/configuration/configuration-examples/encryption-key/.
+
+#### **Quality Attribute Scenario Refinements**
+
+| Escenario | Respuesta esperada | Medida propuesta para el piloto |
+|---|---|---|
+| n8n no está disponible cuando la directiva asigna una tarea. | La API confirma el guardado y conserva el evento para reintento; el panel permite consultar y actualizar la tarea. | 0 tareas ni eventos perdidos en una prueba de caída y recuperación; 0 cambios en el escrutinio. |
+| Se repite un evento o se ejecutan dos consultas programadas simultáneamente. | El backend reconoce la clave del aviso y devuelve el registro existente. | 1 solicitud de aviso por tarea, versión y tipo de aviso, incluso tras repetir la entrega. |
+| Cambia el plazo, se completa la tarea o se solicita un recurso fuera del alcance de n8n. | La API invalida el aviso obsoleto y rechaza accesos no autorizados. | 0 avisos obsoletos registrados después de la actualización y 0 accesos a votos individuales, biometría, adjuntos o claves. |
+
 ## **4.2. Strategic-Level Domain-Driven Design.**
 
 El objetivo del DDD estratégico es descomponer el dominio de gobernanza comunitaria verificable en subconjuntos con límites naturales (Bounded Contexts), explicitar qué cruza cada límite y qué nunca lo cruza. Al inicio no se presupone ningún número de contextos: los contextos de la Tabla siguiente son el *resultado* de aplicar `look-for-pivotal-events` + `start-with-value` sobre el Big Picture de EventStorming (4.2.1-4.2.2), donde se protegen intención verificable y hecho auditable de la complejidad de identidad, criptografía, delivery y cumplimiento.
@@ -1385,7 +1479,7 @@ Fig. 4.2.2 – Candidate Context Discovery trazado sobre el Big Picture (Miro). 
 **10. Verification (OTP)**
 
 <p align="center">
-  <img src="./assets/ -candidate-discovery.png" alt="  Candidate Context Discovery" width="700"/>
+  <img src="./assets/otp-candidate-discovery.png" alt="Verification (OTP) Candidate Context Discovery" width="700"/>
 </p>
 
 - **Límite:** Agregado `VerificationChallenge` por (persona, propósito); prueba posesión de canal, excluye identidad física y autorización de voto.
@@ -2497,7 +2591,7 @@ Este capítulo distingue deliberadamente entre lo **implementado** y lo **proyec
 
 Las directrices de estilo conforman la especificación inicial del **VotoChain Design System (VDS)**. Su propósito es centralizar tokens, tipografías, iconografía, componentes, patrones de interacción y criterios editoriales para la Landing Page y la aplicación web responsive prevista en Next.js. Los tokens se mantendrán independientes de una librería concreta; si durante la implementación se adoptan Tailwind CSS, Radix UI u otras herramientas, estas deberán mapearse al VDS y no convertirse por sí mismas en la fuente de verdad.
 
-La meta de accesibilidad es **[WCAG 2.2 nivel AA](https://www.w3.org/TR/WCAG22/)**. “Accesible” no se utilizará como una garantía previa: el cumplimiento se verificará con revisión de contraste, navegación por teclado, lectores de pantalla, zoom al 200 %, reflow a 320 CSS px y pruebas con usuarios. Los assets definitivos —logotipo, íconos, archivos de fuentes y componentes— deberán versionarse junto con el frontend cuando este sea creado.
+La meta de accesibilidad es **WCAG 2.2 nivel AA — https://www.w3.org/TR/WCAG22/**. “Accesible” no se utilizará como una garantía previa: el cumplimiento se verificará con revisión de contraste, navegación por teclado, lectores de pantalla, zoom al 200 %, reflow a 320 CSS px y pruebas con usuarios. Los assets definitivos —logotipo, íconos, archivos de fuentes y componentes— deberán versionarse junto con el frontend cuando este sea creado.
 
 ---
 
@@ -2852,7 +2946,7 @@ La estrategia SEO se aplica únicamente al contenido público. El portal autenti
 | `twitter:card` | `summary_large_image` | `summary_large_image` | `summary_large_image` | `summary_large_image` |
 | `canonical URL` | `{baseUrl}/` | `{baseUrl}/seguridad` | `{baseUrl}/precios` | `{baseUrl}/demo` |
 
-*`meta keywords` se conserva por completitud de la rúbrica y compatibilidad con otros consumidores; [Google indica que no lo utiliza para indexación ni ranking](https://developers.google.com/search/docs/crawling-indexing/special-tags). Cada página deberá incluir además `charset="utf-8"`, `viewport`, `lang="es-PE"`, `og:type="website"`, `og:url`, `og:locale="es_PE"`, `og:image:alt` y datos estructurados JSON-LD verificables. No se publicarán testimonios, precios, certificaciones ni afirmaciones legales que no cuenten con evidencia vigente.
+*`meta keywords` se conserva por completitud de la rúbrica y compatibilidad con otros consumidores; Google indica que no lo utiliza para indexación ni ranking — https://developers.google.com/search/docs/crawling-indexing/special-tags. Cada página deberá incluir además `charset="utf-8"`, `viewport`, `lang="es-PE"`, `og:type="website"`, `og:url`, `og:locale="es_PE"`, `og:image:alt` y datos estructurados JSON-LD verificables. No se publicarán testimonios, precios, certificaciones ni afirmaciones legales que no cuenten con evidencia vigente.
 
 #### **2. SEO Tags y Directivas para Web Applications (Portal Autenticado y Auditoría)**
 
@@ -2872,7 +2966,7 @@ La estrategia SEO se aplica únicamente al contenido público. El portal autenti
 
 #### **3. Delimitación de ASO (App Store Optimization)**
 
-**No aplica al alcance de VotoChain.** La arquitectura tecnológica aprobada en el Capítulo IV y ratificada en el presente capítulo define de forma estricta que la solución se compone exclusivamente de una **Landing Page estática** y una **única Aplicación Web desarrollada en Next.js** (optimizada mediante diseño web adaptativo para computadoras de escritorio, tabletas y smartphones). 
+**No aplica al alcance de VotoChain.** La arquitectura tecnológica aprobada en el Capítulo IV y ratificada en el presente capítulo define que la solución se compone exclusivamente de una **Landing Page estática** y una **única aplicación web desarrollada en Next.js**, con diseño adaptable a computadoras, tabletas y smartphones.
 
 Al no existir en el alcance ninguna aplicación móvil nativa (Android o iOS) ni publicación en tiendas digitales como Google Play Store o Apple App Store, las técnicas de optimización de tiendas de aplicaciones (ASO), tales como fichas de producto, categorías de tienda, keywords de tienda y clasificaciones de edad de app store no forman parte de los entregables del sistema. Todo el posicionamiento y descubrimiento digital de VotoChain se gestiona de manera centralizada a través de las directivas SEO y Meta Tags detalladas en las subsecciones 1 y 2.
 
@@ -3254,7 +3348,7 @@ Formulario de captación con campos de validación, consentimiento según la Ley
 
 ### **6.4.1. Applications Wireframes.**
 
-Los wireframes de la aplicación representan la estructura y disposición de los elementos de interfaz en fidelidad media, sin color ni estilo visual definitivo. Su propósito es validar la jerarquía de información, la navegación y la lógica de cada pantalla antes de aplicar el sistema de diseño. 
+Los wireframes de la aplicación representan la estructura y disposición de los elementos de interfaz en fidelidad media, sin color ni estilo visual definitivo. Su propósito es validar la jerarquía de información, la navegación y la lógica de cada pantalla antes de aplicar el sistema de diseño.
 
 
 #### **Vistas principales por rol**
@@ -3340,7 +3434,7 @@ Esquemas del flujo de captura del documento de identidad: pantalla de instrucci�
 Esquemas del flujo de liveness facial: pantalla de instrucción de posicionamiento, pantalla de captura activa con indicador de progreso y pantalla de resultado con estado de prueba superada o fallida.
 
 <p align="center">
-  <img src="./assets//wireframes_prueba_vida.png" alt="Prueba de vida - PruebaDeVidaWireframes.png" width="320"/>
+  <img src="./assets/wireframes_prueba_vida.png" alt="Wireframe de prueba de vida" width="320"/>
 </p>
 
 ##### **Referencia biométrica**
@@ -3686,9 +3780,7 @@ Los wireflow diagrams combinan las pantallas de la aplicación con las transicio
 
 Cubre el flujo completo de creación de cuenta de un nuevo usuario: ingreso de datos personales, verificación de correo electrónico mediante   y activación de la cuenta. El usuario parte de la pantalla de bienvenida y concluye en el dashboard principal tras confirmar su identidad inicial.
 
-<a href="./assets/application_wireflows/wireflows_1.png">
   <img src="./assets/application_wireflows/wireflows_1.png" width="1200">
-</a>
 
 ---
 
@@ -3696,9 +3788,7 @@ Cubre el flujo completo de creación de cuenta de un nuevo usuario: ingreso de d
 
 Documenta las rutas de autenticación: inicio de sesión con credenciales, validación del segundo factor mediante   y el flujo alternativo de recuperación de contraseña. Incluye los estados de error por credenciales incorrectas y por   vencido.
 
-<a href="./assets/application_wireflows/wireflows_2.png">
   <img src="./assets/application_wireflows/wireflows_2.png" width="1200">
-</a>
 
 ---
 
@@ -3706,9 +3796,7 @@ Documenta las rutas de autenticación: inicio de sesión con credenciales, valid
 
 Muestra las pantallas de configuración personal: edición de datos de perfil, cambio de contraseña, gestión de dispositivos de confianza y cierre de sesión. Cada acción sensible requiere confirmación mediante   antes de aplicarse.
 
-<a href="./assets/application_wireflows/wireflows_3.png">
   <img src="./assets/application_wireflows/wireflows_3.png" width="1200">
-</a>
 
 ---
 
@@ -3718,9 +3806,7 @@ Muestra las pantallas de configuración personal: edición de datos de perfil, c
 - User Persona: Administrador del sistema (Segmento 1)
 Desde el panel de administración el administrador accede a la lista de usuarios → selecciona un usuario para ver su detalle. Al pulsar "Asignar rol" → se muestra el selector de roles; al confirmar → se muestra pantalla de confirmación y, al aceptar, el rol queda actualizado. Al pulsar "Suspender cuenta" → se solicita el motivo; al confirmar → el usuario queda suspendido y se le notifica. Al pulsar "Rehabilitar" sobre una cuenta suspendida → se muestra confirmación y, al aceptar, el acceso queda restaurado.
 
-<a href="./assets/application_wireflows/wireflows_4.png">
   <img src="./assets/application_wireflows/wireflows_4.png" width="1200">
-</a>
 
 ---
 
@@ -3730,9 +3816,7 @@ Desde el panel de administración el administrador accede a la lista de usuarios
 - User Persona: Propietario votante (Segmento 2) — Journey J1
 El usuario accede al flujo de verificación → se muestra la pantalla de consentimiento biométrico. Al aceptar → se solicita la captura del DNI; al fotografiarlo → el OCR extrae los datos y muestra la vista de confirmación. Si el documento es ilegible o está vencido → se muestra el error con indicaciones para corregirlo. Al confirmar los datos extraídos → se inicia la prueba de vida facial; al completarla con resultado MATCH → se registra la referencia biométrica y se muestra la confirmación de enrolamiento exitoso.
 
-<a href="./assets/application_wireflows/wireflows_5.png">
   <img src="./assets/application_wireflows/wireflows_5.png" width="1200">
-</a>
 
 ---
 
@@ -3742,9 +3826,7 @@ El usuario accede al flujo de verificación → se muestra la pantalla de consen
 - User Persona: Propietario votante (Segmento 2)
 El usuario accede a "Mi verificación" → se muestra el estado actual de su referencia biométrica. Si la ventana de frescura ha vencido → se muestra el aviso de sesión biométrica expirada con opción de renovar. Al pulsar "Iniciar prueba de vida" → se activa la cámara y se ejecuta el liveness check. Si la prueba falla → se muestra el error con opción de reintentar. Al completarla exitosamente → se actualiza el estado a verificado y se habilita la continuación hacia la autorización de voto.
 
-<a href="./assets/application_wireflows/wireflows_6.png">
   <img src="./assets/application_wireflows/wireflows_6.png" width="1200">
-</a>
 
 ---
 
@@ -3754,9 +3836,7 @@ El usuario accede a "Mi verificación" → se muestra el estado actual de su ref
 - User Persona: Administrador de comunidad (Segmento 1) — Journey J2
 El administrador pulsa "Nueva comunidad" → se muestra el formulario de datos del edificio o cooperativa. Al completarlo y confirmar → se navega a la configuración de política de quórum. Al guardar la política → se muestra la pantalla de designación de co-administradores. Al confirmar → la comunidad queda activa. Desde el panel de la comunidad el administrador pulsa "Nueva propuesta" → ingresa título, descripción y opciones de voto. Al pulsar "Abrir votación" → se muestra la confirmación con las reglas congeladas y, al aceptar, la propuesta queda abierta y visible para los miembros habilitados.
 
-<a href="./assets/application_wireflows/wireflows_7.png">
   <img src="./assets/application_wireflows/wireflows_7.png" width="1200">
-</a>
 
 ---
 
@@ -3766,9 +3846,7 @@ El administrador pulsa "Nueva comunidad" → se muestra el formulario de datos d
 - User Persona: Administrador de comunidad (Segmento 1)
 Desde la ficha de comunidad el administrador accede a "Gestionar estado" → se muestran las transiciones disponibles según el estado actual. Al pulsar "Suspender" → se solicita el motivo; al confirmar → la comunidad pasa a suspendida y los miembros son notificados. Al pulsar "Reactivar" sobre una comunidad suspendida → se muestra confirmación y, al aceptar, vuelve a activa. Al pulsar "Archivar" → se solicita doble confirmación; al completarla → la comunidad queda archivada y solo disponible en modo consulta.
 
-<a href="./assets/application_wireflows/wireflows_8.png">
   <img src="./assets/application_wireflows/wireflows_8.png" width="1200">
-</a>
 
 ---
 
@@ -3778,9 +3856,7 @@ Desde la ficha de comunidad el administrador accede a "Gestionar estado" → se 
 - User Persona: Administrador de comunidad (Segmento 1)
 Desde la ficha de comunidad el administrador accede a "Política de votación" → se muestra la versión vigente con sus parámetros. Al pulsar "Editar" → se habilita el formulario; si hay parámetros inválidos → se resaltan con indicaciones de corrección. Al guardar → la nueva versión queda registrada y se aplica solo a futuras votaciones; las propuestas abiertas conservan la versión congelada. Al acceder a "Administradores" → se muestra la lista actual; al pulsar "Agregar" o "Retirar" → se confirma la acción y el cambio queda trazado.
 
-<a href="./assets/application_wireflows/wireflows_9.png">
   <img src="./assets/application_wireflows/wireflows_9.png" width="1200">
-</a>
 
 ---
 
@@ -3790,9 +3866,7 @@ Desde la ficha de comunidad el administrador accede a "Política de votación" �
 - User Persona: Administrador de comunidad (Segmento 1)
 Desde el panel de padrón el administrador visualiza las solicitudes pendientes → selecciona una para revisar los datos del solicitante. Al pulsar "Aprobar" → se solicita asignar unidad inmobiliaria y rol de voto; al confirmar → la membresía queda activa y el miembro es notificado. Al pulsar "Rechazar" → se solicita el motivo; al confirmar → el solicitante recibe la notificación de rechazo. Los miembros activos aparecen en el padrón y son considerados para el cálculo de quórum.
 
-<a href="./assets/application_wireflows/wireflows_10.png">
   <img src="./assets/application_wireflows/wireflows_10.png" width="1200">
-</a>
 
 ---
 
@@ -3802,9 +3876,7 @@ Desde el panel de padrón el administrador visualiza las solicitudes pendientes 
 - User Persona: Administrador de comunidad (Segmento 1)
 Desde el detalle de un miembro el administrador accede a "Gestionar membresía" → se muestran las acciones disponibles. Al pulsar "Marcar como moroso" → se solicita el motivo; al confirmar → el miembro pierde el derecho a voto y es notificado. Al pulsar "Levantar mora" → se muestra confirmación y, al aceptar, el derecho queda restaurado. Al pulsar "Suspender" → se solicita motivo y duración; al confirmar → la membresía queda suspendida. Al pulsar "Terminar membresía" → se solicita doble confirmación; al completarla → la relación queda terminada de forma definitiva.
 
-<a href="./assets/application_wireflows/wireflows_11.png">
   <img src="./assets/application_wireflows/wireflows_11.png" width="1200">
-</a>
 
 ---
 
@@ -3814,9 +3886,7 @@ Desde el detalle de un miembro el administrador accede a "Gestionar membresía" 
 - User Persona: Propietario votante (Segmento 2)
 El miembro accede al dashboard → se muestra el listado de sus comunidades con el estado de cada membresía. Al seleccionar una comunidad → se muestran las propuestas agrupadas por estado (abiertas, cerradas). Al pulsar una propuesta abierta → se muestra el detalle con las opciones de voto y el estado de su autorización. Al pulsar una propuesta cerrada → se muestra el resultado y la evidencia on-chain. Desde este panel el miembro puede también acceder a su verificación biométrica, privacidad o configuración de cuenta.
 
-<a href="./assets/application_wireflows/wireflows_12.png">
   <img src="./assets/application_wireflows/wireflows_12.png" width="1200">
-</a>
 
 ---
 
@@ -3826,9 +3896,7 @@ El miembro accede al dashboard → se muestra el listado de sus comunidades con 
 - User Persona: Propietario votante (Segmento 2) — Journey J3
 El miembro accede a una propuesta abierta → se verifica su elegibilidad y estado biométrico. Al obtener la autorización → se muestra la pantalla de selección de opción de voto. Al seleccionar una opción y pulsar "Confirmar" → se muestra la pantalla de revisión con la firma a aplicar. Al aceptar → el voto queda firmado y se envía al relay. Se muestra la pantalla de seguimiento con el estado del envío. Al recibir la confirmación on-chain → se muestra la constancia digital con el código único del voto confirmado.
 
-<a href="./assets/application_wireflows/wireflows_13.png">
   <img src="./assets/application_wireflows/wireflows_13.png" width="1200">
-</a>
 
 ---
 
@@ -3838,9 +3906,7 @@ El miembro accede a una propuesta abierta → se verifica su elegibilidad y esta
 - User Persona: Propietario votante (Segmento 2) — Journey J4
 El miembro intenta acceder a una propuesta abierta → si su membresía está en mora o suspendida, se muestra el mensaje de restricción con el motivo y el contacto del administrador. Si la propuesta ya cerró → se muestra el aviso de votación cerrada con acceso al resultado. Si la autorización está vencida → se muestra el error con opción de solicitar una nueva. Si el voto ya fue emitido → se muestra el aviso de voto duplicado y se redirige a la constancia existente.
 
-<a href="./assets/application_wireflows/wireflows_14.png">
   <img src="./assets/application_wireflows/wireflows_14.png" width="1200">
-</a>
 
 ---
 
@@ -3852,9 +3918,7 @@ Tras firmar el voto → se muestra la pantalla de seguimiento con estado "en col
 
 
 
-<a href="./assets/application_wireflows/wireflows_15.png">
   <img src="./assets/application_wireflows/wireflows_15.png" width="1200">
-</a>
 
 ---
 
@@ -3864,9 +3928,7 @@ Tras firmar el voto → se muestra la pantalla de seguimiento con estado "en col
 - User Persona: Administrador de comunidad (Segmento 1) y Propietario votante (Segmento 2)
 El administrador accede a la propuesta abierta y pulsa "Cerrar votación" → se muestra la confirmación con el estado actual de participación. Al confirmar → se ejecuta el escrutinio contando solo los votos con estado VoteConfirmedOnChain. Se muestra la pantalla de resultados con los conteos por opción, la participación total y la evaluación del quórum contra el snapshot congelado. Los miembros acceden al resultado desde el detalle de la propuesta → visualizan los mismos datos más el hash de transacción para verificación independiente con ecrecover().
 
-<a href="./assets/application_wireflows/wireflows_16.png">
   <img src="./assets/application_wireflows/wireflows_16.png" width="1200">
-</a>
 
 ---
 
@@ -3876,9 +3938,7 @@ El administrador accede a la propuesta abierta y pulsa "Cerrar votación" → se
 - User Persona: Administrador del sistema (Segmento 1)
 El administrador accede al historial de notificaciones → se muestra la lista con filtros por estado (entregada, fallida, duplicada, bloqueada). Al seleccionar un registro → se muestra el detalle con el destinatario, canal, fecha y resultado del envío. Al pulsar "Reintentar" sobre un envío fallido → se confirma la acción y se encola el reenvío. Si el destinatario no tiene consentimiento de contacto activo → la acción de reintento queda bloqueada y se muestra el motivo. Las notificaciones ya entregadas no permiten reenvío para evitar duplicados.
 
-<a href="./assets/application_wireflows/wireflows_17.png">
   <img src="./assets/application_wireflows/wireflows_17.png" width="1200">
-</a>
 
 ---
 
@@ -3888,9 +3948,7 @@ El administrador accede al historial de notificaciones → se muestra la lista c
 - User Persona: Propietario votante (Segmento 2)
 Al registrarse el usuario → se muestra el aviso de privacidad con las finalidades desglosadas (verificación de identidad, comunicaciones, auditoría). El usuario acepta o rechaza cada finalidad opcional de forma independiente → al confirmar, los consentimientos quedan registrados. Desde el perfil el usuario accede a "Privacidad" → se muestra el estado actual de cada consentimiento. Al modificar uno → se muestra la pantalla de confirmación indicando cómo afecta a las funciones que dependen de ese permiso. Al confirmar → el cambio queda registrado con fecha y hora.
 
-<a href="./assets/application_wireflows/wireflows_18.png">
   <img src="./assets/application_wireflows/wireflows_18.png" width="1200">
-</a>
 
 ---
 
@@ -3900,9 +3958,7 @@ Al registrarse el usuario → se muestra el aviso de privacidad con las finalida
 - User Persona: Propietario votante (Segmento 2) — Journey J5
 Desde "Privacidad" el usuario pulsa "Solicitar borrado de datos" → se muestra la pantalla explicando el alcance (datos de perfil, biométricos, constancias) y la conservación de registros de auditoría inmutables. Al pulsar "Continuar" → se solicita confirmación con contraseña. Al confirmar → la solicitud queda registrada y se muestra el estado inicial "en revisión". Desde el historial de solicitudes el usuario puede consultar el avance en cada etapa hasta recibir la notificación de resolución. Si ya existe una solicitud abierta → se bloquea la creación de una nueva y se redirige al seguimiento existente.
 
-<a href="./assets/application_wireflows/wireflows_19.png">
   <img src="./assets/application_wireflows/wireflows_19.png" width="1200">
-</a>
 
 ---
 
@@ -3912,14 +3968,28 @@ Desde "Privacidad" el usuario pulsa "Solicitar borrado de datos" → se muestra 
 - User Persona: Administrador de cumplimiento (Segmento 1)
 El administrador accede al panel de cumplimiento → se muestra el listado de solicitudes de borrado pendientes con su antigüedad. Al seleccionar una → se muestra el detalle con los datos afectados y los responsables de cada contexto. Al coordinar la atención con cada responsable → el estado avanza por etapas hasta "completada". Desde "Políticas de retención" el administrador visualiza las categorías de datos con su duración configurada → al editar una política, la nueva versión queda registrada con historial de cambios. Desde "Auditoría" puede exportar los registros de actividad y consultar el verificador público de constancias.
 
-<a href="./assets/application_wireflows/wireflows_20.png">
   <img src="./assets/application_wireflows/wireflows_20.png" width="1200">
-</a>
 
 
 ### **6.4.3. Applications Mock-ups.**
 
-Las siguientes vistas corresponden a los principales flujos de la aplicación, agrupados según la funcionalidad representada por el nombre de cada mock-up.
+Los mock-ups representan la aplicación web por rol y tarea. La arquitectura de información y los recorridos se definen en 6.2 y 6.4.4. Los componentes y estados visuales se describen en 6.1. Las decisiones siguientes explican el diseño; las imágenes por sí solas no acreditan conformidad de accesibilidad ni que cada interacción esté implementada.
+
+| Vistas | Arquitectura de información y tarea | Principios, inclusión y Design System |
+|---|---|---|
+| Registro e inicio de sesión | Separar creación de cuenta y acceso; agrupar credenciales y ayudas cerca de la acción principal. | Etiquetas visibles, mensajes próximos al campo y botón primario consistente. No comunicar error solo por color. |
+| Solicitar código, ingresar código y verificar correo | Separar solicitud, entrega y confirmación del OTP; distinguir correo verificado de elegibilidad. | Entradas, mensajes de estado y acciones secundarias comunes. La evaluación identificó mejoras en vigencia, intentos, reenvío y explicación del siguiente paso. |
+| Cuenta y seguridad | Reunir el estado de verificación y las acciones de seguridad de la cuenta en un único destino. | Jerarquía por secciones, estado textual y separación de acciones sensibles. |
+| Subir documento y resultado documental | Guiar de la carga al resultado sin confundir un envío con su aprobación. | Reutilizar alertas y tarjetas de estado; explicar requisitos y errores antes de solicitar una nueva carga. |
+| Prueba de vida, referencia biométrica y Mi verificación | Ubicar la cámara y la referencia dentro del recorrido de identidad; reservar una vista para el estado global. | Instrucciones breves y estados comprensibles. Comprobar permisos de cámara, accesibilidad de indicaciones y alternativas antes de aprobar el flujo. |
+| Registrar comunidad, ficha y administradores | Ordenar registro, política, nombramiento y activación alrededor de la ficha de comunidad. | Usar formularios, tarjetas de estado y confirmaciones; hacer visibles los requisitos antes de una transición. |
+| Usuarios, padrón, membresías y detalle de miembro | Diferenciar acceso global, pertenencia comunitaria y padrón habilitado; pasar del listado al detalle sin perder contexto. | Reutilizar filtros, tablas y etiquetas de estado; no depender solo del color y limitar la exposición de datos de identidad. |
+| Mis permisos y solicitar unirse | Distinguir permisos existentes de una solicitud aún no aprobada. | Mostrar actor, alcance y resultado con texto; acciones primarias y secundarias con jerarquía consistente. |
+| Propuestas, creación y detalle | Pasar del listado al contenido de la propuesta conservando su comunidad, estado y vigencia. | Usar títulos, tarjetas y etiquetas de estado consistentes; situar las acciones según el rol de quien consulta. |
+| Política, autorización y emisión de voto | Separar reglas aplicables, autorización personal, revisión de la opción y confirmación. | Prevenir errores mediante revisión explícita, texto sobre irreversibilidad y confirmación diferenciada de la acción inicial. |
+| Cierre, escrutinio y recibo | Diferenciar resultado colectivo, estado de procesamiento y comprobante individual. | Etiquetas textuales y bloques de evidencia reconocibles; no presentar como confirmado un registro en proceso. |
+| Notificaciones e historial | Separar avisos recientes del seguimiento histórico. | Organizar mensaje, estado y fecha de forma consistente; facilitar el reconocimiento de avisos sin depender de íconos. |
+| Borrado de datos | Diferenciar solicitud, confirmación y seguimiento; explicar límites de conservación. | Confirmación explícita para la acción sensible, lenguaje claro y estado visible en cada paso. |
 
 #### **Vistas principales por rol**
 
@@ -3931,6 +4001,8 @@ La vista presenta el formulario de registro de una nueva comunidad, con campos p
   <img src="./assets/RegisterAdministradorMockup.png" alt="Registro de comunidad para el fundador" width="320"/>
 </p>
 
+**Vista 001.** Formulario de alta de una comunidad y vista de los pasos posteriores de configuración, en tres tamaños de pantalla.
+
 ##### **Panel de la administradora de comunidad**
 
 El mock-up muestra el panel operativo de una comunidad, donde la administradora consulta el estado del padrón, el número de miembros activos y la distribución de propuestas por estado. También se visualiza una propuesta abierta con el avance de participación, el cuórum alcanzado y la regla congelada aplicable, reforzando la función de VotoChain como soporte para una gestión de asambleas trazable y verificable.
@@ -3938,6 +4010,8 @@ El mock-up muestra el panel operativo de una comunidad, donde la administradora 
 <p align="center">
   <img src="./assets/HomeAdministradorMockup.png" alt="Panel de la administradora de comunidad" width="320"/>
 </p>
+
+**Vista 002.** Panel de administración que resume padrón, propuestas y participación en una votación.
 
 ##### **Gestión de usuarios y accesos del administrador del sistema**
 
@@ -3947,6 +4021,8 @@ La interfaz corresponde al rol de administración global y permite buscar usuari
   <img src="./assets/HomeAdminMockup.png" alt="Gestión de usuarios y accesos del administrador del sistema" width="320"/>
 </p>
 
+**Vista 003.** Panel de administración global que separa la búsqueda de cuentas, las acciones de acceso y las notificaciones.
+
 ##### **Panel de inicio del miembro votante**
 
 La vista resume la experiencia del propietario o miembro de la comunidad: muestra su membresía activa, el acceso a las votaciones, el estado de su verificación de identidad, una propuesta abierta que requiere autorización y el último recibo de votación. Esta composición concentra los elementos necesarios para que el usuario participe en una asamblea manteniendo la relación entre elegibilidad, verificación biométrica y evidencia del voto.
@@ -3954,6 +4030,8 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
 <p align="center">
   <img src="./assets/HomeVotanteMockup.png" alt="Panel de inicio del miembro votante" width="320"/>
 </p>
+
+**Vista 004.** Inicio del votante con acceso a su comunidad, verificación, propuesta disponible y recibo.
 
 #### **Acceso, registro y seguridad**
 
@@ -3963,9 +4041,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/RegistroMockup1.png" alt="Registro - RegistroMockup1.png" width="320"/>
 </p>
 
+**Vista 005.** Formulario de creación de cuenta en móvil, tableta y escritorio.
+
 <p align="center">
   <img src="./assets/RegistroMockup2.png" alt="Registro - RegistroMockup2.png" width="320"/>
 </p>
+
+**Vista 006.** Variantes del registro con validación de correo, errores, creación en curso y confirmación.
 
 ##### **Inicio de sesión**
 
@@ -3973,9 +4055,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/InicioSesionMockup1.png" alt="Inicio de sesión - InicioSesionMockup1.png" width="320"/>
 </p>
 
+**Vista 007.** Formulario de ingreso con correo y contraseña en tres tamaños de pantalla.
+
 <p align="center">
   <img src="./assets/InicioSesionMockup2.png" alt="Inicio de sesión - InicioSesionMockup2.png" width="320"/>
 </p>
+
+**Vista 008.** Estados de acceso que distinguen credenciales incorrectas, restricciones de la cuenta y envío en curso.
 
 ##### **Solicitar código**
 
@@ -3983,9 +4069,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/SolicitarCódigoMockup1.png" alt="Solicitar código - SolicitarCódigoMockup1.png" width="320"/>
 </p>
 
+**Vista 009.** Formulario para indicar el correo al que se solicita un código, adaptado a tres tamaños.
+
 <p align="center">
   <img src="./assets/SolicitarCódigoMockup2.png" alt="Solicitar código - SolicitarCódigoMockup2.png" width="320"/>
 </p>
+
+**Vista 010.** Variantes de solicitud de código: envío, espera, error y recuperación de acceso.
 
 ##### **Ingresar código**
 
@@ -3993,9 +4083,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/IngresarCódigoMockup1.png" alt="Ingresar código - IngresarCódigoMockup1.png" width="320"/>
 </p>
 
+**Vista 011.** Casillas para ingresar el código recibido, con acción principal de verificación y opción de reenvío.
+
 <p align="center">
   <img src="./assets/IngresarCódigoMockup2.png" alt="Ingresar código - IngresarCódigoMockup2.png" width="320"/>
 </p>
+
+**Vista 012.** Variantes de ingreso que muestran el estado del código, los errores y el paso a la recuperación de contraseña.
 
 ##### **Verificación de correo**
 
@@ -4003,9 +4097,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/VerificarCorreo1.png" alt="Verificación de correo - VerificarCorreo1.png" width="320"/>
 </p>
 
+**Vista 013.** Entrada del código específico para verificar el correo de la cuenta.
+
 <p align="center">
   <img src="./assets/VerficiarCorreo2.png" alt="Verificación de correo - VerficiarCorreo2.png" width="320"/>
 </p>
+
+**Vista 014.** Resultados de la verificación por código, incluidos confirmación, error y reenvío.
 
 ##### **Cuenta y seguridad**
 
@@ -4013,17 +4111,25 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/CuentaySeguridadMockup1.png" alt="Cuenta y seguridad - CuentaySeguridadMockup1.png" width="320"/>
 </p>
 
+**Vista 015.** Resumen de cuenta, opciones de seguridad y actividad de las sesiones.
+
 <p align="center">
   <img src="./assets/CuentaySeguridadMockup2.png" alt="Cuenta y seguridad - CuentaySeguridadMockup2.png" width="320"/>
 </p>
+
+**Vista 016.** Variantes de la cuenta que muestran avisos de verificación y formularios para cambiar credenciales.
 
 <p align="center">
   <img src="./assets/CuentaySeguridadMockup3.png" alt="Cuenta y seguridad - CuentaySeguridadMockup3.png" width="320"/>
 </p>
 
+**Vista 017.** Secuencia de cambios sensibles de la cuenta, con confirmaciones y mensajes de resultado.
+
 <p align="center">
   <img src="./assets/CuentaySeguridadMockup4.png" alt="Cuenta y seguridad - CuentaySeguridadMockup4.png" width="320"/>
 </p>
+
+**Vista 018.** Estado de cuenta restringida y diálogo independiente para confirmar el cierre de sesión.
 
 #### **Verificación de identidad**
 
@@ -4033,13 +4139,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/ResultadoDocumentalMockup1.png" alt="Resultado documental - ResultadoDocumentalMockup1.png" width="320"/>
 </p>
 
+**Vista 019.** Resultado documental favorable con datos del examen, historial y acceso a la siguiente verificación.
+
 <p align="center">
   <img src="./assets/ResultadoDocumentalMockup2.png" alt="Resultado documental - ResultadoDocumentalMockup2.png" width="320"/>
 </p>
 
+**Vista 020.** Resultados en revisión, no coincidentes o insuficientes, con opciones de consultar o repetir el intento.
+
 <p align="center">
   <img src="./assets/ResultadoDocumentalMockup3.png" alt="Resultado documental - ResultadoDocumentalMockup3.png" width="320"/>
 </p>
+
+**Vista 021.** Motivos de rechazo de la captura documental, como reflejo, recorte o datos ilegibles, con opción de repetirla.
 
 ##### **Subir documento**
 
@@ -4047,9 +4159,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/SubirDocumentoMockup1.png" alt="Subir documento - SubirDocumentoMockup1.png" width="320"/>
 </p>
 
+**Vista 022.** Formulario que separa anverso, reverso y selfie antes de enviar a revisión.
+
 <p align="center">
   <img src="./assets/SubirDocumentoMockup2.png" alt="Subir documento - SubirDocumentoMockup2.png" width="320"/>
 </p>
+
+**Vista 023.** Variantes de la carga documental con requisitos, errores de archivos y confirmación de envío.
 
 ##### **Prueba de vida**
 
@@ -4057,13 +4173,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/PruebaDeVidaMockup1.png" alt="Prueba de vida - PruebaDeVidaMockup1.png" width="320"/>
 </p>
 
+**Vista 024.** Inicio de la prueba de vida con instrucciones de encuadre y vista de cámara.
+
 <p align="center">
   <img src="./assets/PruebaDeVidaMockup2.png" alt="Prueba de vida - PruebaDeVidaMockup2.png" width="320"/>
 </p>
 
+**Vista 025.** Secuencia de prueba de vida desde la preparación de la captura hasta la espera y el resultado favorable.
+
 <p align="center">
   <img src="./assets/PruebaDeVidaMockup3.png" alt="Prueba de vida - PruebaDeVidaMockup3.png" width="320"/>
 </p>
+
+**Vista 026.** Resultados no favorables de la prueba de vida con alternativas de repetir o volver a la verificación.
 
 ##### **Referencia biométrica**
 
@@ -4071,9 +4193,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/ReferenciaBiométricaMockup1.png" alt="Referencia biométrica - ReferenciaBiométricaMockup1.png" width="320"/>
 </p>
 
+**Vista 027.** Pantalla para generar una referencia biométrica usando el encuadre de cámara.
+
 <p align="center">
   <img src="./assets/ReferenciaBiométricaMockup2.png" alt="Referencia biométrica - ReferenciaBiométricaMockup2.png" width="320"/>
 </p>
+
+**Vista 028.** Variantes de captura de la referencia: procesamiento, registro confirmado, error y reintento.
 
 ##### **Mi verificación**
 
@@ -4081,9 +4207,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/MiVerificaciónMockup1.png" alt="Mi verificación - MiVerificaciónMockup1.png" width="320"/>
 </p>
 
+**Vista 029.** Resumen personal que reúne verificación, documentos e historial.
+
 <p align="center">
   <img src="./assets/MiVerificaciónMockup2.png" alt="Mi verificación - MiVerificaciónMockup2.png" width="320"/>
 </p>
+
+**Vista 030.** Estados del perfil de verificación que indican cuándo revisar documentos, repetir una prueba o iniciar el flujo.
 
 #### **Comunidades y administración**
 
@@ -4093,13 +4223,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/RegistrarComunidadMockup1.png" alt="Registrar comunidad - RegistrarComunidadMockup1.png" width="320"/>
 </p>
 
+**Vista 031.** Formulario administrativo para registrar nombre, ubicación y datos de contacto de la comunidad.
+
 <p align="center">
   <img src="./assets/RegistrarComunidadMockup2.png" alt="Registrar comunidad - RegistrarComunidadMockup2.png" width="320"/>
 </p>
 
+**Vista 032.** Formulario de comunidad con avisos generales y mensajes de validación junto a los datos observados.
+
 <p align="center">
   <img src="./assets/RegistrarComunidadMockup3.png" alt="Registrar comunidad - RegistrarComunidadMockup3.png" width="320"/>
 </p>
+
+**Vista 033.** Confirmación del registro, con acceso al siguiente paso de configuración de la comunidad.
 
 ##### **Ficha de comunidad**
 
@@ -4107,41 +4243,61 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/FichaComunidadMockup1.png" alt="Ficha de comunidad - FichaComunidadMockup1.png" width="320"/>
 </p>
 
+**Vista 034.** Ficha de comunidad activa que reúne datos, acciones de gestión e historial.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup2.png" alt="Ficha de comunidad - FichaComunidadMockup2.png" width="320"/>
 </p>
+
+**Vista 035.** Ficha de una comunidad registrada que aún ofrece activación y configuración.
 
 <p align="center">
   <img src="./assets/FichaComunidadMockup3.png" alt="Ficha de comunidad - FichaComunidadMockup3.png" width="320"/>
 </p>
 
+**Vista 036.** Ficha con aviso de restricción y opciones de gestión acordes con el estado actual.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup4.png" alt="Ficha de comunidad - FichaComunidadMockup4.png" width="320"/>
 </p>
+
+**Vista 037.** Ficha de consulta con acciones limitadas y el historial visible.
 
 <p align="center">
   <img src="./assets/FichaComunidadMockup5.png" alt="Ficha de comunidad - FichaComunidadMockup5.png" width="320"/>
 </p>
 
+**Vista 038.** Diálogo para editar los datos de contacto y ubicación sin salir de la ficha.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup6.png" alt="Ficha de comunidad - FichaComunidadMockup6.png" width="320"/>
 </p>
+
+**Vista 039.** Confirmación de activación que informa los requisitos antes de aplicar el cambio de estado.
 
 <p align="center">
   <img src="./assets/FichaComunidadMockup7.png" alt="Ficha de comunidad - FichaComunidadMockup7.png" width="320"/>
 </p>
 
+**Vista 040.** Diálogo de suspensión con motivo y confirmación diferenciada como acción sensible.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup8.png" alt="Ficha de comunidad - FichaComunidadMockup8.png" width="320"/>
 </p>
+
+**Vista 041.** Diálogo para reactivar la comunidad, con motivo y opción de cancelar.
 
 <p align="center">
   <img src="./assets/FichaComunidadMockup9.png" alt="Ficha de comunidad - FichaComunidadMockup9.png" width="320"/>
 </p>
 
+**Vista 042.** Primer diálogo de archivo, que solicita justificar el cambio.
+
 <p align="center">
   <img src="./assets/FichaComunidadMockup10.png" alt="Ficha de comunidad - FichaComunidadMockup10.png" width="320"/>
 </p>
+
+**Vista 043.** Confirmación final del archivo con advertencia y acción explícita.
 
 ##### **Administradores**
 
@@ -4149,33 +4305,49 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/AdministradoresMockup1.png" alt="Administradores - AdministradoresMockup1.png" width="320"/>
 </p>
 
+**Vista 044.** Listado de administradores de la comunidad con acción de nombramiento y datos del cargo.
+
 <p align="center">
   <img src="./assets/AdministradoresMockup2.png" alt="Administradores - AdministradoresMockup2.png" width="320"/>
 </p>
+
+**Vista 045.** Búsqueda de la persona que se quiere nombrar; la acción de confirmación aún no está disponible.
 
 <p align="center">
   <img src="./assets/AdministradoresMockup3.png" alt="Administradores - AdministradoresMockup3.png" width="320"/>
 </p>
 
+**Vista 046.** Resultado favorable de la búsqueda y confirmación del nombramiento.
+
 <p align="center">
   <img src="./assets/AdministradoresMockup4.png" alt="Administradores - AdministradoresMockup4.png" width="320"/>
 </p>
+
+**Vista 047.** Resultado de búsqueda no apto para el nombramiento, con explicación en el propio diálogo.
 
 <p align="center">
   <img src="./assets/AdministradoresMockup5.png" alt="Administradores - AdministradoresMockup5.png" width="320"/>
 </p>
 
+**Vista 048.** Confirmación para quitar a un administrador y volver al listado.
+
 <p align="center">
   <img src="./assets/AdministradoresMockup6.png" alt="Administradores - AdministradoresMockup6.png" width="320"/>
 </p>
+
+**Vista 049.** Estado sin administradores listados, con acceso al nombramiento.
 
 <p align="center">
   <img src="./assets/AdministradoresMockup7.png" alt="Administradores - AdministradoresMockup7.png" width="320"/>
 </p>
 
+**Vista 050.** Estado de carga del listado de administradores.
+
 <p align="center">
   <img src="./assets/AdministradoresMockup8.png" alt="Administradores - AdministradoresMockup8.png" width="320"/>
 </p>
+
+**Vista 051.** Error de carga del listado, con opción de volver a intentar.
 
 ##### **Usuarios**
 
@@ -4183,13 +4355,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/UsuariosMockup1.png" alt="Usuarios - UsuariosMockup1.png" width="320"/>
 </p>
 
+**Vista 052.** Listado global de cuentas con filtros, estados y acceso a acciones de administración.
+
 <p align="center">
   <img src="./assets/UsuariosMockup2.png" alt="Usuarios - UsuariosMockup2.png" width="320"/>
 </p>
 
+**Vista 053.** Vistas de detalle y confirmación para gestionar el acceso o estado de una cuenta.
+
 <p align="center">
   <img src="./assets/UsuariosMockup3.png" alt="Usuarios - UsuariosMockup3.png" width="320"/>
 </p>
+
+**Vista 054.** Variantes de consulta de usuarios que incluyen carga, ausencia de resultados y detalle de cuenta.
 
 ##### **Padrón**
 
@@ -4197,41 +4375,61 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/PadrónMockup1.png" alt="Padrón - PadrónMockup1.png" width="320"/>
 </p>
 
+**Vista 055.** Vista inicial del padrón para buscar miembros, filtrar y abrir el detalle.
+
 <p align="center">
   <img src="./assets/PadrónMockup2.png" alt="Padrón - PadrónMockup2.png" width="320"/>
 </p>
+
+**Vista 056.** Padrón con explicación del alcance de la lista y filtros para la consulta.
 
 <p align="center">
   <img src="./assets/PadrónMockup3.png" alt="Padrón - PadrónMockup3.png" width="320"/>
 </p>
 
+**Vista 057.** Consulta del padrón con selección de filtros y espacio para los resultados.
+
 <p align="center">
   <img src="./assets/PadrónMockup4.png" alt="Padrón - PadrónMockup4.png" width="320"/>
 </p>
+
+**Vista 058.** Variante del padrón que mantiene visibles los criterios de búsqueda aunque cambie el resultado.
 
 <p align="center">
   <img src="./assets/PadrónMockup5.png" alt="Padrón - PadrónMockup5.png" width="320"/>
 </p>
 
+**Vista 059.** Variante de consulta que separa las reglas del padrón de la tabla de miembros.
+
 <p align="center">
   <img src="./assets/PadrónMockup6.png" alt="Padrón - PadrónMockup6.png" width="320"/>
 </p>
+
+**Vista 060.** Otra presentación de las reglas y los filtros del padrón según el contexto de consulta.
 
 <p align="center">
   <img src="./assets/PadrónMockup7.png" alt="Padrón - PadrónMockup7.png" width="320"/>
 </p>
 
+**Vista 061.** Variante del padrón que conserva la navegación y los criterios de consulta en los tres tamaños.
+
 <p align="center">
   <img src="./assets/PadrónMockup8.png" alt="Padrón - PadrónMockup8.png" width="320"/>
 </p>
+
+**Vista 062.** Estado vacío del padrón con explicación y una acción para continuar.
 
 <p align="center">
   <img src="./assets/PadrónMockup9.png" alt="Padrón - PadrónMockup9.png" width="320"/>
 </p>
 
+**Vista 063.** Estado de carga del padrón con marcadores visuales mientras llega la información.
+
 <p align="center">
   <img src="./assets/PadrónMockup10.png" alt="Padrón - PadrónMockup10.png" width="320"/>
 </p>
+
+**Vista 064.** Aviso de error al cargar el padrón, con opción de reintentar.
 
 ##### **Membresías**
 
@@ -4239,33 +4437,49 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/MembresiasMockup1.png" alt="Membresías - MembresiasMockup1.png" width="320"/>
 </p>
 
+**Vista 065.** Membresía activa: resume comunidad, datos de pertenencia y acceso al detalle.
+
 <p align="center">
   <img src="./assets/MembresiasMockup2.png" alt="Membresías - MembresiasMockup2.png" width="320"/>
 </p>
+
+**Vista 066.** Membresía con un aviso de elegibilidad que explica por qué la participación no está habilitada.
 
 <p align="center">
   <img src="./assets/MembresiasMockup3.png" alt="Membresías - MembresiasMockup3.png" width="320"/>
 </p>
 
+**Vista 067.** Otra variante de membresía con advertencia y consulta del detalle.
+
 <p align="center">
   <img src="./assets/MembresiasMockup4.png" alt="Membresías - MembresiasMockup4.png" width="320"/>
 </p>
+
+**Vista 068.** Membresía con una restricción destacada mediante alerta y texto explicativo.
 
 <p align="center">
   <img src="./assets/MembresiasMockup5.png" alt="Membresías - MembresiasMockup5.png" width="320"/>
 </p>
 
+**Vista 069.** Membresía con restricciones visibles y sin una acción principal destacada.
+
 <p align="center">
   <img src="./assets/MembresiasMockup6.png" alt="Membresías - MembresiasMockup6.png" width="320"/>
 </p>
+
+**Vista 070.** Membresía con aviso de elegibilidad y una acción para continuar la consulta.
 
 <p align="center">
   <img src="./assets/MembresiasMockup7.png" alt="Membresías - MembresiasMockup7.png" width="320"/>
 </p>
 
+**Vista 071.** Membresía con avisos de restricción y estado de pertenencia visibles en una sola vista.
+
 <p align="center">
   <img src="./assets/MembresiasMockup8.png" alt="Membresías - MembresiasMockup8.png" width="320"/>
 </p>
+
+**Vista 072.** Estado sin membresías disponibles, con una acción para continuar.
 
 ##### **Detalle de miembro**
 
@@ -4273,57 +4487,85 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/DetalleDeMiembroMockup1.png" alt="Detalle de miembro - DetalleDeMiembroMockup1.png" width="320"/>
 </p>
 
+**Vista 073.** Detalle de un miembro activo: datos, rol, unidad, acciones e historial.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup2.png" alt="Detalle de miembro - DetalleDeMiembroMockup2.png" width="320"/>
 </p>
+
+**Vista 074.** Detalle con estado de membresía y acción destacada de activación.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup3.png" alt="Detalle de miembro - DetalleDeMiembroMockup3.png" width="320"/>
 </p>
 
+**Vista 075.** Detalle con advertencia de morosidad y acción para regularizar el estado.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup4.png" alt="Detalle de miembro - DetalleDeMiembroMockup4.png" width="320"/>
 </p>
+
+**Vista 076.** Detalle con estado suspendido y acción para rehabilitar la membresía.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup5.png" alt="Detalle de miembro - DetalleDeMiembroMockup5.png" width="320"/>
 </p>
 
+**Vista 077.** Detalle con aviso de término de la membresía y acceso al historial.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup6.png" alt="Detalle de miembro - DetalleDeMiembroMockup6.png" width="320"/>
 </p>
+
+**Vista 078.** Diálogo de asignación de unidad, con selector y confirmación.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup7.png" alt="Detalle de miembro - DetalleDeMiembroMockup7.png" width="320"/>
 </p>
 
+**Vista 079.** Diálogo para asignar un rol dentro de la comunidad.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup8.png" alt="Detalle de miembro - DetalleDeMiembroMockup8.png" width="320"/>
 </p>
+
+**Vista 080.** Confirmación de activación de membresía con los datos del integrante.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup9.png" alt="Detalle de miembro - DetalleDeMiembroMockup9.png" width="320"/>
 </p>
 
+**Vista 081.** Diálogo para marcar al miembro en mora e indicar el motivo.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup10.png" alt="Detalle de miembro - DetalleDeMiembroMockup10.png" width="320"/>
 </p>
+
+**Vista 082.** Diálogo para levantar la mora y registrar la justificación.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup11.png" alt="Detalle de miembro - DetalleDeMiembroMockup11.png" width="320"/>
 </p>
 
+**Vista 083.** Diálogo de suspensión de membresía con motivo y advertencia.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup12.png" alt="Detalle de miembro - DetalleDeMiembroMockup12.png" width="320"/>
 </p>
+
+**Vista 084.** Diálogo de rehabilitación de una membresía suspendida.
 
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup13.png" alt="Detalle de miembro - DetalleDeMiembroMockup13.png" width="320"/>
 </p>
 
+**Vista 085.** Primer paso para terminar la membresía, con motivo y advertencia.
+
 <p align="center">
   <img src="./assets/DetalleDeMiembroMockup14.png" alt="Detalle de miembro - DetalleDeMiembroMockup14.png" width="320"/>
 </p>
+
+**Vista 086.** Confirmación final de terminación, con opción de volver.
 
 ##### **Mis permisos**
 
@@ -4331,49 +4573,73 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/MisPermisosMockup1.png" alt="Mis permisos - MisPermisosMockup1.png" width="320"/>
 </p>
 
+**Vista 087.** Panel de permisos que agrupa consentimientos por finalidad y muestra su estado.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup2.png" alt="Mis permisos - MisPermisosMockup2.png" width="320"/>
 </p>
+
+**Vista 088.** Confirmación de retiro del permiso de tratamiento biométrico, con aviso de impacto.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup3.png" alt="Mis permisos - MisPermisosMockup3.png" width="320"/>
 </p>
 
+**Vista 089.** Confirmación de retiro del permiso de contacto por correo, con explicación del alcance.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup4.png" alt="Mis permisos - MisPermisosMockup4.png" width="320"/>
 </p>
+
+**Vista 090.** Confirmación de retiro del permiso de análisis documental.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup5.png" alt="Mis permisos - MisPermisosMockup5.png" width="320"/>
 </p>
 
+**Vista 091.** Resultado del cambio de permiso biométrico, con acción para volver a otorgarlo.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup6.png" alt="Mis permisos - MisPermisosMockup6.png" width="320"/>
 </p>
+
+**Vista 092.** Resultado del cambio de permiso de correo, con confirmación visible.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup7.png" alt="Mis permisos - MisPermisosMockup7.png" width="320"/>
 </p>
 
+**Vista 093.** Resultado del cambio de permiso documental, con confirmación y opción para restaurarlo.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup8.png" alt="Mis permisos - MisPermisosMockup8.png" width="320"/>
 </p>
+
+**Vista 094.** Vista con varios permisos desactivados y sus acciones de recuperación separadas.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup9.png" alt="Mis permisos - MisPermisosMockup9.png" width="320"/>
 </p>
 
+**Vista 095.** Aviso de error al guardar un cambio de permiso, con opción de reintento.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup10.png" alt="Mis permisos - MisPermisosMockup10.png" width="320"/>
 </p>
+
+**Vista 096.** Variante de error cuando se muestran varios permisos en el panel.
 
 <p align="center">
   <img src="./assets/MisPermisosMockup11.png" alt="Mis permisos - MisPermisosMockup11.png" width="320"/>
 </p>
 
+**Vista 097.** Estado de carga del panel de permisos.
+
 <p align="center">
   <img src="./assets/MisPermisosMockup12.png" alt="Mis permisos - MisPermisosMockup12.png" width="320"/>
 </p>
+
+**Vista 098.** Error inicial de carga de permisos, con acción para volver a intentarlo.
 
 #### **Solicitudes y participación**
 
@@ -4383,13 +4649,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/SolicitarUnirseMockup1.png" alt="Solicitar unirse - SolicitarUnirseMockup1.png" width="320"/>
 </p>
 
+**Vista 099.** Selección de comunidad para enviar una solicitud de membresía.
+
 <p align="center">
   <img src="./assets/SolicitarUnirseMockup2.png" alt="Solicitar unirse - SolicitarUnirseMockup2.png" width="320"/>
 </p>
 
+**Vista 100.** Confirmación de que la solicitud fue enviada, con acceso al estado de membresía.
+
 <p align="center">
   <img src="./assets/SolicitarUnirseMockup3.png" alt="Solicitar unirse - SolicitarUnirseMockup3.png" width="320"/>
 </p>
+
+**Vista 101.** Estado sin comunidades disponibles para solicitar la incorporación.
 
 #### **Propuestas y votaciones**
 
@@ -4399,17 +4671,25 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/PropuestasMockup1.png" alt="Propuestas - PropuestasMockup1.png" width="320"/>
 </p>
 
+**Vista 102.** Estados del listado de propuestas: carga, vacío, error y lista disponible.
+
 <p align="center">
   <img src="./assets/PropuestasMockup2.png" alt="Propuestas - PropuestasMockup2.png" width="320"/>
 </p>
+
+**Vista 103.** Listado con tarjetas, filtros de estado y acceso al detalle de cada propuesta.
 
 <p align="center">
   <img src="./assets/PropuestasMockup3.png" alt="Propuestas - PropuestasMockup3.png" width="320"/>
 </p>
 
+**Vista 104.** Variantes del listado de administración, con filtros y entrada a la creación de una propuesta.
+
 <p align="center">
   <img src="./assets/PropuestasMockup4.png" alt="Propuestas - PropuestasMockup4.png" width="320"/>
 </p>
+
+**Vista 105.** Variantes del listado con propuesta cerrada o con resultado disponible.
 
 ##### **Crear propuesta**
 
@@ -4417,9 +4697,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/CrearPropuestaMockup1.png" alt="Crear propuesta - CrearPropuestaMockup1.png" width="320"/>
 </p>
 
+**Vista 106.** Formulario inicial de propuesta: comunidad, título, descripción, opciones y fechas.
+
 <p align="center">
   <img src="./assets/CrearPropuestaMockup2.png" alt="Crear propuesta - CrearPropuestaMockup2.png" width="320"/>
 </p>
+
+**Vista 107.** Variantes del formulario de propuesta con validación y confirmación del borrador.
 
 ##### **Detalle de propuesta**
 
@@ -4427,9 +4711,13 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/DetallePropuestaMockup1.png" alt="Detalle de propuesta - DetallePropuestaMockup1.png" width="320"/>
 </p>
 
+**Vista 108.** Detalle de propuesta con descripción, estado, participación y acción disponible según el rol.
+
 <p align="center">
   <img src="./assets/DetallePropuestaMockup2.png" alt="Detalle de propuesta - DetallePropuestaMockup2.png" width="320"/>
 </p>
+
+**Vista 109.** Variantes de detalle con restricciones de voto, resultados y acceso a edición o apertura.
 
 ##### **Política de votación**
 
@@ -4437,19 +4725,27 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/PolíticaVocatiónMockup1.png" alt="Política de votación - PolíticaVocatiónMockup1.png" width="320"/>
 </p>
 
+**Vista 110.** Consulta de política vigente y su historial, con acceso a una nueva versión.
+
 ##### **Política de votación**
 
 <p align="center">
   <img src="./assets/PolíticaVotaciónMockup4.png" alt="Política de votación - PolíticaVotaciónMockup4.png" width="320"/>
 </p>
 
+**Vista 111.** Formulario de nueva política con aviso de guardado exitoso y vigencia del cambio.
+
 <p align="center">
   <img src="./assets/PolíticaVotaciónMockup2.png" alt="Política de votación - PolíticaVotaciónMockup2.png" width="320"/>
 </p>
 
+**Vista 112.** Formulario para configurar una nueva versión de las reglas de votación.
+
 <p align="center">
   <img src="./assets/PolíticaVotaciónMockup3.png" alt="Política de votación - PolíticaVotaciónMockup3.png" width="320"/>
 </p>
+
+**Vista 113.** Formulario de política con errores de validación visibles junto a los campos.
 
 ##### **Emitir voto**
 
@@ -4457,13 +4753,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/EmitirVotoMockup1.png" alt="Emitir voto - EmitirVotoMockup1.png" width="320"/>
 </p>
 
+**Vista 114.** Selección de la opción de voto y diálogo de autorización de firma.
+
 <p align="center">
   <img src="./assets/EmitirVotoMockup2.png" alt="Emitir voto - EmitirVotoMockup2.png" width="320"/>
 </p>
 
+**Vista 115.** Variantes de emisión con opciones de voto, recepción y advertencias por restricciones.
+
 <p align="center">
   <img src="./assets/EmitirVotoMockup3.png" alt="Emitir voto - EmitirVotoMockup3.png" width="320"/>
 </p>
+
+**Vista 116.** Avisos de error durante la emisión y alternativas de soporte o nueva autorización.
 
 ##### **Cierre y escrutinio**
 
@@ -4471,17 +4773,25 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/CierreEscrutinioMockup1.png" alt="Cierre y escrutinio - CierreEscrutinioMockup1.png" width="320"/>
 </p>
 
+**Vista 117.** Vista de escrutinio que reúne resultados, participación y trazabilidad.
+
 <p align="center">
   <img src="./assets/CierreEscrutinioMockup2.png" alt="Cierre y escrutinio - CierreEscrutinioMockup2.png" width="320"/>
 </p>
+
+**Vista 118.** Variantes del escrutinio según cuórum, disponibilidad de resultados y estado del proceso.
 
 <p align="center">
   <img src="./assets/CierreEscrutinioMockup3.png" alt="Cierre y escrutinio - CierreEscrutinioMockup3.png" width="320"/>
 </p>
 
+**Vista 119.** Resumen previo al cierre con la información del escrutinio y advertencia de irreversibilidad.
+
 <p align="center">
   <img src="./assets/CierreEscrutinioMockup4.png" alt="Cierre y escrutinio - CierreEscrutinioMockup4.png" width="320"/>
 </p>
+
+**Vista 120.** Secuencia de cierre con diálogo de confirmación y estado posterior al cierre.
 
 #### **Notificaciones y comprobantes**
 
@@ -4491,21 +4801,31 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/NotificacionesMockup1.png" alt="Notificaciones - NotificacionesMockup1.png" width="320"/>
 </p>
 
+**Vista 121.** Plantillas de aviso sobre solicitudes de borrado, escrutinio disponible y fallo de entrega del voto.
+
 <p align="center">
   <img src="./assets/NotificacionesMockup2.png" alt="Notificaciones - NotificacionesMockup2.png" width="320"/>
 </p>
+
+**Vista 122.** Plantillas que distinguen voto contado, enviado o firmado, y votación cerrada.
 
 <p align="center">
   <img src="./assets/NotificacionesMockup3.png" alt="Notificaciones - NotificacionesMockup3.png" width="320"/>
 </p>
 
+**Vista 123.** Avisos de votación abierta y cambios de estado de la membresía.
+
 <p align="center">
   <img src="./assets/NotificacionesMockup4.png" alt="Notificaciones - NotificacionesMockup4.png" width="320"/>
 </p>
 
+**Vista 124.** Avisos de membresía activa, cambios de estado de comunidad y actualización de seguridad.
+
 <p align="center">
   <img src="./assets/NotificacionesMockup5.png" alt="Notificaciones - NotificacionesMockup5.png" width="320"/>
 </p>
+
+**Vista 125.** Correos de cuenta lista, código de verificación y correo ya verificado.
 
 ##### **Historial de notificaciones**
 
@@ -4513,53 +4833,79 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/HistorialNotificacionesMockup1.png" alt="Historial de notificaciones - HistorialNotificacionesMockup1.png" width="320"/>
 </p>
 
+**Vista 126.** Historial de notificaciones con filtros, estados de entrega y acceso al detalle.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup2.png" alt="Historial de notificaciones - HistorialNotificacionesMockup2.png" width="320"/>
 </p>
+
+**Vista 127.** Historial filtrado con resultados y controles de paginación.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup3.png" alt="Historial de notificaciones - HistorialNotificacionesMockup3.png" width="320"/>
 </p>
 
+**Vista 128.** Diálogo de detalle que expone los datos y el estado de un envío.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup4.png" alt="Historial de notificaciones - HistorialNotificacionesMockup4.png" width="320"/>
 </p>
+
+**Vista 129.** Detalle de una notificación con estado favorable y resumen del envío.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup5.png" alt="Historial de notificaciones - HistorialNotificacionesMockup5.png" width="320"/>
 </p>
 
+**Vista 130.** Detalle con advertencia de entrega y acción para reintentar.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup6.png" alt="Historial de notificaciones - HistorialNotificacionesMockup6.png" width="320"/>
 </p>
+
+**Vista 131.** Otra variante de detalle con estado no favorable e información para seguimiento.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup7.png" alt="Historial de notificaciones - HistorialNotificacionesMockup7.png" width="320"/>
 </p>
 
+**Vista 132.** Detalle de una notificación no entregada que conserva su registro para consulta.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup8.png" alt="Historial de notificaciones - HistorialNotificacionesMockup8.png" width="320"/>
 </p>
+
+**Vista 133.** Confirmación antes de reintentar el envío de un correo.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup9.png" alt="Historial de notificaciones - HistorialNotificacionesMockup9.png" width="320"/>
 </p>
 
+**Vista 134.** Confirmación del reintento registrado dentro del detalle.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup10.png" alt="Historial de notificaciones - HistorialNotificacionesMockup10.png" width="320"/>
 </p>
+
+**Vista 135.** Historial con una página de resultados más acotada y filtros disponibles.
 
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup11.png" alt="Historial de notificaciones - HistorialNotificacionesMockup11.png" width="320"/>
 </p>
 
+**Vista 136.** Estado del historial sin resultados para los criterios vigentes.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup12.png" alt="Historial de notificaciones - HistorialNotificacionesMockup12.png" width="320"/>
 </p>
 
+**Vista 137.** Estado de carga de la consulta del historial.
+
 <p align="center">
   <img src="./assets/HistorialNotificacionesMockup13.png" alt="Historial de notificaciones - HistorialNotificacionesMockup13.png" width="320"/>
 </p>
+
+**Vista 138.** Error de consulta en el historial, con acción para volver a intentar.
 
 ##### **Mi recibo**
 
@@ -4567,13 +4913,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/MiReciboMockup1.png" alt="Mi recibo - MiReciboMockup1.png" width="320"/>
 </p>
 
+**Vista 139.** Variantes del recibo que separan firma, envío y abandono de la confirmación.
+
 <p align="center">
   <img src="./assets/MiReciboMockup2.png" alt="Mi recibo - MiReciboMockup2.png" width="320"/>
 </p>
 
+**Vista 140.** Recibo con variantes no confirmadas y confirmadas y acceso a la evidencia cuando está disponible.
+
 <p align="center">
   <img src="./assets/MiReciboMockup3.png" alt="Mi recibo - MiReciboMockup3.png" width="320"/>
 </p>
+
+**Vista 141.** Recibo confirmado con línea de tiempo, datos de evidencia y acceso al explorador.
 
 #### **Privacidad y gestión de datos**
 
@@ -4583,41 +4935,61 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/BorradoDatosMockup1.png" alt="Borrado de datos - BorradoDatosMockup1.png" width="320"/>
 </p>
 
+**Vista 142.** Entrada a la solicitud de borrado con explicación de su alcance.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup2.png" alt="Borrado de datos - BorradoDatosMockup2.png" width="320"/>
 </p>
+
+**Vista 143.** Primer diálogo de solicitud de borrado, con advertencia y posibilidad de retroceder.
 
 <p align="center">
   <img src="./assets/BorradoDatosMockup3.png" alt="Borrado de datos - BorradoDatosMockup3.png" width="320"/>
 </p>
 
+**Vista 144.** Confirmación de la solicitud de borrado mediante una acción explícita.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup4.png" alt="Borrado de datos - BorradoDatosMockup4.png" width="320"/>
 </p>
+
+**Vista 145.** Seguimiento inicial de una solicitud y estado de confirmación por los distintos contextos.
 
 <p align="center">
   <img src="./assets/BorradoDatosMockup5.png" alt="Borrado de datos - BorradoDatosMockup5.png" width="320"/>
 </p>
 
+**Vista 146.** Seguimiento de una solicitud en proceso con lista de confirmaciones por contexto.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup6.png" alt="Borrado de datos - BorradoDatosMockup6.png" width="320"/>
 </p>
+
+**Vista 147.** Vista de progreso que diferencia pasos ya completados y verificaciones por cerrar.
 
 <p align="center">
   <img src="./assets/BorradoDatosMockup7.png" alt="Borrado de datos - BorradoDatosMockup7.png" width="320"/>
 </p>
 
+**Vista 148.** Solicitud completada con confirmación y detalle de los contextos responsables.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup8.png" alt="Borrado de datos - BorradoDatosMockup8.png" width="320"/>
 </p>
+
+**Vista 149.** Variante de solicitud completada con el historial y las confirmaciones conservados.
 
 <p align="center">
   <img src="./assets/BorradoDatosMockup9.png" alt="Borrado de datos - BorradoDatosMockup9.png" width="320"/>
 </p>
 
+**Vista 150.** Avisos de error al gestionar o consultar una solicitud, con opciones para reintentar.
+
 <p align="center">
   <img src="./assets/BorradoDatosMockup10.png" alt="Borrado de datos - BorradoDatosMockup10.png" width="320"/>
 </p>
+
+**Vista 151.** Estado de carga de la información de borrado.
 
 ##### **Autorización**
 
@@ -4625,13 +4997,19 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
   <img src="./assets/AutorizaciónMockup1.png" alt="Autorización - AutorizaciónMockup1.png" width="320"/>
 </p>
 
+**Vista 152.** Comprobación previa favorable y vista de autorización para firmar el voto.
+
 <p align="center">
   <img src="./assets/AutorizaciónMockup2.png" alt="Autorización - AutorizaciónMockup2.png" width="320"/>
 </p>
 
+**Vista 153.** Variantes de autorización que explican requisitos pendientes y cómo resolverlos.
+
 <p align="center">
   <img src="./assets/AutorizaciónMockup3.png" alt="Autorización - AutorizaciónMockup3.png" width="320"/>
 </p>
+
+**Vista 154.** Casos bloqueados por restricciones de membresía, verificación o propuesta, con acciones de orientación.
 
 
 ### **6.4.4. Applications User Flow Diagrams.**
@@ -4641,186 +5019,152 @@ La vista resume la experiencia del propietario o miembro de la comunidad: muestr
 **User Goal: Registrarse e incorporarse a una comunidad**
 El usuario necesita crear una cuenta, verificar su correo electrónico y solicitar su incorporación a una comunidad. Durante este recorrido, otorga los permisos necesarios, presenta su documento y completa el enrolamiento biométrico. El objetivo es acompañarlo hasta contar con una identidad verificada y una membresía activa, una vez aprobada su incorporación.
 
-<a href="./assets/applications_user_flow_diagrams/01 · Registro, incorporación e identidad — J1.png">
   <img src="./assets/applications_user_flow_diagrams/01 · Registro, incorporación e identidad — J1.png" alt="User flow de registro, incorporación e identidad" width="1200">
-</a>
 
-##### **2. Inicio de sesión,   y recuperación**
+##### **2. Inicio de sesión, OTP y recuperación**
 
 **User Goal: Acceder a su cuenta y recuperar el acceso**
 El usuario necesita ingresar a su cuenta mediante un proceso sencillo y seguro. Si requiere verificar su correo o recuperar el acceso, puede solicitar un código temporal y seguir las indicaciones correspondientes. El objetivo es permitirle continuar incluso ante credenciales incorrectas o códigos vencidos, mostrando claramente cómo resolver cada situación.
 
-<a href="./assets/applications_user_flow_diagrams/02 · Inicio de sesión,   y recuperación.png">
-  <img src="./assets/applications_user_flow_diagrams/02 · Inicio de sesión,   y recuperación.png" alt="User flow de inicio de sesión,   y recuperación" width="1100">
-</a>
+  <img src="./assets/applications_user_flow_diagrams/02 · Inicio de sesión, OTP y recuperación.png" alt="Flujo de inicio de sesión, OTP y recuperación" width="1100">
 
 ##### **3. Cuenta y seguridad**
 
 **User Goal: Administrar su cuenta y proteger el acceso**
 El usuario necesita mantener actualizadas sus credenciales y controlar las opciones de acceso a su cuenta. Puede cambiar su contraseña, actualizar su correo mediante verificación y gestionar la vinculación de una identidad externa. El objetivo es facilitar estos cambios de forma segura y permitirle cerrar su sesión cuando lo necesite.
 
-<a href="./assets/applications_user_flow_diagrams/03 · Cuenta y seguridad.png">
   <img src="./assets/applications_user_flow_diagrams/03 · Cuenta y seguridad.png" alt="User flow de cuenta y seguridad" width="900">
-</a>
 
 ##### **4. Administración de usuarios y roles**
 
 **User Goal: Administrar los permisos y el estado de los usuarios**
 El administrador del sistema necesita controlar qué funciones puede realizar cada usuario y gestionar su acceso a la plataforma. Puede asignar o revocar roles, suspender una cuenta indicando el motivo y rehabilitarla cuando corresponda. El objetivo es mantener una administración clara de permisos y comunicar al usuario cualquier restricción que afecte su acceso.
 
-<a href="./assets/applications_user_flow_diagrams/04 · Administración de usuarios y roles.png">
   <img src="./assets/applications_user_flow_diagrams/04 · Administración de usuarios y roles.png" alt="User flow de administración de usuarios y roles" width="1200">
-</a>
 
 ##### **5. Revisión documental y enrolamiento biométrico**
 
 **User Goal: Verificar su identidad y registrar su referencia biométrica**
 El usuario necesita acreditar su identidad mediante un documento válido y completar el registro de su referencia biométrica. Si el documento resulta ilegible, está vencido o presenta inconsistencias, recibe indicaciones para corregirlo. El objetivo es completar la verificación con los consentimientos y requisitos necesarios, dejando preparada su referencia para posteriores comprobaciones.
 
-<a href="./assets/applications_user_flow_diagrams/05 · Revisión documental y enrolamiento biométrico.png">
   <img src="./assets/applications_user_flow_diagrams/05 · Revisión documental y enrolamiento biométrico.png" alt="User flow de revisión documental y enrolamiento biométrico" width="1200">
-</a>
 
 ##### **6. Consulta de verificación y prueba de vida**
 
 **User Goal: Consultar su verificación y completar una prueba de vida**
 El usuario necesita conocer el estado de su referencia biométrica y realizar una prueba de vida cuando el proceso de votación lo requiera. Si falta la referencia, el consentimiento o una verificación vigente, la plataforma lo orienta hacia el paso correspondiente. El objetivo es permitirle acreditar su presencia antes de continuar con la autorización del voto.
 
-<a href="./assets/applications_user_flow_diagrams/06 · Consulta de verificación y prueba de vida.png">
   <img src="./assets/applications_user_flow_diagrams/06 · Consulta de verificación y prueba de vida.png" alt="User flow de consulta de verificación y prueba de vida" width="1000">
-</a>
 
 ##### **7. Crear comunidad y abrir votación**
 
 **User Goal: Preparar una comunidad y abrir una votación**
 El administrador necesita registrar una comunidad, definir su política de votación y designar a sus administradores. Después de la activación de la comunidad, prepara una propuesta con sus opciones y la abre a los miembros habilitados. El objetivo es iniciar la votación con reglas claras, que se mantienen fijadas durante su desarrollo.
 
-<a href="./assets/applications_user_flow_diagrams/07 · Crear comunidad y abrir votación — J2.png">
   <img src="./assets/applications_user_flow_diagrams/07 · Crear comunidad y abrir votación — J2.png" alt="User flow de creación de comunidad y apertura de votación" width="1200">
-</a>
 
 ##### **8. Ciclo de vida de comunidad**
 
 **User Goal: Gestionar el estado de una comunidad**
 El administrador necesita actualizar los datos de una comunidad y controlar su estado operativo. Puede suspenderla indicando el motivo, reactivarla cuando corresponda o archivarla mediante una doble confirmación. El objetivo es gestionar cada transición de forma consciente y conservar la consulta de la información cuando la comunidad queda archivada.
 
-<a href="./assets/applications_user_flow_diagrams/08 · Ciclo de vida de comunidad.png">
   <img src="./assets/applications_user_flow_diagrams/08 · Ciclo de vida de comunidad.png" alt="User flow del ciclo de vida de una comunidad" width="1000">
-</a>
 
 ##### **9. Política de votación y administradores**
 
 **User Goal: Configurar las reglas y los responsables de la comunidad**
 El administrador necesita ajustar la política de votación y gestionar quiénes administran la comunidad. Puede revisar las versiones de las reglas, corregir parámetros inválidos y designar o retirar administradores existentes. El objetivo es mantener una configuración trazable, aplicando los cambios de política a futuras votaciones y preservando las reglas de las que ya están abiertas.
 
-<a href="./assets/applications_user_flow_diagrams/09 · Política de votación y administradores.png">
   <img src="./assets/applications_user_flow_diagrams/09 · Política de votación y administradores.png" alt="User flow de política de votación y administradores" width="1000">
-</a>
 
 ##### **10. Padrón: aprobación, unidad y rol**
 
 **User Goal: Aprobar miembros y organizar el padrón de la comunidad**
 El administrador necesita revisar las solicitudes de incorporación y asignar a cada miembro su unidad y rol dentro de la comunidad. Tras aprobar la solicitud, activa la membresía para que el usuario pueda acceder a las funciones que le corresponden. El objetivo es mantener un padrón actualizado, distinguiendo las solicitudes pendientes de las membresías activas consideradas para el quórum.
 
-<a href="./assets/applications_user_flow_diagrams/10 · Padrón_ aprobación, unidad y rol.png">
   <img src="./assets/applications_user_flow_diagrams/10 · Padrón_ aprobación, unidad y rol.png" alt="User flow de aprobación del padrón, unidad y rol" width="1200">
-</a>
 
 ##### **11. Membresía: mora, suspensión y terminación**
 
 **User Goal: Gestionar las restricciones y la continuidad de una membresía**
 El administrador necesita registrar situaciones que afectan la participación de un miembro, como la mora o la suspensión. Puede indicar sus motivos, levantar las restricciones cuando se resuelven y terminar una membresía mediante una doble confirmación. El objetivo es reflejar correctamente el estado del miembro y permitirle comprender cómo ese estado afecta su participación en las votaciones.
 
-<a href="./assets/applications_user_flow_diagrams/11 · Membresía_ mora, suspensión y terminación.png">
   <img src="./assets/applications_user_flow_diagrams/11 · Membresía_ mora, suspensión y terminación.png" alt="User flow de mora, suspensión y terminación de membresía" width="1100">
-</a>
 
 ##### **12. Navegación del miembro y consulta de propuestas**
 
 **User Goal: Explorar su comunidad y consultar las propuestas disponibles**
 El miembro necesita identificar sus comunidades, conocer el estado de su membresía y consultar las propuestas visibles para él. Desde este recorrido, puede revisar una votación abierta, acceder a los resultados de una cerrada y gestionar su verificación, privacidad o cuenta. El objetivo es facilitar el acceso a las acciones disponibles según su situación y el estado de cada propuesta.
 
-<a href="./assets/applications_user_flow_diagrams/12 · Navegación del miembro y consulta de propuestas.png">
   <img src="./assets/applications_user_flow_diagrams/12 · Navegación del miembro y consulta de propuestas.png" alt="User flow de navegación del miembro y consulta de propuestas" width="1000">
-</a>
 
 ##### **13. Emisión y confirmación de voto**
 
 **User Goal: Emitir su voto y comprobar su confirmación**
 El miembro necesita participar en una votación abierta después de cumplir los requisitos de membresía y verificación. Obtiene una autorización, selecciona su opción y confirma la firma antes de seguir el estado del envío. El objetivo es completar el recorrido con claridad y distinguir el voto firmado o enviado del voto confirmado, que es el que se contabiliza.
 
-<a href="./assets/applications_user_flow_diagrams/13 · Emisión y confirmación de voto — J3.png">
   <img src="./assets/applications_user_flow_diagrams/13 · Emisión y confirmación de voto — J3.png" alt="User flow de emisión y confirmación de voto" width="1100">
-</a>
 
 ##### **14. Excepciones al autorizar y emitir voto**
 
 **User Goal: Comprender y resolver los impedimentos para votar**
 El miembro necesita saber por qué no puede continuar cuando su membresía está restringida, la votación ha cerrado o su autorización está vencida o ya fue utilizada. La plataforma identifica la causa y muestra el siguiente paso cuando existe una posibilidad de continuar. El objetivo es evitar intentos duplicados y orientar al usuario sin generar dudas sobre la validez de su voto.
 
-<a href="./assets/applications_user_flow_diagrams/14 · Excepciones al autorizar y emitir voto — J4.png">
   <img src="./assets/applications_user_flow_diagrams/14 · Excepciones al autorizar y emitir voto — J4.png" alt="User flow de excepciones al autorizar y emitir voto" width="900">
-</a>
 
 ##### **15. Firma y envío: fallos, reintentos y constancia**
 
 **User Goal: Seguir el envío de su voto y consultar su constancia**
 El miembro necesita comprender qué ocurre después de firmar su voto y conocer si el envío está pendiente, confirmado o ha fallado. Ante un fallo, puede seguir los reintentos permitidos y recibir orientación cuando el proceso no logra completarse. El objetivo es ofrecer un seguimiento transparente y permitir la consulta de la constancia y la evidencia del voto confirmado.
 
-<a href="./assets/applications_user_flow_diagrams/15 · Firma y envío_ fallos, reintentos y constancia — J4.png">
   <img src="./assets/applications_user_flow_diagrams/15 · Firma y envío_ fallos, reintentos y constancia — J4.png" alt="User flow de firma, envío, fallos, reintentos y constancia" width="1200">
-</a>
 
 ##### **16. Cierre, escrutinio, participación y quórum**
 
 **User Goal: Cerrar una votación y consultar sus resultados**
 El administrador necesita cerrar una votación y obtener el escrutinio de los votos confirmados, mientras los miembros necesitan consultar el resultado y su evidencia. El recorrido contempla la confirmación del cierre manual, el procesamiento de los resultados y la evaluación del quórum según las reglas fijadas. El objetivo es presentar claramente la participación, el resultado y si se alcanzó el quórum requerido.
 
-<a href="./assets/applications_user_flow_diagrams/16 · Cierre, escrutinio, participación y quórum.png">
   <img src="./assets/applications_user_flow_diagrams/16 · Cierre, escrutinio, participación y quórum.png" alt="User flow de cierre, escrutinio, participación y quórum" width="1200">
-</a>
 
 ##### **17. Historial y reintentos de notificaciones**
 
 **User Goal: Consultar las notificaciones y resolver los envíos fallidos**
 El administrador necesita revisar el historial de notificaciones, filtrar los registros y conocer el resultado de cada envío. Puede identificar entregas, fallos, duplicados o bloqueos por falta de permiso, y reintentar los envíos fallidos que correspondan. El objetivo es mantener una comunicación trazable, respetando el consentimiento de contacto y evitando repetir notificaciones ya entregadas.
 
-<a href="./assets/applications_user_flow_diagrams/17 · Historial y reintentos de notificaciones.png">
   <img src="./assets/applications_user_flow_diagrams/17 · Historial y reintentos de notificaciones.png" alt="User flow de historial y reintentos de notificaciones" width="900">
-</a>
 
 ##### **18. Privacidad: consentimiento por finalidad**
 
 **User Goal: Controlar los permisos de uso de sus datos**
 El usuario necesita decidir para qué finalidades autoriza el tratamiento de sus datos y modificar sus consentimientos cuando lo considere necesario. Puede gestionar por separado los permisos de contacto, documentación y biometría, conociendo cómo afectan a las funciones que requieren esos datos. El objetivo es ofrecer un control claro sobre los usos futuros, diferenciando el retiro de consentimiento de una solicitud de borrado.
 
-<a href="./assets/applications_user_flow_diagrams/18 · Privacidad_ consentimiento por finalidad.png">
   <img src="./assets/applications_user_flow_diagrams/18 · Privacidad_ consentimiento por finalidad.png" alt="User flow de privacidad y consentimiento por finalidad" width="1000">
-</a>
 
 ##### **19. Solicitud y seguimiento de borrado**
 
 **User Goal: Solicitar el borrado de sus datos y seguir su avance**
 El usuario necesita presentar una solicitud de borrado mediante un proceso claro, con confirmaciones que eviten acciones accidentales. Después de enviarla, puede consultar su estado desde la solicitud inicial hasta su finalización, sin generar solicitudes abiertas duplicadas. El objetivo es ofrecer seguimiento y explicar el alcance del borrado, incluida la conservación de los registros de auditoría inmutables.
 
-<a href="./assets/applications_user_flow_diagrams/19 · Solicitud y seguimiento de borrado — J5.png">
   <img src="./assets/applications_user_flow_diagrams/19 · Solicitud y seguimiento de borrado — J5.png" alt="User flow de solicitud y seguimiento de borrado de datos" width="1000">
-</a>
 
 ##### **20. Cumplimiento, retención y auditoría**
 
 **User Goal: Gestionar las solicitudes de privacidad y las reglas de retención**
 El administrador de cumplimiento necesita revisar las solicitudes de borrado y coordinar su atención con los responsables de los datos. También requiere administrar las políticas de retención por categoría y duración, conservando sus versiones y el historial de cambios. El objetivo es supervisar el cumplimiento de cada solicitud y mantener la trazabilidad de las decisiones mediante la auditoría.
 
-<a href="./assets/applications_user_flow_diagrams/20 · Cumplimiento, retención y auditoría.png">
   <img src="./assets/applications_user_flow_diagrams/20 · Cumplimiento, retención y auditoría.png" alt="User flow de cumplimiento, retención y auditoría" width="1000">
-</a>
 
 ### **6.5. Applications Prototyping.**
 
 El prototipo interactivo de VotoChain permite recorrer las pantallas de escritorio y observar las transiciones, confirmaciones y estados previstos para el acceso y la administración de una comunidad. Complementa los wireframes, mock-ups y diagramas de flujo de la sección 6.4 mediante tres puntos de inicio definidos en Figma.
 
-**Archivo fuente:** [Votochain en Figma](https://www.figma.com/design/NqDNN3lriaVkzCQShkiPXr/Votochain?node-id=0-1). Para reproducir los recorridos, abrir el archivo en modo **Present** y seleccionar el flujo correspondiente en el panel **Flows**.
+**Archivo fuente:** Votochain en Figma — https://www.figma.com/design/NqDNN3lriaVkzCQShkiPXr/Votochain?node-id=0-1. Para reproducir los recorridos, abrir el archivo en modo **Present** y seleccionar el flujo correspondiente en el panel **Flows**.
+
+**Captura individual de la aplicación web — panel de comunidad:**
+
+![Panel de comunidad dentro del prototipo web](assets/applications_prototyping/pantallas/01-04-panel-comunidad.png)
+
+Los tres recorridos corresponden a una sola aplicación web. **Video del prototipo en Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318323_upc_edu_pe/IQCry4rUkzrVTYIeR6nOswjrASYDGEJAISL0yggopu-S_P8?e=Qfpi5Z&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
 | Flujo en Figma | Propósito | Pantalla inicial | Trazabilidad con User Stories |
 |---|---|---|---|
@@ -4828,7 +5172,7 @@ El prototipo interactivo de VotoChain permite recorrer las pantallas de escritor
 | **02 · Crear y configurar comunidad** | Detallar el registro, la política de votación, el nombramiento de una persona administradora y la activación. | P13 · Registrar comunidad | US-08, US-09 y US-10. |
 | **03 · Panel de comunidad y navegación** | Explorar la ficha de la comunidad, la edición de datos, el padrón, el detalle de un miembro y el acceso a Propuestas. | P14 · Ficha de comunidad | US-09 y US-15; consulta de información de membresía relacionada con US-13 y US-14. |
 
-Las evidencias se obtuvieron navegando el reproductor de Figma el **14/11/2026**. Las capturas se agruparon por flujo en tres láminas numeradas; las pantallas individuales se conservan en [assets/applications_prototyping/pantallas](./assets/applications_prototyping/pantallas). Cada lámina puede abrirse a tamaño completo haciendo clic en la imagen. Los datos, fechas y personas que aparecen dentro de las pantallas son los ejemplos del prototipo.
+Las evidencias se obtuvieron navegando el reproductor de Figma el **14/11/2026**. Las capturas se muestran por flujo en tres láminas numeradas; las pantallas individuales se conservan en `assets/applications_prototyping/pantallas`. Los datos, fechas y personas que aparecen dentro de las pantallas son ejemplos del prototipo.
 
 #### **6.5.1. Flujo 01 · Iniciar sesión → crear comunidad → panel**
 
@@ -4847,9 +5191,7 @@ Las evidencias se obtuvieron navegando el reproductor de Figma el **14/11/2026**
 
 **Resultado representado:** La persona comprende la continuidad entre acceso, registro y preparación de la comunidad. La creación de la comunidad y su activación son pasos diferenciados; registrar no concede administración automáticamente.
 
-<a href="./assets/applications_prototyping/flujo-01-acceso-comunidad-panel.png">
   <img src="./assets/applications_prototyping/flujo-01-acceso-comunidad-panel.png" alt="Flujo 01 del prototipo: inicio de sesión, OTP, registro, configuración, confirmación de activación y ficha de comunidad activa" width="1200">
-</a>
 
 *Figura 6.5.1. Capturas agrupadas del recorrido general de acceso, creación y llegada al panel. La configuración intermedia se amplía en la Figura 6.5.2.*
 
@@ -4870,9 +5212,7 @@ Las evidencias se obtuvieron navegando el reproductor de Figma el **14/11/2026**
 
 **Resultado representado:** La comunidad queda preparada para admitir solicitudes y futuras votaciones, con separación entre registro, reglas de votación, administración y activación. La lámina reúne ocho estados representativos del recorrido.
 
-<a href="./assets/applications_prototyping/flujo-02-crear-configurar-comunidad.png">
   <img src="./assets/applications_prototyping/flujo-02-crear-configurar-comunidad.png" alt="Flujo 02 del prototipo: registro, confirmación, definición y guardado de política, búsqueda y nombramiento de administrador, activación y comunidad activa" width="1200">
-</a>
 
 *Figura 6.5.2. Capturas agrupadas del registro y la configuración de comunidad. Lectura de izquierda a derecha y de arriba hacia abajo.*
 
@@ -4893,9 +5233,7 @@ El punto de entrada es la **Ficha de comunidad (P14)** en estado **ACTIVA**. Des
 
 **Resultado representado:** Se observa la navegación entre ficha, edición de datos, padrón y detalle de membresía. La rama de Propuestas evidencia el acceso a su destino actual; el contenido de propuestas y la emisión de voto quedan fuera de lo demostrado por este recorrido.
 
-<a href="./assets/applications_prototyping/flujo-03-panel-comunidad-navegacion.png">
   <img src="./assets/applications_prototyping/flujo-03-panel-comunidad-navegacion.png" alt="Flujo 03 del prototipo: ficha de comunidad, edición de datos, padrón de gestión, padrón oficial, detalle de miembro y estado actual de la pantalla Propuestas" width="1200">
-</a>
 
 *Figura 6.5.3. Capturas agrupadas de las ramas de navegación desde la comunidad. El acceso a Propuestas conserva el destino incompleto observado en el prototipo.*
 
@@ -4917,12 +5255,12 @@ Cada cambio deberá mantener trazabilidad entre historia de usuario o tarea téc
 
 | Actividad | Producto y modalidad | Propósito en VotoChain | Referencia o descarga |
 |---|---|---|---|
-| Project Management / Requirements Management | **Trello**, SaaS | Organizar Product Backlog, Sprint Backlog, responsables y estado de las tareas; relacionar tarjetas con los identificadores US y TS del informe. El tablero correspondiente se creará cuando comience cada sprint; aún no hay URL de tablero disponible. | [Trello](https://trello.com/) |
-| Colaboración y revisión | **GitHub**, SaaS, y **Git**, local | Alojar los cuatro repositorios, revisar pull requests y conservar historial, ramas y etiquetas. | [Organización Morocoders](https://github.com/Morocoders-Arq-9056) · [Descargar Git](https://git-scm.com/downloads) |
-| Coordinación del equipo | **Discord**, SaaS / cliente local | Reuniones de planificación, coordinación y revisión de sprint, de acuerdo con el registro de Sprint Planning 1. Los acuerdos se trasladan al backlog y al informe. | [Discord](https://discord.com/) · [Descarga](https://discord.com/download) |
-| Product Design | **Figma**, SaaS | Herramienta de referencia para mantener wireframes, mock-ups y prototipos de la landing y de la aplicación. Los exports y vínculos al archivo fuente deberán corresponder a las versiones documentadas en 6.3–6.5. | [Archivo Figma de VotoChain](https://www.figma.com/design/LsF4ObetPmO1nxwnypwJjd/Untitled--Copy-?node-id=0-1&t=SqCFZGTWia1UKp4p-1) |
-| Modelado de dominio y arquitectura | **Miro**, SaaS; **Mermaid**, definición textual | Miro para talleres y mapas colaborativos; Mermaid para diagramas versionables incluidos en Markdown. El informe contiene evidencias y diagramas derivados de estas actividades. | [Miro](https://miro.com/) · [Mermaid](https://mermaid.js.org/) |
-| Software Documentation | **Markdown en GitHub**, SaaS; **Visual Studio Code** como IDE oficial | Redactar el informe, documentación por bounded context y guías; versionar imágenes dentro de `assets/` y revisar su representación en GitHub. | [Markdown en GitHub](https://docs.github.com/en/get-started/writing-on-github) · [Descargar VS Code](https://code.visualstudio.com/Download) |
+| Project Management / Requirements Management | **Trello**, SaaS | Organizar Product Backlog, Sprint Backlog, responsables y estado de las tareas; relacionar tarjetas con los identificadores US y TS del informe. El tablero correspondiente se creará cuando comience cada sprint; aún no hay URL de tablero disponible. | Trello — https://trello.com/ |
+| Colaboración y revisión | **GitHub**, SaaS, y **Git**, local | Alojar los cuatro repositorios, revisar pull requests y conservar historial, ramas y etiquetas. | Organización Morocoders — https://github.com/Morocoders-Arq-9056 · Descargar Git — https://git-scm.com/downloads |
+| Coordinación del equipo | **Discord**, SaaS / cliente local | Reuniones de planificación, coordinación y revisión de sprint, de acuerdo con el registro de Sprint Planning 1. Los acuerdos se trasladan al backlog y al informe. | Discord — https://discord.com/ · Descarga — https://discord.com/download |
+| Product Design | **Figma**, SaaS | Herramienta de referencia para mantener wireframes, mock-ups y prototipos de la landing y de la aplicación. Los exports y vínculos al archivo fuente deberán corresponder a las versiones documentadas en 6.3–6.5. | Archivo Figma de VotoChain — https://www.figma.com/design/LsF4ObetPmO1nxwnypwJjd/Untitled--Copy-?node-id=0-1&t=SqCFZGTWia1UKp4p-1 |
+| Modelado de dominio y arquitectura | **Miro**, SaaS; **Mermaid**, definición textual | Miro para talleres y mapas colaborativos; Mermaid para diagramas versionables incluidos en Markdown. El informe contiene evidencias y diagramas derivados de estas actividades. | Miro — https://miro.com/ · Mermaid — https://mermaid.js.org/ |
+| Software Documentation | **Markdown en GitHub**, SaaS; **Visual Studio Code** como IDE oficial | Redactar el informe, documentación por bounded context y guías; versionar imágenes dentro de `assets/` y revisar su representación en GitHub. | Markdown en GitHub — https://docs.github.com/en/get-started/writing-on-github · Descargar VS Code — https://code.visualstudio.com/Download |
 
 #### **Herramientas de desarrollo, pruebas e integración**
 
@@ -4930,17 +5268,17 @@ Las versiones de bibliotecas se toman de `package.json` y de `pnpm-lock.yaml` de
 
 | Actividad | Producto / configuración identificada | Propósito y referencia |
 |---|---|---|
-| Ejecución y dependencias | **Node.js y pnpm**. El backend fija Node.js `22.23.4` en `.nvmrc` y pnpm `11.20.0` en `packageManager` y `engines`; el frontend declara `pnpm@11.20.0`. | Ejecutar herramientas y resolver dependencias con sus lockfiles. [Node.js](https://nodejs.org/en/download) · [pnpm](https://pnpm.io/installation) |
-| Software Development — API | **TypeScript**, **NestJS 12**, **TypeORM 0.3** y **PostgreSQL 16** | Implementar los 11 bounded contexts, persistencia y migraciones. El backend declara TypeScript `^6.0.2`. [TypeScript](https://www.typescriptlang.org/download/) · [NestJS](https://docs.nestjs.com/) · [TypeORM](https://typeorm.io/) · [PostgreSQL](https://www.postgresql.org/download/) |
-| Software Development — aplicación | **Next.js 16.4.2**, **React 19.3.0**, **TypeScript ^5**, **Tailwind CSS 4**, **Base UI** y **Zod** | Aplicación responsive, componentes accesibles, tokens visuales y validación del dominio. [Next.js](https://nextjs.org/docs) · [React](https://react.dev/) · [Tailwind CSS](https://tailwindcss.com/) · [Base UI](https://base-ui.com/) · [Zod](https://zod.dev/) |
-| Software Development — landing | **HTML5, CSS3 y JavaScript** | Sitio estático con traducciones ES/EN y términos; no requiere compilación ni framework. [Referencia MDN](https://developer.mozilla.org/en-US/docs/Web) |
-| Servicios locales | **Docker Engine / Docker Desktop y Docker Compose** | Ejecutar PostgreSQL `16-alpine` y Redis `7-alpine` con volúmenes separados, según `docker-compose.yml` del backend. [Docker](https://docs.docker.com/get-started/get-docker/) |
-| Entrega asíncrona | **Redis 7 y BullMQ** | Cola y worker para entrega de transacciones, con estado y reintentos controlados. [Redis](https://redis.io/docs/latest/) · [BullMQ](https://docs.bullmq.io/) |
-| Identidad y documentos | **AWS Rekognition**, **Azure AI Document Intelligence**, servicios cloud | Adaptadores de biometría y OCR presentes en backend. Su uso requiere recursos y permisos del entorno; no se presume disponibilidad por tener instalado el SDK. [AWS Rekognition](https://aws.amazon.com/rekognition/) · [Azure Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) |
-| Blockchain | **Solidity 0.8.28**, **Hardhat**, **ethers 6** y **Polygon Amoy** | Compilar contratos, ejecutar red local y preparar integración con la red de pruebas. Hardhat está configurado, pero su subproyecto no declara todavía las dependencias necesarias para reproducir la compilación. [Solidity](https://docs.soliditylang.org/) · [Hardhat](https://hardhat.org/docs) · [ethers](https://docs.ethers.org/v6/) · [Polygon](https://docs.polygon.technology/) |
-| Software Testing | **Vitest**, **Cucumber**, **Testing Library**, **jsdom**, **Supertest** y **Testcontainers** | Pruebas unitarias y de componentes; pruebas HTTP y de persistencia del backend. Para el Sprint 1 se incorporan cuatro archivos `.feature` de Web Services, sus Steps y `pnpm run test:bdd`; ejecutarlos requiere datos y servicios configurados. [Vitest](https://vitest.dev/) · [Cucumber](https://cucumber.io/docs/) · [Testing Library](https://testing-library.com/) · [Supertest](https://github.com/forwardemail/supertest) · [Testcontainers](https://node.testcontainers.org/) |
-| Calidad y contratos | **ESLint**, **Oxlint**, **Prettier** y **Swagger/OpenAPI** | ESLint verifica el frontend y sus dependencias entre capas; Oxlint revisa backend; Prettier define su formato. Swagger documenta la API desde el código. [ESLint](https://eslint.org/) · [Oxlint](https://oxc.rs/docs/guide/usage/linter) · [Prettier](https://prettier.io/) · [OpenAPI en NestJS](https://docs.nestjs.com/openapi/introduction) |
-| Software Deployment | **Google Cloud**, plataforma objetivo del capítulo IV; **GitHub** para conservar revisiones y evidencias | Preparar ambientes y registrar versiones desplegadas. No se identificaron pipelines ni manifiestos que acrediten actualmente un despliegue automatizado en GCP. [Google Cloud](https://cloud.google.com/) |
+| Ejecución y dependencias | **Node.js y pnpm**. El backend fija Node.js `22.23.4` en `.nvmrc` y pnpm `11.20.0` en `packageManager` y `engines`; el frontend declara `pnpm@11.20.0`. | Ejecutar herramientas y resolver dependencias con sus lockfiles. Node.js — https://nodejs.org/en/download · pnpm — https://pnpm.io/installation |
+| Software Development — API | **TypeScript**, **NestJS 12**, **TypeORM 0.3** y **PostgreSQL 16** | Implementar los 11 bounded contexts, persistencia y migraciones. El backend declara TypeScript `^6.0.2`. TypeScript — https://www.typescriptlang.org/download/ · NestJS — https://docs.nestjs.com/ · TypeORM — https://typeorm.io/ · PostgreSQL — https://www.postgresql.org/download/ |
+| Software Development — aplicación | **Next.js 16.4.2**, **React 19.3.0**, **TypeScript ^5**, **Tailwind CSS 4**, **Base UI** y **Zod** | Aplicación responsive, componentes accesibles, tokens visuales y validación del dominio. Next.js — https://nextjs.org/docs · React — https://react.dev/ · Tailwind CSS — https://tailwindcss.com/ · Base UI — https://base-ui.com/ · Zod — https://zod.dev/ |
+| Software Development — landing | **HTML5, CSS3 y JavaScript** | Sitio estático con traducciones ES/EN y términos; no requiere compilación ni framework. Referencia MDN — https://developer.mozilla.org/en-US/docs/Web |
+| Servicios locales | **Docker Engine / Docker Desktop y Docker Compose** | Ejecutar PostgreSQL `16-alpine` y Redis `7-alpine` con volúmenes separados, según `docker-compose.yml` del backend. Docker — https://docs.docker.com/get-started/get-docker/ |
+| Entrega asíncrona | **Redis 7 y BullMQ** | Cola y worker para entrega de transacciones, con estado y reintentos controlados. Redis — https://redis.io/docs/latest/ · BullMQ — https://docs.bullmq.io/ |
+| Identidad y documentos | **AWS Rekognition**, **Azure AI Document Intelligence**, servicios cloud | Adaptadores de biometría y OCR presentes en backend. Su uso requiere recursos y permisos del entorno; no se presume disponibilidad por tener instalado el SDK. AWS Rekognition — https://aws.amazon.com/rekognition/ · Azure Document Intelligence — https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence |
+| Blockchain | **Solidity 0.8.28**, **Hardhat**, **ethers 6** y **Polygon Amoy** | Compilar contratos, ejecutar red local y preparar integración con la red de pruebas. Hardhat está configurado, pero su subproyecto no declara todavía las dependencias necesarias para reproducir la compilación. Solidity — https://docs.soliditylang.org/ · Hardhat — https://hardhat.org/docs · ethers — https://docs.ethers.org/v6/ · Polygon — https://docs.polygon.technology/ |
+| Software Testing | **Vitest**, **Cucumber**, **Testing Library**, **jsdom**, **Supertest** y **Testcontainers** | Pruebas unitarias y de componentes; pruebas HTTP y de persistencia del backend. Para el Sprint 1 se incorporan cuatro archivos `.feature` de Web Services, sus Steps y `pnpm run test:bdd`; ejecutarlos requiere datos y servicios configurados. Vitest — https://vitest.dev/ · Cucumber — https://cucumber.io/docs/ · Testing Library — https://testing-library.com/ · Supertest — https://github.com/forwardemail/supertest · Testcontainers — https://node.testcontainers.org/ |
+| Calidad y contratos | **ESLint**, **Oxlint**, **Prettier** y **Swagger/OpenAPI** | ESLint verifica el frontend y sus dependencias entre capas; Oxlint revisa backend; Prettier define su formato. Swagger documenta la API desde el código. ESLint — https://eslint.org/ · Oxlint — https://oxc.rs/docs/guide/usage/linter · Prettier — https://prettier.io/ · OpenAPI en NestJS — https://docs.nestjs.com/openapi/introduction |
+| Software Deployment | **Google Cloud**, plataforma objetivo del capítulo IV; **GitHub** para conservar revisiones y evidencias | Preparar ambientes y registrar versiones desplegadas. No se identificaron pipelines ni manifiestos que acrediten actualmente un despliegue automatizado en GCP. Google Cloud — https://cloud.google.com/ |
 
 #### **Preparación reproducible del entorno**
 
@@ -4960,10 +5298,10 @@ GitHub es la plataforma de colaboración y Git es el sistema de control de versi
 
 | Unidad | Repositorio GitHub | Artefactos bajo control de versiones |
 |---|---|---|
-| Informe del proyecto | [votochain-project-document](https://github.com/Morocoders-Arq-9056/votochain-project-document) | `README.md`, referencias, diagramas, imágenes y evidencias en `assets/`. |
-| Landing page | [votochain-web-landing](https://github.com/Morocoders-Arq-9056/votochain-web-landing) | `index.html`, `terms.html`, `styles.css`, `app.js` y recursos estáticos. |
-| Aplicación web | [votochain-web-frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend) | `app/`, `components/`, `lib/`, pruebas `*.test.ts(x)`, configuración y lockfile. |
-| Web Services y contratos blockchain | [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend) | `src/`, `test/`, `docs/`, migraciones, configuración y `contracts/`. Las especificaciones BDD se encuentran en `test/features/*.feature`, con Steps en `test/steps/`. |
+| Informe del proyecto | votochain-project-document — https://github.com/Morocoders-Arq-9056/votochain-project-document | `README.md`, referencias, diagramas, imágenes y evidencias en `assets/`. |
+| Landing page | votochain-web-landing — https://github.com/Morocoders-Arq-9056/votochain-web-landing | `index.html`, `terms.html`, `styles.css`, `app.js` y recursos estáticos. |
+| Aplicación web | votochain-web-frontend — https://github.com/Morocoders-Arq-9056/votochain-web-frontend | `app/`, `components/`, `lib/`, pruebas `*.test.ts(x)`, configuración y lockfile. |
+| Web Services y contratos blockchain | votochain-api-backend — https://github.com/Morocoders-Arq-9056/votochain-api-backend | `src/`, `test/`, `docs/`, migraciones, configuración y `contracts/`. Las especificaciones BDD se encuentran en `test/features/*.feature`, con Steps en `test/steps/`. |
 
 **Estado de las pruebas de aceptación del Sprint 1:** el backend contiene pruebas TypeScript `*.spec.ts` y `*.e2e-spec.ts`, además de `authentication.feature`, `verification.feature`, `account-recovery.feature` y `community.feature`, etiquetadas con las US-04 a US-08. US-01 a US-03 son historias de la Landing Page y requieren evidencia de pruebas del producto web, fuera de las features del API. Cucumber se invoca con `pnpm run test:bdd`, selecciona `@sprint-1` y carga los Steps de `test/steps/`. La ejecución funcional registrada finalizó con **20 escenarios y 80 pasos aprobados**; la captura se incluye en 7.1.3. La relación detallada de pruebas con las US del sprint y sus resultados debe documentarse en 7.2.1.4.
 
@@ -4983,7 +5321,7 @@ Para identificar una entrega conjunta se registran los SHA concretos de los repo
 
 #### **Convenciones de mensajes de commit**
 
-El equipo confirma que utiliza [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) con la estructura `<type>[optional scope][!]: <description>`. Los mensajes registrados incluyen tipos como `feat`, `fix`, `docs` y `test`; los ejemplos siguientes ilustran la convención.
+El equipo confirma que utiliza Conventional Commits 1.0.0 — https://www.conventionalcommits.org/en/v1.0.0/ con la estructura `<type>[optional scope][!]: <description>`. Los mensajes registrados incluyen tipos como `feat`, `fix`, `docs` y `test`; los ejemplos siguientes ilustran la convención.
 
 | Tipo | Uso | Ejemplo |
 |---|---|---|
@@ -5007,14 +5345,14 @@ Se utilizan UTF-8, sangría de dos espacios en TypeScript/JavaScript/JSON, nombr
 
 | Lenguaje / artefacto | Convenciones adoptadas | Referencia y aplicación |
 |---|---|---|
-| **TypeScript / JavaScript** | `PascalCase` para tipos y clases; `camelCase` para funciones, métodos, propiedades y variables; `UPPER_SNAKE_CASE` para constantes globales y tokens de inyección. Preferir `const`, usar `let` cuando exista reasignación, evitar `var` y tipos `any` sin justificación; validar datos en límites de entrada. | [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html), adaptada a los formatos y arquitectura locales. |
+| **TypeScript / JavaScript** | `PascalCase` para tipos y clases; `camelCase` para funciones, métodos, propiedades y variables; `UPPER_SNAKE_CASE` para constantes globales y tokens de inyección. Preferir `const`, usar `let` cuando exista reasignación, evitar `var` y tipos `any` sin justificación; validar datos en límites de entrada. | Google TypeScript Style Guide — https://google.github.io/styleguide/tsguide.html, adaptada a los formatos y arquitectura locales. |
 | **Backend NestJS** | Archivos en `kebab-case` con sufijo de responsabilidad: `vote.aggregate.ts`, `cast-vote.command.ts`, `votes.controller.ts`, `vote.orm-entity.ts`. Clases en `PascalCase`. Mantener dominio, aplicación, interfaces e infraestructura por bounded context; acceder a otros contextos mediante sus fachadas/ACL. Conservar extensiones `.js` en imports ESM según el patrón existente. | Guías de implementación en `docs/Bounded Contexts/`; `.prettierrc` declara comillas simples y coma final; `oxlint.json` y `tsconfig*.json` definen las verificaciones reales. |
-| **React / TSX** | Componentes y archivos de componentes en `PascalCase`, hooks con prefijo `use`, props tipadas e imports directos sin barrels de componentes cliente. Separar Server Actions y composición de la presentación. | `AGENTS.md` del frontend y [React](https://react.dev/learn). Atomic Design: `atoms`, `molecules`, `organisms`, `templates`. |
-| **HTML5** | Elementos semánticos, títulos jerárquicos, atributos e IDs descriptivos en inglés para nuevo código; `label` asociado a cada control, botones para acciones y enlaces para navegación. ARIA complementa la semántica nativa. | [MDN HTML](https://developer.mozilla.org/en-US/docs/Web/HTML). Conservar IDs existentes cuando sean destinos de enlaces. |
-| **CSS3 / Tailwind CSS** | Clases CSS en `kebab-case`, custom properties semánticas y estilos responsive. En frontend, los valores visuales se definen en los tokens de `app/globals.css` y se reutilizan desde los componentes. | VDS de 6.1 y [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS). Evitar colores y valores visuales arbitrarios fuera de los tokens. |
-| **Solidity** | Contratos, structs, eventos y errores en `PascalCase`; funciones y variables en `camelCase`; constantes en `UPPER_SNAKE_CASE`. Declarar licencia SPDX, pragma, visibilidad y NatSpec en interfaces públicas. | [Solidity Style Guide](https://docs.soliditylang.org/en/latest/style-guide.html). Compilador configurado: `0.8.28`. |
+| **React / TSX** | Componentes y archivos de componentes en `PascalCase`, hooks con prefijo `use`, props tipadas e imports directos sin barrels de componentes cliente. Separar Server Actions y composición de la presentación. | `AGENTS.md` del frontend y React — https://react.dev/learn. Atomic Design: `atoms`, `molecules`, `organisms`, `templates`. |
+| **HTML5** | Elementos semánticos, títulos jerárquicos, atributos e IDs descriptivos en inglés para nuevo código; `label` asociado a cada control, botones para acciones y enlaces para navegación. ARIA complementa la semántica nativa. | MDN HTML — https://developer.mozilla.org/en-US/docs/Web/HTML. Conservar IDs existentes cuando sean destinos de enlaces. |
+| **CSS3 / Tailwind CSS** | Clases CSS en `kebab-case`, custom properties semánticas y estilos responsive. En frontend, los valores visuales se definen en los tokens de `app/globals.css` y se reutilizan desde los componentes. | VDS de 6.1 y MDN CSS — https://developer.mozilla.org/en-US/docs/Web/CSS. Evitar colores y valores visuales arbitrarios fuera de los tokens. |
+| **Solidity** | Contratos, structs, eventos y errores en `PascalCase`; funciones y variables en `camelCase`; constantes en `UPPER_SNAKE_CASE`. Declarar licencia SPDX, pragma, visibilidad y NatSpec en interfaces públicas. | Solidity Style Guide — https://docs.soliditylang.org/en/latest/style-guide.html. Compilador configurado: `0.8.28`. |
 | **SQL / TypeORM** | Tablas y columnas en `snake_case` mediante `SnakeNamingStrategy`; clases de entidad en `PascalCase`; cambios de esquema mediante migraciones versionadas con identificador temporal y descripción. No modificar una migración ya aplicada en un ambiente compartido. | Configuración TypeORM y migraciones de `src/migrations/`. |
-| **Gherkin** | Archivos `kebab-case.feature`, keywords y escenarios en inglés; una capacidad por `Feature` y un comportamiento por `Scenario`. Separar precondiciones (`Given`), acción (`When`) y resultado observable (`Then`). Usar `Scenario Outline` sólo para variantes con estructura común. | [Cucumber: Writing better Gherkin](https://cucumber.io/docs/bdd/better-gherkin/). El Sprint 1 dispone de cuatro features de Web Services y sus Steps; la ejecución funcional aprobó sus 20 escenarios y 80 pasos, como muestra la Figura 7.1.3-1. |
+| **Gherkin** | Archivos `kebab-case.feature`, keywords y escenarios en inglés; una capacidad por `Feature` y un comportamiento por `Scenario`. Separar precondiciones (`Given`), acción (`When`) y resultado observable (`Then`). Usar `Scenario Outline` sólo para variantes con estructura común. | Cucumber: Writing better Gherkin — https://cucumber.io/docs/bdd/better-gherkin/. El Sprint 1 dispone de cuatro features de Web Services y sus Steps; la ejecución funcional aprobó sus 20 escenarios y 80 pasos, como muestra la Figura 7.1.3-1. |
 | **Markdown / JSON / YAML** | Encabezados consistentes, enlaces relativos comprobables, imágenes con texto alternativo y recursos versionados. JSON válido sin comentarios; YAML con espacios, sin tabulaciones. | Convenciones del informe y configuración de cada repositorio. No incluir secretos ni evidencias con datos personales sin anonimizar. |
 
 La ejecución de `corepack pnpm test:bdd` seleccionó las pruebas etiquetadas para Sprint 1 y finalizó sin fallos: 20 escenarios y 80 pasos aprobados.
@@ -5096,13 +5434,13 @@ La configuración actual introduce dos precisiones frente al diagrama previo: la
 
 #### **Deployment Diagram del C4 Model**
 
-**Ambiente representado: integración objetivo en GCP, con Polygon Amoy como red de pruebas.** Los nodos cloud muestran la distribución prevista; no acreditan recursos activos. Se representan instancias de aplicaciones y sus nodos de ejecución, conforme al [C4 Deployment Diagram](https://c4model.com/diagrams/deployment).
+**Ambiente representado: integración objetivo en GCP, con Polygon Amoy como red de pruebas.** Los nodos cloud muestran la distribución prevista; no acreditan recursos activos. Se representan instancias de aplicaciones y sus nodos de ejecución, conforme al C4 Deployment Diagram — https://c4model.com/diagrams/deployment.
 
 ![Diagrama C4 de despliegue objetivo de VotoChain en GCP, exportado desde Visual Paradigm](assets/architecture/votochain-deployment.png)
 
 **Figura 7.1.4-1.** Distribución de las unidades desplegables de VotoChain en el ambiente de integración objetivo. Artifact Registry y Secret Manager son servicios de soporte del diseño previo; su incorporación a la configuración ejecutable sigue pendiente.
 
-La imagen corresponde a la exportación proporcionada desde Visual Paradigm. Las fuentes editables se conservan en [YAML](assets/architecture/votochain-deployment.yaml) y [PlantUML](assets/architecture/votochain-deployment.puml), con las declaraciones compatibles corregidas. El YAML es un modelo documental propio que incluye el código PlantUML; no es un manifiesto de GCP ni un esquema de importación C4 nativo verificado. Para editar el diagrama, abrir el [editor PlantUML / VPasCode](https://www.visual-paradigm.com/features/plantuml-editor/) y pegar el contenido del archivo `.puml`, que utiliza C4-PlantUML.
+La imagen corresponde a la exportación proporcionada desde Visual Paradigm. Las fuentes editables se conservan en YAML (`assets/architecture/votochain-deployment.yaml`) y PlantUML (`assets/architecture/votochain-deployment.puml`), con las declaraciones compatibles corregidas. El YAML es un modelo documental propio que incluye el código PlantUML; no es un manifiesto de GCP ni un esquema de importación C4 nativo verificado. Para editar el diagrama, abrir el editor PlantUML / VPasCode — https://www.visual-paradigm.com/features/plantuml-editor/ y pegar el contenido del archivo `.puml`, que utiliza C4-PlantUML.
 
 #### **Ambientes y estado de configuración**
 
@@ -5169,7 +5507,7 @@ pnpm start
 
 Definir `NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1` y `USE_MOCK_API=false` antes de construir. Para publicación, sustituir la URL por la del ambiente de destino y reconstruir. Validar con el backend el registro y login con contraseña antes de aceptar este flujo como operativo. El panel de padrón y la selección de un adaptador fake para membresías deben constar como limitaciones del incremento evaluado.
 
-**Landing — carpeta `votochain-web-landing`:** comprobar `node --check app.js`, conservar `index.html`, `terms.html`, `styles.css`, `app.js` y `assets/` en la raíz de `main` y abrir [la URL publicada en GitHub Pages](https://morocoders-arq-9056.github.io/votochain-web-landing/) por HTTPS. La captura de `Settings → Pages` facilitada por el equipo muestra `Deploy from a branch`, `main`, `/(root)` y `Enforce HTTPS`; [Actions](./assets/LandingPageDeploy.png) registra tres ejecuciones exitosas de `pages-build-deployment` sobre `main` (6 y 8 de octubre de 2026). La publicación debe comprobar cambio de idioma, enlaces legales, carga de imágenes y navegación móvil. El enlace de ingreso todavía apunta a `#inicio` y deberá enlazarse con la aplicación publicada; el formulario requiere un mecanismo real de recepción antes de anunciar envío efectivo.
+**Landing — carpeta `votochain-web-landing`:** comprobar `node --check app.js`, conservar `index.html`, `terms.html`, `styles.css`, `app.js` y `assets/` en la raíz de `main` y abrir la URL publicada en GitHub Pages — https://morocoders-arq-9056.github.io/votochain-web-landing/ por HTTPS. La captura de `Settings → Pages` facilitada por el equipo muestra `Deploy from a branch`, `main`, `/(root)` y `Enforce HTTPS`; ![Actions](./assets/LandingPageDeploy.png) registra tres ejecuciones exitosas de `pages-build-deployment` sobre `main` (6 y 8 de octubre de 2026). La publicación debe comprobar cambio de idioma, enlaces legales, carga de imágenes y navegación móvil. El enlace de ingreso todavía apunta a `#inicio` y deberá enlazarse con la aplicación publicada; el formulario requiere un mecanismo real de recepción antes de anunciar envío efectivo.
 
 ![Tres ejecuciones exitosas del despliegue de la Landing Page en GitHub Actions](./assets/LandingPageDeploy.png)
 
@@ -5189,7 +5527,7 @@ Este procedimiento establece los pasos y condiciones de publicación de cada pro
 
 ## **7.2. Solution Implementation.**
 
-Alcance TF: sprints e implementación en roadmap del backend; esta sección se completa con planning/backlog/evidencias por sprint o se retira si excede el alcance.
+Alcance del TB2: esta sección documenta el Sprint 1 con corte al 14/11/2026: informe `01bd26f`, backend `b7d625b`, frontend `90a1d22` y landing `77f8a09`. Las comprobaciones posteriores sobre esas versiones se identifican con su fecha de ejecución.
 
 ### **7.2.1. Sprint 1**
 
@@ -5208,13 +5546,13 @@ A continuacion se encuentra el sprint planning orientado a nuestro primer sprint
 | Sprint 0 Review Summary | No aplica por ser este el primer sprint a trabajar. No existen resultador previos de producto ni feedback de Product Owner. La linea base es la arquitectura C4 aprobado. |
 | Sprint 0 Retrospective Summary | No aplica por ser el primer sprint. Como forma de trabajo se acordo **GitFlow + Convetional Commits + feeature branches + rebase antes de merge a main** como forma de trabajo |
 | **Sprint Goal & User Stories** |  |
-| Sprint 1 Goal | **Nuestro enfoque está en** lograr que un visitante se convierta en persona verificada por código y que una comunidad quede activa con politica para recibir miembros en el sprint 2 **Creemos que esto ofrece** una visión clara de las funciones esenciales de la aplicación, con la pagina web pública de acceso y con acceso directo al inicio de sesión de forma funcional  **Esto se confirmará cuando** el 100% de los Done Criteria S01 esten en verde en stagging, el flujo sign-up -> sign in -> answer OTP -> community + policy sea demostrable en video y Swagger responda en la URL pública. |
+| Sprint 1 Goal | **Nuestro enfoque está en** lograr que un visitante se convierta en una persona verificada por código y que una comunidad quede activa con una política para recibir miembros. **Esto se confirmará cuando** se cumplan los criterios S01 en staging, el flujo de registro, acceso, verificación y configuración de comunidad sea demostrable en video y Swagger responda en una URL pública. Estos son criterios de aceptación, no resultados acreditados. |
 | Sprint 1 Velocity | 38 Story Points.  |
 | Sum of Story Points | 38 Story Points correspondientes a US01-US08. Sin incluir aun las Technical Stories en la suma. |
 
 #### **7.2.1.2. Sprint Backlog 1.**
 
-Para este primer Sprint, nuestro objetivo principal es desarrollar la **Landing Page de VotoChain** y desarrollar un avance del sistema base de la aplicación, asi como implementar las primeras funcionalidades. Para lograrlo, hemos creado tareas específicas para cada historia de usuario relacionada con la landing y algunas tecnicas relacionadas con el backend, las hemos asignado entre los integrantes del equipo. Además, para una mejor organización y seguimiento del Backlog, estamos utilizando la herramienta **Trello**  
+El Sprint 1 tuvo como objetivo desarrollar la **Landing Page de VotoChain** y las primeras funcionalidades de la aplicación. Trello se utilizó para asignar y dar seguimiento a las tareas. Los estados del tablero son históricos; un estado «Done» no sustituye la evidencia de ejecución.
 
 *Figura* <br>
 *Sprint 1 de VotoChain*
@@ -5222,7 +5560,7 @@ Para este primer Sprint, nuestro objetivo principal es desarrollar la **Landing 
   <img src="assets/evidencia_sprint_backlog_1.png" alt="PB" width="850">
 </p>
 
-Sprint Backlog 1 en Trello: https://trello.com/invite/b/6af8a081a686e39249e92fe5/ATTI2eaa94e361ed9fc3d5a592ca5143e41830ED0562/votochain-sprint-backlog-1 
+El Sprint Backlog 1 se gestionó en Trello; la tabla anterior conserva las tareas y estados registrados en el informe.
 
 | Sprint # | Sprint 1 |  |  |  |  |  |  |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -5478,7 +5816,7 @@ Sprint Backlog 1 en Trello: https://trello.com/invite/b/6af8a081a686e39249e92fe5
 
 El Sprint 1 compromete US-01–US-08: descubrimiento en landing, contacto, registro, verificación de correo, sesión, recuperación y registro/activación de comunidad. La revisión del **14/11/2026** identifica pruebas implementadas en backend y frontend, pero su existencia no acredita resultados aprobados. La trazabilidad siguiente se obtiene leyendo sus aserciones, no sólo sus nombres. Los commits citados son evidencia histórica de incorporación o actualización de pruebas; no prueban su ejecución durante la ventana del sprint.
 
-Repositorios de testing: [backend — test/](https://github.com/Morocoders-Arq-9056/votochain-api-backend/tree/develop/test) y [frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/tree/develop). No hay un repositorio de pruebas separado. El corte de código examinado es `f5cba27` en backend y `9cbcacb` en frontend, ambos en `develop`.
+Repositorios de pruebas: https://github.com/Morocoders-Arq-9056/votochain-api-backend/tree/b7d625b/test y frontend: https://github.com/Morocoders-Arq-9056/votochain-web-frontend/tree/90a1d22. No hay un repositorio de pruebas separado. Las ejecuciones locales iniciales usaron `f5cba27` y `9cbcacb`; la línea base de cierre incluye los cambios posteriores del 14/11 en `b7d625b` y `90a1d22`, respectivamente.
 
 ##### **Relación de pruebas existentes y alcance**
 
@@ -5497,32 +5835,42 @@ Repositorios de testing: [backend — test/](https://github.com/Morocoders-Arq-9
 | Componentes compartidos / US-01–US-07 | `components/atoms/{Button,Input,PasswordInput,OtpInput,ConsentCheckbox}.tsx` y tests existentes de Button, Input, PasswordInput y OtpInput | Controles reutilizados por formularios y accesibilidad en las pruebas disponibles. | No se identificó test específico de `ConsentCheckbox`; no se declara cobertura total de los formularios. |
 | Landing / US-01–US-03 | `app.js`, `index.html`, `terms.html` | Validación y traducciones implementadas; comprobación de sintaxis posible con Node.js. | No se identificó suite automatizada de aceptación; el formulario muestra éxito local y no envía una solicitud a un servicio. |
 
-##### **Acceptance Tests y BDD pendientes**
+##### **Pruebas de aceptación BDD**
 
-No se encontraron archivos `.feature`, Steps ni configuración de Cucumber en los repositorios examinados. Los `describe`/`it` de Vitest y las pruebas Supertest no equivalen a archivos Gherkin ejecutables. Por ello, el requisito BDD de la rúbrica permanece pendiente: deben implementarse escenarios de US-04 (registro válido/duplicado), US-05 (OTP correcto, vencido y consumido), US-06 (sesión válida/inválida), US-07 (recuperación confirmada) y US-08 (activación con/sin política), con sus Steps y reporte real. No se incluye aquí código `.feature` ficticio como evidencia de una suite inexistente. La creación de esa suite supone trabajo de implementación adicional en backend.
+La etiqueta `@sprint-1` selecciona 20 escenarios en Cucumber. Los steps y fixtures — https://github.com/Morocoders-Arq-9056/votochain-api-backend/tree/b7d625b/test/steps preparan datos y ejercitan la API. La ![captura de la ejecución del equipo](assets/PruebaTest.png), descrita en 7.1.3, registra **20 escenarios y 80 pasos aprobados**. Este resultado no acredita entrega real de correo, un recorrido completo en navegador ni la suite HTTP de Vitest; son comprobaciones distintas.
+
+| US | Feature | Comportamiento comprobado |
+|---|---|---|
+| US-04, US-06 | `authentication.feature` | Registro, contraseña inválida, duplicados, inicio, reemplazo y cierre de sesión. |
+| US-05 | `verification.feature` | Apertura y confirmación del desafío; rechazo por código incorrecto, expiración o falta de permiso de contacto. |
+| US-07 | `account-recovery.feature` | Solicitud de recuperación, restablecimiento con desafío confirmado, rechazo sin confirmación y cambio de correo. |
+| US-08 | `community.feature` | Registro de comunidad, consulta de estado y activación con o sin política de votación. |
+
+`voting.feature` no tiene la etiqueta `@sprint-1`; su existencia en la línea base no acredita ejecución de escenarios de votación en este sprint.
 
 ##### **Commits verificables relacionados con testing**
 
 | Repository | Branch examinada | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend) | develop | [81ef7f3](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/81ef7f3) | `feat(iam): classic-login with 10..16 policy and scrypt hash` | Sin cuerpo; actualiza pruebas IAM y persistencia junto con el cambio de autenticación. | 10/11/2026 |
-| votochain-api-backend | develop | [2234b2a](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/2234b2a) | `feat(core): verification recovery, voting acl and cross-context fixes` | Sin cuerpo; incorpora/actualiza pruebas de recuperación y flujos HTTP. | 10/11/2026 |
-| votochain-api-backend | develop | [6bd5288](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/6bd5288) | `feat(verification): challenge elapsed guard, consumer ACLs and real consent gate` | Incluye pruebas del agregado de desafío y su vencimiento, además del gate de consentimiento. Resumen del cuerpo. | 15/10/2026 |
-| votochain-api-backend | develop | [b9dcabf](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/b9dcabf) | `test(e2e): realign IAM persistence spec to the current model` | Ajusta el round-trip de roles al modelo persistido y retira la relación eliminada. Resumen del cuerpo. | 02/10/2026 |
-| [votochain-web-frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend) | develop | [e30bbb6](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/e30bbb6) | `feat(auth): add login register otp domain and ports` | Sin cuerpo; incluye pruebas de invariantes OTP. | 10/11/2026 |
-| votochain-web-frontend | develop | [b1cd9ca](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/b1cd9ca) | `feat(infra): add auth otp http and fake adapters` | Sin cuerpo; incluye tests de adaptadores y mapeo de errores. | 10/11/2026 |
-| votochain-web-frontend | develop | [2c68754](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/2c68754) | `feat(ui): add auth identity voting templates organisms and design tokens` | Sin cuerpo; incluye pruebas del formulario de nuevo secreto y componentes. | 10/11/2026 |
+| votochain-api-backend — https://github.com/Morocoders-Arq-9056/votochain-api-backend | develop | 81ef7f3 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/81ef7f3 | `feat(iam): classic-login with 10..16 policy and scrypt hash` | Sin cuerpo; actualiza pruebas IAM y persistencia junto con el cambio de autenticación. | 10/11/2026 |
+| votochain-api-backend | develop | 2234b2a — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/2234b2a | `feat(core): verification recovery, voting acl and cross-context fixes` | Sin cuerpo; incorpora/actualiza pruebas de recuperación y flujos HTTP. | 10/11/2026 |
+| votochain-api-backend | develop | 6bd5288 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/6bd5288 | `feat(verification): challenge elapsed guard, consumer ACLs and real consent gate` | Incluye pruebas del agregado de desafío y su vencimiento, además del gate de consentimiento. Resumen del cuerpo. | 15/10/2026 |
+| votochain-api-backend | develop | b9dcabf — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/b9dcabf | `test(e2e): realign IAM persistence spec to the current model` | Ajusta el round-trip de roles al modelo persistido y retira la relación eliminada. Resumen del cuerpo. | 02/10/2026 |
+| votochain-api-backend | develop | 1ff3bcf — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/1ff3bcf | `test(bdd): add Cucumber feature specs and API steps` | Añade especificaciones Gherkin y pasos de API. | 14/11/2026 |
+| votochain-api-backend | develop | ca55bc3 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/ca55bc3 | `test(api): add sprint one BDD coverage and fixtures` | Amplía la cobertura BDD del Sprint 1 e incorpora fixtures. | 14/11/2026 |
+| votochain-web-frontend — https://github.com/Morocoders-Arq-9056/votochain-web-frontend | develop | e30bbb6 — https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/e30bbb6 | `feat(auth): add login register otp domain and ports` | Sin cuerpo; incluye pruebas de invariantes OTP. | 10/11/2026 |
+| votochain-web-frontend | develop | b1cd9ca — https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/b1cd9ca | `feat(infra): add auth otp http and fake adapters` | Sin cuerpo; incluye tests de adaptadores y mapeo de errores. | 10/11/2026 |
+| votochain-web-frontend | develop | 2c68754 — https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/2c68754 | `feat(ui): add auth identity voting templates organisms and design tokens` | Sin cuerpo; incluye pruebas del formulario de nuevo secreto y componentes. | 10/11/2026 |
 
 La columna Branch identifica la rama local donde se inspeccionó el commit; no presume el nombre de la rama original que lo creó.
 
-##### **Ejecución reproducible y capturas**
+##### **Reproducción de pruebas**
 
-Ejecutar en PowerShell, guardando para cada captura la fecha, SHA, comando y resumen completo de tests aprobados/fallidos/omitidos. Un fallo de instalación o arranque es un bloqueo de ambiente y no un resultado de las aserciones.
+Ejecutar desde la raíz del repositorio indicado en cada bloque. Un fallo de instalación o arranque es un bloqueo de entorno, no un resultado de las aserciones.
 
 **Backend — unitarias del Sprint 1:**
 
 ```powershell
-Set-Location 'C:\Users\jhect\OneDrive\Documentos\GitHub\emergentes\votochain-api-backend'
 pnpm install --frozen-lockfile
 git rev-parse --short HEAD
 pnpm exec vitest run test/unit/verification/aggregates/verification-challenge.aggregate.spec.ts --reporter=verbose
@@ -5542,7 +5890,6 @@ pnpm exec vitest run --config vitest.config.e2e.ts test/iam-persistence.e2e-spec
 **Frontend — subconjunto relacionado con acceso y recuperación:**
 
 ```powershell
-Set-Location 'C:\Users\jhect\OneDrive\Documentos\GitHub\emergentes\votochain-web-frontend'
 pnpm install --frozen-lockfile
 git rev-parse --short HEAD
 pnpm exec vitest run lib/domain/otp/otp.vo.test.ts lib/infrastructure/api/otp.client.test.ts lib/infrastructure/api/auth.client.test.ts lib/infrastructure/api/access-error-mapping.test.ts components/organisms/NewSecretForm.test.tsx --reporter=verbose
@@ -5550,7 +5897,7 @@ pnpm exec vitest run lib/domain/otp/otp.vo.test.ts lib/infrastructure/api/otp.cl
 pnpm test --reporter=verbose
 ```
 
-Guardar capturas como `sprint-01-backend-unit.png`, `sprint-01-backend-http.png`, `sprint-01-backend-persistence.png` y `sprint-01-frontend-tests.png` dentro de `assets/` cuando se obtengan. Actualmente no se enlazan imágenes inexistentes. En la suite de persistencia, configurar también `DB_*` como variables de la consola: ese archivo consulta `process.env` directamente y no carga `.env` por sí mismo. El Compose usa su propia configuración; levantarlo no cambia automáticamente las variables de la consola.
+La suite de persistencia lee `DB_*` de las variables de la consola, no de `.env`. Docker Compose no exporta esas variables a la consola.
 
 **Resultado observado el 14/11/2026:** la suite completa del frontend se ejecutó con Vitest 5.0.5: **35 archivos aprobados, 1 fallido; 146 tests aprobados y 1 fallido, de 147; duración 55,88 s**. El fallo corresponde a `components/atoms/Textarea.test.tsx`, caso “marca el estado inválido cuando hay error”, por timeout de 5000 ms. No se ha determinado su causa ni se modificó el test para ocultar el fallo. Las dependencias locales del frontend se instalaron automáticamente durante la preparación de esa ejecución, sin cambios en sus archivos versionados. El intento de backend terminó antes de ejecutar aserciones porque no existe `node_modules` y `vitest` no está disponible; su estado es **bloqueado por preparación del entorno**, no aprobado ni fallido funcionalmente.
 
@@ -5572,9 +5919,9 @@ El incremento implementado incluye la landing bilingüe con información, térmi
 |---|---|---|---|
 | US-01–US-02 / landing | `votochain-web-landing/index.html` | Hero, navegación, funcionamiento, privacidad y cambio ES/EN en navegador. | Capturas locales de portada, funcionamiento y cambio de idioma obtenidas; privacidad pendiente de captura. |
 | US-03 / contacto | `#contacto` | Validación de campos y consentimiento; mensaje final identificado como demostración local. | No existe transmisión efectiva de la solicitud; no afirmar recepción por el equipo. |
-| US-04 / registro | `/registro` | Datos de ejemplo, validación y transición posterior. | Frontend no envía la contraseña requerida por el backend actual; integración bloqueada hasta alinear contratos. |
+| US-04 / registro | `/registro` | Datos de ejemplo, validación y transición posterior. | El adaptador de la línea base envía correo y contraseña después de 90a1d22 — https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/90a1d22; la captura corresponde al modo simulado. |
 | US-05 / OTP | `/verificar-correo`, `/solicitar-codigo`, `/ingresar-codigo` | Desafío vigente, error recuperable y confirmación real. | Hay UI y adaptador; correo backend `LogOnly`, entrega real pendiente. |
-| US-06 / acceso y cuenta | `/login`, `/cuenta` | Sesión iniciada y estado de cuenta; cierre de sesión. | Login frontend sin contraseña en el contrato actual; sesiones backend con ejecutor `Noop`. |
+| US-06 / acceso y cuenta | `/login`, `/cuenta` | Sesión iniciada y estado de cuenta; cierre de sesión. | El adaptador envía contraseña en el acceso local desde `90a1d22`. El artefacto de sesión de backend usa un adaptador `Noop`; el recorrido integrado no se acredita con la captura. |
 | US-07 / recuperación | Solicitud e ingreso de código y formulario de nuevo secreto | Cambio de secreto después de confirmar el desafío; errores visibles. | Pruebas parciales existentes; recorrido exitoso completo pendiente de demostración. |
 | US-08 / comunidad | API `/communities` y `/communities/{id}/policy` | Alta, política y cambio a `ACTIVE` mediante Swagger. | No se identificó ruta frontend de alta de comunidad entre las páginas actuales; mostrar API no sustituye la pantalla solicitada en T16. |
 
@@ -5608,30 +5955,40 @@ Las capturas se tomaron localmente el 14/11/2026. El frontend se ejecutó con `U
 
 **Figura 7.2.1.5-6.** Landing tras seleccionar el idioma inglés.
 
-**Preparación de la demostración:** servir la landing por HTTP; iniciar backend con `pnpm start:dev` y frontend con `pnpm dev` según 7.1.1. Para revisión visual aislada puede usarse `USE_MOCK_API=true`, identificando visiblemente que es un prototipo. El video del sprint deberá recorrer landing → registro → OTP → acceso/cuenta → comunidad/política, señalar los bloqueos y distinguir pasos simulados de respuestas reales. **Las capturas faltantes y la URL/duración del video siguen pendientes; no existe evidencia suficiente para declarar alcanzado todo el Sprint Goal.**
+**Verificación posterior al TB2 (02/12/2026).** Se volvieron a capturar en Brave las vistas de acceso y registro del frontend `90a1d22`, ejecutado localmente con adaptadores simulados. Son evidencia complementaria de las vistas, no de integración con la API.
+
+![Inicio de sesión de la aplicación local en Brave](assets/sprint-02-brave-login.png)
+
+**Figura 7.2.1.5-7.** Inicio de sesión en modo simulado.
+
+![Registro de la aplicación local en Brave](assets/sprint-02-brave-registro.png)
+
+**Figura 7.2.1.5-8.** Registro y consentimiento en modo simulado.
+
+**Alcance del Sprint Review:** las capturas documentan la navegación de la landing y las vistas de registro e inicio de sesión de la app en modo simulado. No se registró un enlace a un video del recorrido integrado landing → registro → OTP → acceso → comunidad y política; estas capturas no acreditan el objetivo completo.
 
 #### **7.2.1.6. Services Documentation Evidence for Sprint Review.**
 
 La API dispone de configuración Swagger/OpenAPI en `src/shared/infrastructure/documentation/openapi/configuration/swagger.setup.ts`, con tags, DTOs y anotaciones en los controladores del sprint. El 14/11/2026 se verificó que la documentación generada abre localmente y se inspeccionaron capturas de grupos de endpoints presentadas para esta revisión. Estas imágenes acreditan navegación e inventario documentado, no ejecución de operaciones. Algunos recursos de respuesta, como `ChallengeResource` y `CommunityResource`, no tienen propiedades anotadas con `@ApiProperty`; debe revisarse su representación real antes de declarar completos los esquemas. La declaración de Bearer en Swagger tampoco demuestra que exista un guard de autenticación aplicado.
 
-Repositorio: [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend). Base local propuesta en 7.1.1: `http://localhost:4000/api/v1`; [Swagger local](http://localhost:4000/api/docs). El puerto depende de `SERVER_PORT` y la documentación de `SWAGGER_PATH`; estas URLs son locales y no se ha verificado un despliegue público. En la tabla, `{id}` representa el identificador real devuelto por la operación previa; los cuerpos son JSON.
+Repositorio: votochain-api-backend — https://github.com/Morocoders-Arq-9056/votochain-api-backend. Base local propuesta en 7.1.1: `http://localhost:4000/api/v1`; Swagger local — http://localhost:4000/api/docs. El puerto depende de `SERVER_PORT` y la documentación de `SWAGGER_PATH`; estas URLs son locales y no se ha verificado un despliegue público. En la tabla, `{id}` representa el identificador real devuelto por la operación previa; los cuerpos son JSON.
 
 | US | Método y sintaxis de llamada | Parámetros / cuerpo de ejemplo | Respuesta y significado | Documentación |
 |---|---|---|---|---|
-| US-04 | `POST /api/v1/auth/sign-up` (también `POST /api/v1/users`) | `{"email":"demo@example.test","password":"S3gura-2026"}` | `201`, `UserResource`: identidad registrada, sin token ni contraseña; `400` validación y `409` duplicado. | [Swagger](http://localhost:4000/api/docs), tags `authentication` / `users` según configuración generada. |
-| US-06 | `POST /api/v1/auth/sign-in` | `{"email":"demo@example.test","password":"S3gura-2026","proofKind":"LOCAL"}` | `200`, usuario con `session: "SESSION_OPEN"`; `401` credenciales inválidas. Requiere estado de acceso habilitado. | [Swagger](http://localhost:4000/api/docs) |
-| US-06 | `POST /api/v1/auth/sign-out` | `{"email":"demo@example.test"}` | `204`, sin cuerpo; `404` usuario desconocido y `409` sin sesión abierta. | [Swagger](http://localhost:4000/api/docs) |
-| US-04–US-07 | `GET /api/v1/users/{id}` | Path `id=usr-…` | `200`, datos de usuario, correo verificado, roles y estado de sesión; `404` inexistente. | [Swagger](http://localhost:4000/api/docs) |
-| US-05 | `POST /api/v1/challenges` | `{"personId":"per-…","purpose":"email-verification"}` | `201`, desafío `OPEN`, intentos y vigencia; no devuelve código en claro. | [Swagger](http://localhost:4000/api/docs), tag `challenges`. |
-| US-07 | `POST /api/v1/challenges/by-email` | `{"email":"demo@example.test","purpose":"password-reset"}` | `201`, desafío; `404` correo desconocido, `400` formato inválido. | [Swagger](http://localhost:4000/api/docs) |
-| US-05, US-07 | `GET /api/v1/challenges/{id}` y `GET /api/v1/challenges?email=demo%40example.test&purpose=password-reset` | Path de desafío o query `purpose` y `email`/`personId`. | `200`, desafío o lista; `400` si faltan filtros del listado. | [Swagger](http://localhost:4000/api/docs) |
-| US-05 | `POST /api/v1/challenges/{id}/answers` | `{"code":"482913"}`; sustituir por el código de prueba vigente. | `200`, recurso de desafío con su estado real; `409` conflicto y `410` expiración según anotaciones del controlador. El ejemplo de código no es un OTP operativo. | [Swagger](http://localhost:4000/api/docs), tag `answers`. |
-| US-07 | `POST /api/v1/challenges/{id}/secret` | `{"newSecret":"N3ueva-2026"}`; desafío de recuperación `CONFIRMED`. | `200`, sin cuerpo útil; `404` si el desafío no permite recuperación. | [Swagger](http://localhost:4000/api/docs) |
-| US-07 | `PATCH /api/v1/users/{id}/secret` y `PATCH /api/v1/users/{id}/email` | `{"newSecret":"N3ueva-2026"}` o `{"newEmail":"otro@example.test"}`. | `200`; el cambio de correo deja pendiente su verificación. La vía PATCH directa no se documenta como si exigiera por sí misma el desafío de recuperación. | [Swagger](http://localhost:4000/api/docs) |
-| US-08 | `POST /api/v1/communities` | `{"name":"Comunidad Demo","domicile":"Lima, Peru","contact":"demo@example.test","adminPersonId":"per-…"}` | `201`, comunidad `REGISTERED` con administrador fundador y cabecera `Location`; `409` nombre duplicado. | [Swagger](http://localhost:4000/api/docs) |
-| US-08 | `PUT /api/v1/communities/{id}/policy` | `{"threshold":51,"basis":"members","majorityRule":"simple-majority"}` | `200`, comunidad con política; no cambia instantáneas de propuestas anteriores. | [Swagger](http://localhost:4000/api/docs), tag `policies`. |
-| US-08 | `PATCH /api/v1/communities/{id}/standing` | `{"standing":"ACTIVE"}` | `200`, comunidad activa; la suite espera `422` al activar sin política. Es la ruta actual de activación, no `POST .../activate` del backlog. | [Swagger](http://localhost:4000/api/docs) |
-| US-08 | `GET /api/v1/communities/{id}`, `GET .../{id}/policy`, `GET .../{id}/standing` | Path `id=com-…`. | `200`, comunidad, política o juicio de aceptación; `404` inexistente y política no definida según filtro del dominio. | [Swagger](http://localhost:4000/api/docs) |
+| US-04 | `POST /api/v1/auth/sign-up` (también `POST /api/v1/users`) | `{"email":"demo@example.test","password":"S3gura-2026"}` | `201`, `UserResource`: identidad registrada, sin token ni contraseña; `400` validación y `409` duplicado. | Swagger — http://localhost:4000/api/docs, tags `authentication` / `users` según configuración generada. |
+| US-06 | `POST /api/v1/auth/sign-in` | `{"email":"demo@example.test","password":"S3gura-2026","proofKind":"LOCAL"}` | `200`, usuario con `session: "SESSION_OPEN"`; `401` credenciales inválidas. Requiere estado de acceso habilitado. | Swagger — http://localhost:4000/api/docs |
+| US-06 | `POST /api/v1/auth/sign-out` | `{"email":"demo@example.test"}` | `204`, sin cuerpo; `404` usuario desconocido y `409` sin sesión abierta. | Swagger — http://localhost:4000/api/docs |
+| US-04–US-07 | `GET /api/v1/users/{id}` | Path `id=usr-…` | `200`, datos de usuario, correo verificado, roles y estado de sesión; `404` inexistente. | Swagger — http://localhost:4000/api/docs |
+| US-05 | `POST /api/v1/challenges` | `{"personId":"per-…","purpose":"email-verification"}` | `201`, desafío `OPEN`, intentos y vigencia; no devuelve código en claro. | Swagger — http://localhost:4000/api/docs, tag `challenges`. |
+| US-07 | `POST /api/v1/challenges/by-email` | `{"email":"demo@example.test","purpose":"password-reset"}` | `201`, desafío; `404` correo desconocido, `400` formato inválido. | Swagger — http://localhost:4000/api/docs |
+| US-05, US-07 | `GET /api/v1/challenges/{id}` y `GET /api/v1/challenges?email=demo%40example.test&purpose=password-reset` | Path de desafío o query `purpose` y `email`/`personId`. | `200`, desafío o lista; `400` si faltan filtros del listado. | Swagger — http://localhost:4000/api/docs |
+| US-05 | `POST /api/v1/challenges/{id}/answers` | `{"code":"482913"}`; sustituir por el código de prueba vigente. | `200`, recurso de desafío con su estado real; `409` conflicto y `410` expiración según anotaciones del controlador. El ejemplo de código no es un OTP operativo. | Swagger — http://localhost:4000/api/docs, tag `answers`. |
+| US-07 | `POST /api/v1/challenges/{id}/secret` | `{"newSecret":"N3ueva-2026"}`; desafío de recuperación `CONFIRMED`. | `200`, sin cuerpo útil; `404` si el desafío no permite recuperación. | Swagger — http://localhost:4000/api/docs |
+| US-07 | `PATCH /api/v1/users/{id}/secret` y `PATCH /api/v1/users/{id}/email` | `{"newSecret":"N3ueva-2026"}` o `{"newEmail":"otro@example.test"}`. | `200`; el cambio de correo deja pendiente su verificación. La vía PATCH directa no se documenta como si exigiera por sí misma el desafío de recuperación. | Swagger — http://localhost:4000/api/docs |
+| US-08 | `POST /api/v1/communities` | `{"name":"Comunidad Demo","domicile":"Lima, Peru","contact":"demo@example.test","adminPersonId":"per-…"}` | `201`, comunidad `REGISTERED` con administrador fundador y cabecera `Location`; `409` nombre duplicado. | Swagger — http://localhost:4000/api/docs |
+| US-08 | `PUT /api/v1/communities/{id}/policy` | `{"threshold":51,"basis":"members","majorityRule":"simple-majority"}` | `200`, comunidad con política; no cambia instantáneas de propuestas anteriores. | Swagger — http://localhost:4000/api/docs, tag `policies`. |
+| US-08 | `PATCH /api/v1/communities/{id}/standing` | `{"standing":"ACTIVE"}` | `200`, comunidad activa; la suite espera `422` al activar sin política. Es la ruta actual de activación, no `POST .../activate` del backlog. | Swagger — http://localhost:4000/api/docs |
+| US-08 | `GET /api/v1/communities/{id}`, `GET .../{id}/policy`, `GET .../{id}/standing` | Path `id=com-…`. | `200`, comunidad, política o juicio de aceptación; `404` inexistente y política no definida según filtro del dominio. | Swagger — http://localhost:4000/api/docs |
 
 **Ejemplos de respuestas ilustrativas basados en los recursos, no capturados de una ejecución:**
 
@@ -5662,10 +6019,10 @@ El alta identifica por separado al usuario técnico (`userId`) y a la persona (`
 
 | Repository | Branch examinada | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-| votochain-api-backend | develop | [1497195](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/1497195) | `chore(root): add postgres typeorm docker bootstrap chore(shared): add application infrastructure interceptors` | Sin cuerpo. Contiene la configuración OpenAPI examinada; no es evidencia de Swagger desplegado. | 12/09/2026 |
-| votochain-api-backend | develop | [81ef7f3](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/81ef7f3) | `feat(iam): classic-login with 10..16 policy and scrypt hash` | Sin cuerpo. Actualiza contrato y anotaciones IAM relacionadas. | 10/11/2026 |
-| votochain-api-backend | develop | [2234b2a](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/2234b2a) | `feat(core): verification recovery, voting acl and cross-context fixes` | Sin cuerpo. Incluye cambios en los controladores de recuperación. | 10/11/2026 |
-| votochain-api-backend | develop | [c4e882e](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/c4e882e) | `refactor(community): extract standing command and harden persistence` | Extrae el comando de estado y centraliza parsing/persistencia. Resumen del cuerpo. | 02/10/2026 |
+| votochain-api-backend | develop | 1497195 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/1497195 | `chore(root): add postgres typeorm docker bootstrap chore(shared): add application infrastructure interceptors` | Sin cuerpo. Contiene la configuración OpenAPI examinada; no es evidencia de Swagger desplegado. | 12/09/2026 |
+| votochain-api-backend | develop | 81ef7f3 — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/81ef7f3 | `feat(iam): classic-login with 10..16 policy and scrypt hash` | Sin cuerpo. Actualiza contrato y anotaciones IAM relacionadas. | 10/11/2026 |
+| votochain-api-backend | develop | 2234b2a — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/2234b2a | `feat(core): verification recovery, voting acl and cross-context fixes` | Sin cuerpo. Incluye cambios en los controladores de recuperación. | 10/11/2026 |
+| votochain-api-backend | develop | c4e882e — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/c4e882e | `refactor(community): extract standing command and harden persistence` | Extrae el comando de estado y centraliza parsing/persistencia. Resumen del cuerpo. | 02/10/2026 |
 
 **Verificación local de Swagger (14/11/2026):** `http://localhost:4000/api/docs` respondió correctamente usando un emulador local limitado para inicializar el servicio de Rekognition. No es un despliegue público ni habilita por sí solo todos los flujos de negocio. Las capturas revisadas muestran el inventario de usuarios, autenticación/notificaciones, consentimientos/desafíos, comunidades, membresías/propuestas, votos/biometría y billeteras/entregas. Son capturas de documentación generada, sin “Try it out” ni respuestas de operaciones.
 
@@ -5679,37 +6036,302 @@ Las siguientes capturas del Swagger local muestran los grupos de operaciones doc
 ![Swagger: votos y biometría](assets/sprint-01-swagger-votes-biometric.jpg)
 ![Swagger: billeteras y entregas](assets/sprint-01-swagger-wallets-deliveries.jpg)
 
-**Interacciones aún pendientes:** usar “Try it out” con datos sintéticos para registrar evidencia de (1) alta y rechazo de correo duplicado, (2) login/logout, (3) creación/consulta/respuesta del desafío y (4) comunidad → política → activación. Cada captura debe mostrar método, URL, cuerpo, status y respuesta. Los ejemplos de esta sección son ilustrativos y no deben presentarse como respuestas capturadas. El arranque estándar también continúa condicionado por credenciales AWS; la verificación local del 14/11 utilizó un emulador limitado de `DescribeCollection`, sólo para inicializar Swagger.
+**Verificación posterior al TB2 (02/12/2026).** Se usó Swagger en Brave, con la misma revisión del backend del corte (`b7d625b`), PostgreSQL de prueba y una simulación limitada para iniciar Rekognition. Las capturas siguientes corresponden a solicitudes ejecutadas localmente con datos ficticios; no son evidencia de publicación ni se tomaron durante la entrega.
+
+| Operación | Datos enviados | Resultado observado |
+|---|---|---|
+| `GET /api/v1` | Sin parámetros. | HTTP 200; respuesta del endpoint raíz. |
+| `POST /api/v1/auth/sign-up` | Correo y contraseña ficticios en el cuerpo JSON. | HTTP 201; devuelve los identificadores de usuario y persona, estado `REGISTERED` y correo sin verificar. |
+| `POST /api/v1/communities` | Nombre, domicilio y contacto ficticios, más el identificador de la persona registrada. | HTTP 201; comunidad `REGISTERED`, todavía sin política. |
+
+![Solicitud y respuesta HTTP 200 del endpoint raíz en Swagger](assets/tb2-verificacion-swagger-raiz.png)
+
+![Detalle de la respuesta HTTP 200 desde Swagger en Brave](assets/sprint-02-swagger-brave-respuesta.png)
+
+![Solicitud de registro con datos ficticios preparada en Swagger](assets/sprint02-swagger-signup-solicitud.png)
+
+![Solicitud y respuesta HTTP 201 del registro de usuario en Swagger](assets/tb2-verificacion-swagger-registro.png)
+
+![Solicitud y respuesta HTTP 201 del registro de comunidad en Swagger](assets/tb2-verificacion-swagger-comunidad.png)
+
+Estas capturas no acreditan el rechazo por correo duplicado, el inicio y cierre de sesión, la respuesta al desafío ni la configuración y activación de la comunidad.
 
 #### **7.2.1.7. Software Deployment Evidence for Sprint Review.**
 
+La publicación histórica acreditada es la landing en GitHub Pages — https://morocoders-arq-9056.github.io/votochain-web-landing/, desde `main`. La ![captura del despliegue](assets/LandingPageDeploy.png) conserva el registro de las ejecuciones de Pages de octubre, y 7.1.4 describe su configuración. Los registros de frontend simulado y Swagger local no acreditan el despliegue de la aplicación web ni de los servicios. No consta en esta línea base una URL de staging de esos componentes ni una dirección verificada del contrato en Amoy.
+
+**Evidencia complementaria posterior al TB2 (02/12/2026).** La landing pública se verificó en Brave después de incorporar el Video About-the-Product. El flujo `pages build and deployment #4` del commit `db13ae3` terminó con estado **Success**: https://github.com/Morocoders-Arq-9056/votochain-web-landing/actions/runs/47003398536. Estas capturas documentan la actualización de la landing, no un despliegue público del frontend ni de la API.
+
+![Resultado exitoso del flujo de publicación en GitHub Pages](assets/sprint02-deploy-github-pages.png)
+
+![Landing de VotoChain publicada en GitHub Pages, capturada en Brave](assets/sprint02-deploy-landing-publica.png)
+
 #### **7.2.1.8. Team Collaboration Insights during Sprint.**
 
+La sección inicial **Project Report Collaboration Insights** reúne las capturas de Pulse y Contributors del informe, backend y frontend correspondientes al TB2.
 
-### **7.2.X. Sprint n**
+Las métricas y capturas del TB2 registran actividad de los repositorios, no el esfuerzo ni el cumplimiento individual. El backend integró las pruebas BDD en su PR #1 y el frontend incorporó el ajuste de acceso local. En el informe, Héctor Ríos registró la configuración y el diagrama de despliegue (`3f4516d`), la entrevista VAL-01 (`114dcf9`), y las evidencias de pruebas, Swagger y ejecución local (`862870b`, `2c67d90`, `ba83f0e`), además de actualizar el Student Outcome (`f7214df`) y el Registro de Versiones (`75a80b8`). Esta atribución es documental: no le atribuye la implementación de los escenarios Cucumber ni del frontend de otros integrantes.
 
-#### **7.2.X.1. Sprint Planning n.**
+### **7.2.2. Sprint 2**
 
-#### **7.2.X.2. Sprint Backlog n.**
+El periodo de referencia del Sprint 2 es del **16/11/2026 al 03/12/2026** (UTC−05:00). Empieza el lunes siguiente a la entrega TB2 del 14/11 y abarca los cambios publicados hasta el corte del informe.
 
-#### **7.2.X.3. Development Evidence for Sprint Review.**
+#### **7.2.2.1. Sprint Planning 2.**
 
-#### **7.2.X.4. Testing Suite Evidence for Sprint Review.**
+| Sprint \# | Sprint 2 |
+| :---- | :---- |
+| **Sprint Planning Background:** | El equipo revisó los resultados del Sprint 1, las entrevistas VAL-01 a VAL-03 y las historias del Product Backlog. El segundo incremento amplía la gestión de comunidades y membresías, la privacidad, la verificación de identidad y la votación. |
+| Date | 16/11/2026 |
+| Time | 20:00 (hora de Lima) |
+| Location | Reunión virtual por Discord. |
+| Prepared By | Sebastián Rodríguez Macedo. |
+| Attendees (to planning meeting) | Ethan Aliaga Aguirre, Mathias Bueno Perales, Fabrizio Paredes Santos, Héctor Ríos Pacheco y Sebastián Rodríguez Macedo. |
+| Sprint 1 Review Summary | Se revisaron el acceso, la verificación OTP y el registro y la activación de comunidades. El informe del Sprint 1 registra 20 escenarios y 80 pasos aprobados en Cucumber. Las entrevistas identificaron mejoras en el temporizador, los intentos de OTP y la orientación posterior a la verificación. |
+| Sprint 1 Retrospective Summary | El equipo mantuvo GitFlow, Conventional Commits y ramas de funcionalidades. Para el Sprint 2 acordó revisar los contratos de API al integrar las pantallas y registrar el commit y el resultado de las pruebas. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | Ampliar la configuración inicial del Sprint 1 con la gestión de comunidades y membresías, privacidad, identidad, propuestas y voto verificable. El alcance comprende US-09 a US-28 y TS-01 a TS-04 según el Sprint Backlog 2. |
+| Sum of Story Points | 109 Story Points de historias de usuario y 29 de historias técnicas, según el Product Backlog. |
 
-#### **7.2.X.5. Execution Evidence for Sprint Review.**
+#### **7.2.2.2. Sprint Backlog 2.**
 
-#### **7.2.X.6. Services Documentation Evidence for Sprint Review.**
+Para este segundo Sprint, nuestro objetivo principal es desarrollar **las funcionalidades centrales de VotoChain**: gestión completa de comunidades y membresías, verificación biométrica de identidad, votación verificable con registro en blockchain, custodia de wallets, relay de transacciones y notificaciones. Para lograrlo, hemos creado tareas específicas para cada historia de usuario relacionada con estos módulos y las hemos asignado entre los integrantes del equipo. Además, para una mejor organización y seguimiento del Backlog, estamos utilizando la herramienta **Trello**.
 
-#### **7.2.X.7. Software Deployment Evidence for Sprint Review.**
+*Figura* <br>
+*Sprint 2 de VotoChain*
+<p align="center">
+  <img src="assets/evidencia_sprint_backlog_2.png" alt="Tablero de Trello del Sprint 2" width="850">
+</p>
 
-#### **7.2.X.8. Team Collaboration Insights during Sprint.**
+[Tablero de Trello con las listas del Sprint 1 y del Sprint 2](https://trello.com/invite/b/6af8a081a686e39249e92fe5/ATTI2eaa94e361ed9fc3d5a592ca5143e41830ED0562/votochain-sprint-backlog-1)
+
+
+| Sprint # | Sprint 2 |  |  |  |  |  |  |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| User Story |  | Work Item/Task |  |  |  |  |  |
+| Id | Title | Id | Title | Description | Estimation (Hours) | Assigned To | Status |
+| US-09 | Mantener datos y administradores de la comunidad | T17 | Implementar endpoint PUT /communities/{id} y POST/DELETE /communities/{id}/admins | Crear los comandos updateSettings, appointAdmin y removeAdmin en Community Management: actualizar configuración y gestionar administradores sin dejar la comunidad sin al menos uno. | 4 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T18 | Implementar pantallas de edición de comunidad y administradores | Desarrollar las vistas de edición de datos generales y gestión de administradores con búsqueda por correo/ID y confirmación de nombramiento. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-10 | Definir la política de votación | T19 | Implementar endpoint POST /communities/{id}/policies | Crear el comando definePolicy en Community Management: validar umbral, base y regla de mayoría, establecer política vigente y conservar historial. | 3 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T20 | Implementar pantalla de política de votación | Desarrollar el formulario de definición de política con campos de cuórum, base de cálculo y regla de mayoría, y confirmación de guardado. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-11 | Suspender, reactivar o archivar una comunidad | T21 | Implementar endpoint POST /communities/{id}/suspend, /reactivate y /archive | Crear los comandos suspend, reactivate y archive en Community Management: controlar el estado operativo e impedir nuevos procesos sin reescribir historial. | 3 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T22 | Implementar pantalla de gestión de estado de comunidad | Desarrollar las vistas de confirmación de suspensión, reactivación y archivado con indicación del estado terminal. | 2 | Ríos Pacheco, Héctor | To-do |
+| US-12 | Registrar y activar una membresía | T23 | Implementar endpoint POST /memberships y POST /memberships/{id}/activate | Crear los comandos register y activate en Membership: validar par persona-comunidad único, crear membresía solicitada y activarla al confirmar la directiva. | 5 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T24 | Implementar pantalla de solicitud de membresía | Desarrollar el formulario de solicitud de unirse a una comunidad y la vista de confirmación de activación por parte de la directiva. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-13 | Asignar unidad y rol comunitario | T25 | Implementar endpoint PUT /memberships/{id}/unit y /memberships/{id}/role | Crear los comandos assignUnit y assignRole en Membership: vincular unidad y registrar rol comunitario sin convertirlo en permiso global. | 3 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T26 | Implementar pantalla de asignación de unidad y rol | Desarrollar las vistas de edición de unidad y selección de rol comunitario dentro del detalle de membresía. | 2 | Ríos Pacheco, Héctor | To-do |
+| US-14 | Mantener el estado de una membresía | T27 | Implementar endpoints POST /memberships/{id}/delinquency, /clear, /suspend, /reinstate y /terminate | Crear los comandos markDelinquent, clearDelinquency, suspend, reinstate y terminate en Membership: reflejar morosidad, suspensión y término sin reescribir juicios congelados. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T28 | Implementar pantallas de gestión de estado de membresía | Desarrollar las vistas de confirmación de morosidad, regularización, suspensión, reincorporación y terminación con indicación de estados terminales. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-15 | Consultar padrón y determinar elegibilidad | T29 | Implementar endpoint GET /memberships?community=ACTIVE y POST /memberships/eligibility | Crear los servicios getRoster y judgeEligibility en Membership: devolver padrón activo y producir EligibilitySnapshot inmutable sin reescribir juicios anteriores. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T30 | Implementar pantalla de padrón y elegibilidad | Desarrollar la vista de padrón con filtros por estado y unidad, y la pantalla de estado de elegibilidad del miembro. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-16 | Otorgar y revocar consentimiento por alcance | T31 | Implementar endpoint POST /consents y POST /consents/{id}/revoke | Crear los comandos grant y revoke en Consent & Compliance: registrar alcance, versión y fecha, e impedir nuevos tratamientos tras revocación sin alterar hechos históricos. | 4 | Bueno Perales, Mathias | To-do |
+|  |  | T32 | Implementar pantalla de gestión de consentimientos | Desarrollar la vista de permisos por finalidad con controles de otorgamiento y revocación por alcance. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-17 | Solicitar y seguir la supresión de datos | T33 | Implementar endpoint POST /erasures y POST /erasures/{id}/confirm | Crear los comandos de solicitud y coordinación de supresión en Consent & Compliance: registrar la solicitud, coordinar con contextos propietarios y marcar completa sin afirmar borrado del ledger. | 5 | Bueno Perales, Mathias | To-do |
+|  |  | T34 | Implementar pantalla de solicitud y seguimiento de borrado | Desarrollar las vistas de solicitud de supresión con confirmación de dos pasos y seguimiento del estado por contexto propietario. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-18 | Administrar políticas de retención | T35 | Implementar endpoint POST /retentions y GET /retentions | Crear los comandos de definición y consulta de políticas de retención en Consent & Compliance: versionar reglas por categoría y conservar historial de versiones anteriores. | 3 | Bueno Perales, Mathias | To-do |
+| US-19 | Examinar documento y rostro para el enrollment | T36 | Implementar endpoint POST /examinations y POST /examinations/{id}/extraction, /comparison y /verdict | Crear los comandos del flujo de examen documental en Document OCR Provider: extraer datos, comparar rostros, producir veredicto ternario y purgar imágenes al concluir. | 5 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T37 | Implementar pantallas de captura de documento y resultado documental | Desarrollar las vistas de instrucción de posicionamiento del DNI, previsualización y estados de resultado MATCH, NO_MATCH y UNREADABLE. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-20 | Crear la referencia biométrica | T38 | Implementar endpoint POST /biometric/profiles | Crear el comando enroll en Biometric Identity Verification: crear referencia biométrica a partir de un MATCH válido no consumido, sin almacenar imágenes crudas. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T39 | Implementar pantalla de referencia biométrica | Desarrollar las vistas de confirmación de enrollment exitoso y estado cuando la referencia ya existe. | 2 | Ríos Pacheco, Héctor | To-do |
+| US-21 | Verificar presencia e identidad antes del voto | T40 | Implementar endpoint POST /biometric/attempts y POST /biometric/attempts/{id}/liveness, /comparison y /verdict | Crear los comandos del flujo de verificación en Biometric: evaluar liveness primero, luego comparación facial, y producir veredicto VERIFIED con ventana de frescura. | 5 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T41 | Implementar pantallas de prueba de vida y mi verificación | Desarrollar las vistas de instrucción de liveness con guía ovalada, indicador de progreso y estados de verificación vigente o vencida con CTA de re-verificación. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-22 | Preparar una propuesta | T42 | Implementar endpoint POST /proposals | Crear el comando draft en Voting: registrar propuesta en borrador con opciones válidas y no duplicadas, sin aceptar votos. | 3 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T43 | Implementar pantalla de creación de propuesta | Desarrollar el formulario de redacción de propuesta con opciones de votación y validación de duplicados. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-23 | Abrir y consultar propuestas | T44 | Implementar endpoint POST /proposals/{id}/open y GET /proposals | Crear el comando open en Voting: congelar política como QuorumSnapshot al abrir y exponer listado filtrable por estado sin datos de otras comunidades. | 4 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T45 | Implementar pantalla de propuestas y detalle | Desarrollar las vistas de listado de propuestas con filtros por estado y la pantalla de detalle con información del QuorumSnapshot. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-24 | Obtener autorización de voto | T46 | Implementar endpoint POST /proposals/{id}/authorizations | Crear el comando request en Voting: verificar propuesta abierta, EligibilitySnapshot y veredicto biométrico fresco para conceder autorización breve de un solo uso. | 5 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T47 | Implementar pantalla de autorización de voto | Desarrollar la vista de checklist de elegibilidad con estados de identidad verificada, membresía activa y propuesta abierta antes de habilitar el voto. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-25 | Emitir un voto sin gestionar una wallet | T48 | Implementar endpoint POST /authorizations/{id}/votes | Crear el comando cast en Voting: consumir autorización atómicamente, construir contenido EIP-712, solicitar firma a Wallet Custody y registrar intención pendiente de entrega. | 5 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T49 | Implementar pantalla de emisión de voto | Desarrollar las vistas de selección de opción, resumen de intención con confirmación de dos pasos y pantalla de voto en proceso de registro. | 4 | Ríos Pacheco, Héctor | To-do |
+| US-26 | Consultar el comprobante del voto | T50 | Implementar endpoint GET /proposals/{id}/receipt y GET /votes/{id}/proof | Crear los servicios getReceipt y getProof en Voting: exponer el recorrido del voto por estados y la referencia verificable de transacción sin revelar secretos criptográficos. | 3 | Bueno Perales, Mathias | To-do |
+|  |  | T51 | Implementar pantalla de comprobante del voto | Desarrollar la vista de recibo con línea de tiempo de estados (emitido, enviado, confirmado, fallido) y código de constancia con QR verificable. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-27 | Cerrar y contabilizar una propuesta | T52 | Implementar endpoint POST /proposals/{id}/close y GET /proposals/{id}/tally | Crear los comandos close y tallyVotes en Voting: cerrar recepción de votos y contabilizar solo VoteConfirmedOnChain evaluando el QuorumSnapshot congelado. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T53 | Implementar pantalla de cierre y escrutinio | Desarrollar las vistas de confirmación de cierre, resultado con conteos por opción, participación y veredicto de cuórum. | 3 | Ríos Pacheco, Héctor | To-do |
+| US-28 | Auditar resultados y evidencia | T54 | Implementar endpoint GET /proposals/{id}/tally con referencias verificables | Extender el servicio getTally para exponer firma EIP-712, tx hash y bloque de cada voto confirmado, verificable mediante ecrecover() sin depender del operador. | 4 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T55 | Implementar pantalla de auditoría de resultados | Desarrollar la vista de resultados con conteos, cuórum, referencias blockchain y acceso al verificador público por código de constancia o hash. | 3 | Ríos Pacheco, Héctor | To-do |
+| TS-01 | Proveer wallet y firmar contenido de forma efímera | T56 | Implementar endpoint POST /wallets/provision y POST /wallets/{id}/sign | Crear los comandos provision y sign en Wallet Custody: derivar wallet HD/BIP-32 por posición única, reconstruir clave, firmar contenido específico y olvidar la clave en la misma operación. | 8 | Aliaga Aguirre, Ethan | To-do |
+| TS-02 | Entregar votos firmados a blockchain | T57 | Implementar endpoint POST /deliveries/accept y worker de relay | Crear el comando accept en Blockchain Relay: encolar orden secuencial por pagador, publicar en Polygon vía relayer, registrar confirmación idempotente y marcar abandono tras un reintento fallido. | 8 | Rodriguez Macedo, Sebastian | To-do |
+|  |  | T58 | Implementar endpoint GET /deliveries y POST /deliveries/{id}/observations | Crear los servicios de consulta y registro de observaciones en Relay: exponer estado de entrega y procesar confirmación o fallo de forma idempotente. | 4 | Rodriguez Macedo, Sebastian | To-do |
+| TS-03 | Entregar notificaciones por correo | T59 | Implementar endpoint POST /dispatches y worker de notificaciones | Crear el comando de despacho en Notifications: validar consentimiento de contacto, registrar intento con idempotency key y entregar por SMTP sin duplicar ante misma clave. | 5 | Bueno Perales, Mathias | To-do |
+|  |  | T60 | Implementar endpoint GET /dispatches y POST /dispatches/{id}/confirm, /fail y /retry | Crear los servicios de consulta y actualización de estado de despacho en Notifications: exponer historial de intentos y procesar confirmación, fallo y reintento. | 3 | Bueno Perales, Mathias | To-do |
+| TS-04 | Publicar APIs RESTful consistentes | T61 | Implementar filtro global de errores uniformes y soporte de idempotency key | Crear el filtro de excepciones global en la capa compartida: mapear errores de dominio a códigos HTTP uniformes, incluir trazabilidad y procesar idempotency keys para operaciones repetidas. | 5 | Aliaga Aguirre, Ethan | To-do |
+|  |  | T62 | Implementar soporte de operaciones asíncronas con ID consultable | Crear el patrón de respuesta 202 con referencia consultable para comandos asincrónicos como entrega blockchain y despacho de notificaciones. | 4 | Aliaga Aguirre, Ethan | To-do |
+
+La tabla registra 46 tareas y 172 horas estimadas. La captura muestra 24 tarjetas en Done a nivel de historia. Las tareas conservan el estado To-do de la tabla publicada.
+
+#### **7.2.2.3. Development Evidence for Sprint Review.**
+
+Los siguientes commits corresponden al periodo de revisión. Sus cambios se compararon con el alcance del Sprint 1, centrado en la landing, acceso, OTP y configuración inicial de comunidades. Las fechas se expresan en UTC−05:00.
+
+| Repository | Branch examinada | Commit Id | Commit | Message Body | Committed on (Date) |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| [votochain-web-landing](https://github.com/Morocoders-Arq-9056/votochain-web-landing) | main | [db13ae3](https://github.com/Morocoders-Arq-9056/votochain-web-landing/commit/db13ae364cb0abe2369e7290a3b06f59b06da913) | `feat(landing): embed about-the-product video` | Sin cuerpo. El código incluye el video del producto mediante iframe y enlace a YouTube; el video del equipo conserva el estado «Próximamente». | 02/12/2026 |
+| [votochain-api-backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend) | main | [cc03987](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/cc0398798af6e1953bd54e21aabb79507f342c1f) | `add some fixes for standing-update` | Sin cuerpo. El diff diferencia nombres de esquemas Swagger, incorpora configuración de host y manejo de puerto ocupado, corrige el ABI de lectura del ledger y agrega pruebas de codificación/decodificación. | 03/12/2026 |
+| [votochain-web-frontend](https://github.com/Morocoders-Arq-9056/votochain-web-frontend) | main / develop | [ac330f0](https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/ac330f074ff3e854a78017b6a14553f3692de3f5) | `add base mock` | El diff incorpora pantallas y adaptadores HTTP para padrón, propuestas, consentimientos y supresión, además de mejoras en acceso, OTP, examen documental y recibo. | 03/12/2026 |
+
+| Área | Avance respecto al Sprint 1 |
+|---|---|
+| Acceso, US-04–US-07 | Cambio de correo desde la cuenta, tratamiento de cuentas pendientes en login, temporizador de reenvío y mejoras en el ingreso del OTP. |
+| Membresías, US-12–US-15 | Alta y detalle de membresía, asignación de unidad y rol, y cambios de estado. Con `USE_MOCK_API=false`, el padrón selecciona el adaptador HTTP. |
+| Permisos e identidad, US-16–US-17 y US-19 | Consentimiento por alcance, solicitud y seguimiento de supresión y consulta y reintento de examen documental. |
+| Propuestas y comprobante, US-22–US-23 y US-26 | Listado, borrador, detalle y apertura de propuestas, además de actualización del recibo y enlace configurable al explorador. |
+| API y blockchain, TS-02 y TS-04 | Nombres de esquemas OpenAPI diferenciados, ajustes de arranque y corrección de la decodificación de lecturas del contrato en Polygon Amoy. |
+| Landing | Publicación del video About-the-Product en la sección de recursos. |
+
+El frontend previo era `90a1d22`. En el backend, `main` en `cc03987` contiene las correcciones de diciembre y `develop` en `b7d625b` contiene las features y los Steps de Cucumber incorporados en noviembre.
+
+#### **7.2.2.4. Testing Suite Evidence for Sprint Review.**
+
+Se ejecutaron dos archivos de backend en `cc03987` y seis de frontend en `ac330f0` con Vitest. Las pruebas comprueban reglas locales y contratos con respuestas simuladas.
+
+| Tipo / referencia funcional | Archivo o recurso verificable | Alcance de la evidencia disponible | Resultado para Sprint 2 |
+|---|---|---|---|
+| Backend / ABI, TS-02 | `ledger-abi.spec.ts` | Construcción de la interfaz y codificación/decodificación de lecturas y escritura. | **4 aprobadas**. |
+| Backend / conteo, US-27 | `vote-confirmed-only-tally.spec.ts` | Exclusión de estados pendientes y conteo de confirmados con objetos locales. | **2 aprobadas**. |
+| Frontend / activación y padrón, US-05 y US-12–US-15 | `activation-status.test.ts`, `member-actions.test.ts` y `membership.client.test.ts` | Estado de activación, transiciones de membresía y contrato del padrón usando respuestas simuladas. | **23 aprobadas**. |
+| Frontend / propuestas y privacidad, US-16–US-17 y US-22–US-23 | `proposal.client.test.ts`, `consent.client.test.ts` y `erasure.client.test.ts` | Contratos HTTP simulados de propuestas, consentimiento y supresión. | **19 aprobadas**. |
+
+El frontend aprobó **42 pruebas en 6 archivos (7,21 s)** y el backend aprobó **6 pruebas en 2 archivos (1,42 s)**. Los comandos, versiones y resultados por caso se conservan en el [registro de Vitest](assets/sprint-02-vitest.txt).
+
+La revisión del backend incluye [el commit `8b8c83b`](https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/8b8c83b472df8214816b7b749571c62b1e112761), integrado en `main` mediante el [PR #2 del backend](https://github.com/Morocoders-Arq-9056/votochain-api-backend/pull/2).
+
+##### **Unit Tests**
+
+Las nuevas pruebas comprueban la configuración de arranque y el manejo de un puerto ocupado, el reintento de eventos del outbox y la reutilización de un voto previamente registrado al repetir la clave de idempotencia.
+
+![Resumen de Vitest de las pruebas unitarias del backend](assets/unit-tests-sprint2.png)
+
+**Figura 7.2.2.4-1.** Backend con `pnpm test`: 21 archivos aprobados, 111 pruebas aprobadas y 1 omitida en 4,55 s.
+
+##### **Integration Tests**
+
+Las nuevas aserciones verifican los esquemas OpenAPI de cambios de estado y de entregas, y comprueban que el registro abre un desafío de verificación de correo sin exponer el código. La suite simula la inicialización de la colección de Rekognition para ejecutar las pruebas locales.
+
+![Resumen de Vitest de las pruebas de integración del backend](assets/integration-tests-sprint2.png)
+
+**Figura 7.2.2.4-2.** Integración del backend: 5 archivos y 34 pruebas aprobadas en 35,68 s.
+
+#### **7.2.2.5. Execution Evidence for Sprint Review.**
+
+<p align="center">
+  <img src="assets/execution_evidence1_sprint2.jpeg" alt="Evidencias de Ejecucion - 1" width="850">
+</p>
+
+Se observa la sección de  respuestas de /sign aparecen los códigos 200 (con cuerpo de ejemplo {}) y 404 ("Unknown wallet").   En la segunda imagen se presenta la simulación de ejecución exitosa para POST /api/v1/wallets/{id}/sign. El parámetro id aparece completado con el valor de ejemplo wallet-01, se muestran los botones de acción "Execute" y "Cancel", y bajo el bloque de respuestas figura una respuesta de servidor con código 200, las cabeceras de respuesta y un Response body en formato JSON simulando la firma ("status": "signed" y un valor de "signature")
+
+<p align="center">
+  <img src="assets/execution_evidence2_sprint2.jpeg" alt="Evidencias de Ejecucion - 2" width="850">
+</p>
+
+La imagen muestra la documentación y validación de los endpoints encargados de gestionar el registro de votos y la consulta de sus respectivos comprobantes. Mediante el endpoint POST, se realiza el envío de la información necesaria para registrar un voto, utilizando una clave de idempotencia para evitar operaciones duplicadas. Asimismo, mediante GET, se permite consultar el comprobante asociado a un votante y una propuesta. Ambos endpoints presentan respuestas satisfactorias con código HTTP 200.  La imagen presenta los endpoints responsables de gestionar el proceso de verificación biométrica. Inicialmente, mediante POST, se registra un intento de verificación asociado a una persona, generando un identificador único para su seguimiento. Posteriormente, mediante POST, se envía el resultado de la prueba de vivacidad (liveness) para validar que la persona se encuentra presente durante el proceso de autenticación. Ambos endpoints muestran respuestas satisfactorias con código HTTP 200.
+
+<p align="center">
+  <img src="assets/execution_evidence3_sprint2.jpeg" alt="Evidencias de Ejecucion - 3" width="850">
+</p>
+
+POST /api/v1/proposals/{id}/open: Abre o habilita una propuesta específica identificada por su id para su etapa activa (por ejemplo, votación o participación), devolviendo 200 en caso de éxito o 404 (Unknown proposal) si el identificador no existe.   
+POST /api/v1/proposals/{id}/close: Cierra o finaliza una propuesta específica identificada por su id, deteniendo su ciclo activo y retornando 200 si se procesa correctamente o 404 (Unknown proposal) si la propuesta no se encuentra.
+
+#### **7.2.2.6. Services Documentation Evidence for Sprint Review.**
+
+La configuración OpenAPI continúa en `src/shared/infrastructure/documentation/openapi/configuration/swagger.setup.ts`, con ruta predeterminada `api/docs`. En `main`, el commit `cc03987` diferencia los nombres de esquemas de estado de IAM y Community y los recursos de entrega de Notifications y Relay mediante `@ApiSchema`. El diff confirma esos cambios en el código fuente.
+
+La tabla reúne los métodos, parámetros y códigos HTTP declarados en los controladores bajo el prefijo `/api/v1`.
+
+| Referencia funcional | Método y sintaxis de llamada | Parámetros / cuerpo | Respuesta declarada y significado |
+|---|---|---|---|
+| US-12 | `POST /api/v1/memberships` | Consultar `RegisterMembershipResource` en Swagger y usar persona y comunidad existentes. | `201`, recurso de membresía y `Location`. |
+| US-12 | `POST /api/v1/memberships/{id}/activate` | Identificador de membresía solicitada; sin cuerpo. | `200`, membresía actualizada; documenta `404` y `409`. |
+| US-15 | `GET /api/v1/memberships?communityId={id}` | Query de comunidad. | `200`, padrón de membresías activas según el controlador. |
+| US-15 | `POST /api/v1/memberships/judge-eligibility` | `{"personId":"per-…","communityId":"com-…"}` | `200`, resultado de elegibilidad. |
+| US-22 | `POST /api/v1/proposals` | `{"communityId":"com-…","options":["SI","NO"]}` | `201`, propuesta y `Location`. |
+| US-23 | `POST /api/v1/proposals/{id}/open` | Identificador de propuesta; sin cuerpo. | `200`, propuesta abierta cuando se cumplen las reglas. |
+| US-23 | `GET /api/v1/proposals?communityId={id}&status=OPEN` | Comunidad y filtro opcional de estado. | `200`, propuestas. |
+| US-24 | `POST /api/v1/authorizations` | `{"proposalId":"prop-…","personId":"per-…","voterAddress":"0x…"}`; `walletHint` es opcional. | `201`, recurso de autorización; el recurso contiene el resultado de autorización. |
+| US-25 | `POST /api/v1/votes` | Cabecera `Idempotency-Key`; cuerpo `{"authorizationId":"auth-…","choice":"SI"}`. | `201`, recibo del voto y `Location`; la clave identifica la solicitud de forma idempotente. |
+| US-26 | `GET /api/v1/votes/receipt?proposal={id}&voter={address}` | Propuesta y dirección pública del votante. | `200`, recibo; `404` documentado para voto inexistente. |
+| US-27 | `POST /api/v1/proposals/{id}/close` y `POST /api/v1/proposals/{id}/tally` | Identificador de propuesta; operaciones separadas, sin cuerpo. | `200`, propuesta actualizada tras cierre y cómputo, respectivamente. |
+| US-27–US-28 | `GET /api/v1/proposals/{id}/tally` | Identificador de propuesta contabilizada. | `200`, resultado del conteo; `404` documentado para propuesta/conteo inexistente. |
+| US-16 | `POST /api/v1/consents`, `POST /api/v1/consents/{scope}/revoke` y `GET /api/v1/consents/state` | Persona y alcance de prueba. La consulta filtra por `personId` y `scope`. | `201` para otorgar y `200` para revocar o consultar el estado. |
+| US-17 | `POST /api/v1/erasure-requests` y `GET /api/v1/erasure-requests/standing` | Persona de prueba. La consulta filtra por `personId`. | `202` con identificador de solicitud y `200` con estado y confirmaciones. |
+
+#### **7.2.2.7. Software Deployment Evidence for Sprint Review.**
+
+Durante el Sprint 2 se documentó la publicación del frontend en **Vercel** y de la landing en **GitHub Pages**. Las capturas distinguen la preparación, la confirmación de la plataforma y las verificaciones que aún no quedan acreditadas.
+
+##### Frontend — Vercel
+
+![Vercel: paso 1 del despliegue del frontend](assets/sprint-02-deploy-vercel-1.png)
+
+**Figura 7.2.2.7-1.** Vista inicial del espacio de Vercel. Los proyectos visibles son ajenos a VotoChain; la captura solo establece el punto de partida.
+
+![Vercel: paso 2 del despliegue del frontend](assets/sprint-02-deploy-vercel-2.png)
+
+**Figura 7.2.2.7-2.** Menú **Create New → Project**, desde el que se inicia la creación.
+
+![Vercel: paso 3 del despliegue del frontend](assets/sprint-02-deploy-vercel-3.png)
+
+**Figura 7.2.2.7-3.** Pantalla **New Project** mientras carga la lista para importar desde Git.
+
+![Vercel: paso 4 del despliegue del frontend](assets/sprint-02-deploy-vercel-4.png)
+
+**Figura 7.2.2.7-4.** Repositorios disponibles para importar. La presencia de la API en la lista no acredita su despliegue.
+
+![Vercel: paso 5 del despliegue del frontend](assets/sprint-02-deploy-vercel-5.png)
+
+**Figura 7.2.2.7-5.** Configuración del frontend desde `develop`, raíz `./` y preset **Next.js**. Los valores de las variables y ajustes de compilación no son visibles.
+
+![Vercel: paso 6 del despliegue del frontend](assets/sprint-02-deploy-vercel-6.png)
+
+**Figura 7.2.2.7-6.** Vercel muestra **Deployed to Production** en 49 segundos y una vista previa del inicio de sesión. La captura no identifica la URL, el SHA ni la conexión con la API.
+
+##### Landing — GitHub Pages
+
+![Ejecución exitosa de GitHub Pages](assets/sprint-02-deploy-pages-latest.jpg)
+
+**Figura 7.2.2.7-7.** La ejecución #6 de GitHub Actions publicó con éxito la landing desde `main`, commit `7b55d4a`. Ejecución: https://github.com/Morocoders-Arq-9056/votochain-web-landing/actions/runs/47186279088. Sitio: https://morocoders-arq-9056.github.io/votochain-web-landing/.
+
+##### Web Services — alcance de la evidencia
+
+Las regresiones del backend se integraron en `main` (`c2545fb`); ese merge no acredita una publicación. Las evidencias no muestran una URL pública de la API o Swagger ni una prueba de integración frontend–API en producción. Vercel muestra que el repositorio se importó desde `develop`; no se atribuye esa publicación a `574760e` de `develop-2`.
+
+#### **7.2.2.8. Team Collaboration Insights during Sprint.**
+
+Se revisaron las ramas remotas y los cambios del 16/11 al 03/12/2026 (hora de Lima). Los historiales acreditan aportes versionados y GitHub Pulse muestra la actividad de integración; sus recuentos no miden el esfuerzo individual.
+
+| Integrante | Repositorio y rama | Aporte y evidencia |
+|---|---|---|
+| Ethan Aliaga Aguirre (`MatFragg`) | Frontend · `develop`, `develop-2`; backend · `main` | Incorporó vistas y adaptadores de padrón, propuestas y permisos (`ac330f0`); añadió cambios en cuenta, usuarios y solicitudes de membresía (`574760e`, solo en `develop-2` al corte). En el backend ajustó OpenAPI, el arranque y la lectura del contrato (`cc03987`). El proceso en su espacio de Vercel consta en 7.2.2.7. |
+| Sebastián Rodríguez Macedo | Backend · `test/main-backend-regressions` → `main`; informe · `feature/rodriguez` → `develop` | Añadió regresiones a la API (`8b8c83b`, PR #2, merge `c2545fb`). Documentó avances, servicios, conclusiones y pruebas del Sprint 2 (PR #23–#25). |
+| Mathias Bueno Perales | Informe · `feature/bueno` → `develop` | Incorporó planificación y backlog (PR #22), Student Outcome (PR #26), enlaces de exposición (PR #27) y evidencias de ejecución (PR #28). |
+| Héctor Ríos Pacheco | Landing · `main`; informe · `develop` | Incorporó los videos de la landing y actualizó el About-the-Product con el testimonio (`db13ae3`, `9ebbc48`, `7b55d4a`). Integró los aportes del equipo, documentó colaboración y n8n hipotético, y registró los videos del equipo, producto y prototipo. |
+| Fabrizio Paredes Santos (`psfa29`) | Informe · Student Outcome de TF1; backend · `develop` para el antecedente | El Student Outcome registra su participación en las correcciones de mejora continua y la sustentación de pruebas del Sprint 2 (7.2.2.4). No se identificó un commit nuevo de esa cuenta en las ramas remotas revisadas para el Sprint 2. El aporte BDD verificable (`ca55bc3`, PR #1) corresponde al Sprint 1. |
+
+![Landing en main: incorporación de los videos y actualización del About-the-Product](assets/sprint-02-colaboracion-landing.jpg)
+
+**Figura 7.2.2.8-1.** Landing en main: incorporación de los videos y actualización del About-the-Product. Fuente: https://github.com/Morocoders-Arq-9056/votochain-web-landing/commits/main/?since=2026-11-16&until=2026-12-03
+
+![Frontend en develop-2: incremento 574760e; develop y main permanecen en ac330f0](assets/sprint-02-colaboracion-frontend.jpg)
+
+**Figura 7.2.2.8-2.** Frontend en develop-2: incremento 574760e; develop y main permanecen en ac330f0. Fuente: https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commits/develop-2/?since=2026-11-16&until=2026-12-03
+
+![Backend en main: ajuste de la API y merge del PR #2 de regresiones](assets/sprint-02-colaboracion-backend.jpg)
+
+**Figura 7.2.2.8-3.** Backend en main: ajuste de la API y merge del PR #2 de regresiones. Fuente: https://github.com/Morocoders-Arq-9056/votochain-api-backend/commits/main/?since=2026-11-16&until=2026-12-03
+
+![Historial de develop del informe hasta el merge del PR #28](assets/sprint-02-colaboracion-informe.jpg)
+
+**Figura 7.2.2.8-4.** Historial de develop del informe hasta el merge del PR #28. Fuente: https://github.com/Morocoders-Arq-9056/votochain-project-document/commits/develop/?since=2026-11-16&until=2026-12-03
+
+![GitHub Pulse del informe: siete PR integrados por dos personas en la ventana semanal mostrada](assets/sprint-02-colaboracion-pulse.jpg)
+
+**Figura 7.2.2.8-5.** GitHub Pulse del informe: siete PR integrados por dos personas en la ventana semanal mostrada. Fuente: https://github.com/Morocoders-Arq-9056/votochain-project-document/pulse
 
 ## **7.3. Validation Interviews.**
 
 ### **7.3.1. Diseño de Entrevistas.**
 
 #### Segmento: Propietarios / socios votantes
-- ¿Qué tan fácil te resultó registrarte y entender para qué servía VotaChain como votante?
+- ¿Qué tan fácil te resultó registrarte y entender para qué servía VotoChain como votante?
 - ¿Cómo fue tu experiencia al navegar desde el Landing hasta llegar a crear tu cuenta?
 - Al ver el aviso de “Te enviamos un código”, ¿entendiste para qué era y cuánto tiempo tenías?
 - ¿La pantalla de ingresar código de 6 dígitos te dejó claro cuántos intentos te quedaban?
@@ -5723,18 +6345,18 @@ Las siguientes capturas del Swagger local muestran los grupos de operaciones doc
 - ¿Qué cambiarías en la experiencia visual o funcional para que el registro y verificación sea aún más claro o rápido de usar?
 
 #### Segmento: Directivas y administradores de juntas de propietarios / cooperativas
-- ¿Tu comunidad ya tenía una forma de registrarse y organizarse? ¿Qué cambió con VotaChain?
+- ¿Tu comunidad ya tenía una forma de registrarse y organizarse? ¿Qué cambió con VotoChain?
 - ¿Te resultó fácil registrar tu comunidad con nombre, domicilio y contacto?
 - ¿El formulario de registro te pareció claro para saber qué sigue después: definir política y activar?
 - ¿La opción de definir Política de votación (umbral, base, mayoría) fue fácil de entender?
 - ¿Entendiste que los cambios de política solo aplican a futuras votaciones y no cambian las abiertas?
 - ¿Consideras útil ver el historial de versiones de la política directamente en la plataforma?
-- ¿VotaChain te permite tener control sobre activar, suspender y reactivar tu comunidad?
+- ¿VotoChain te permite tener control sobre activar, suspender y reactivar tu comunidad?
 - ¿Qué tan clara te parece la insignia de estado Registrada / Activa / Suspendida / Archivada?
 - ¿Entendiste que Archivada es terminal solo-lectura y Suspendida bloquea miembros y votaciones?
 - ¿La tabla de Administradores te pareció ágil para nombrar por correo y quitar con confirmación?
 - ¿Crees que el diseño transmite formalidad y confianza suficiente para una junta o asociación?
-- ¿Qué funcionalidades crees que le hacen falta a VotaChain para facilitarte la gestión como admin?
+- ¿Qué funcionalidades crees que le hacen falta a VotoChain para facilitarte la gestión como administrador?
 
 ### **7.3.2. Registro de Entrevistas.**
 
@@ -5742,9 +6364,9 @@ Las siguientes capturas del Swagger local muestran los grupos de operaciones doc
 
 | Código | Fecha | Segmento | Nombres y Apellidos | Edad | Distrito | Rol / relación con el problema | Modalidad | URL | Inicio | Duración | Captura | Estado |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| VAL-01 | 14/11/2026 | Propietarios / socios votantes | Gabriel Gordon | 20 | Lima (detalle pendiente) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-01](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A) | 00:00 | 05:00 min | `assets/VAL-01-captura.jpg` | Completada |
-| VAL-02 | 13/11/2026 | Propietarios / socios votantes | Cristina Sihuas | 21 | Lima (Magdalena) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-02](https://youtu.be/7DG4q57o6ZA) | 05:00 | 13:00 min | `assets/VAL-02-captura.png` | Completada |
-| VAL-03 | 14/11/2026 | Propietarios / socios votantes | Gabriel Mendoza | 22 | Lima (San Miguel) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | [Grabación VAL-03](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt) | 00:00 | 06:50 min | `assets/VAL-03-captura.png` | Completada |
+| VAL-01 | 14/11/2026 | Propietarios / socios votantes | Gabriel Gordon | 20 | Lima (distrito no registrado) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-01 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A | 00:00 | 05:00 min | `assets/VAL-01-captura.jpg` | Completada |
+| VAL-02 | 13/11/2026 | Propietarios / socios votantes | Cristina Sihuas | 21 | Lima (Magdalena) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-02 — https://youtu.be/7DG4q57o6ZA | 05:00 | 13:00 min | `assets/VAL-02-captura.png` | Completada |
+| VAL-03 | 14/11/2026 | Propietarios / socios votantes | Gabriel Mendoza | 22 | Lima (San Miguel) | Propietario / socio votante (validación de registro, OTP, login y seguridad) | Videollamada | Grabación VAL-03 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt | 00:00 | 06:50 min | `assets/VAL-03-captura.png` | Completada |
 
 
 **Ficha individual - VAL-01 (Propietarios / socios votantes)**
@@ -5752,7 +6374,7 @@ Las siguientes capturas del Swagger local muestran los grupos de operaciones doc
 | Campo | Contenido |
 |---|---|
 | Código de entrevista | **VAL-01** |
-| Datos del participante | Gabriel Gordon. Propietario / socio votante. |
+| Datos del participante | Gabriel Gordon. 20 años. Lima (distrito no registrado). Propietario / socio votante. |
 | Hora de inicio y duración | Inicio: 00:00 \| Duración: 05:00 min (bloques documentados: 00:00 – 04:57) |
 | Enlace de grabación | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQCpqVMvLGK2RZEWjviqBD4EAYdnJPhH5BAcbz9Gde5xFuk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=w99W3A |
 | Evidencia gráfica | <p align="center"><img src="./assets/VAL-01-captura.jpg" alt="Captura VAL-01" width="500"/></p> |
@@ -5790,123 +6412,18 @@ Las siguientes capturas del Swagger local muestran los grupos de operaciones doc
 | Código de entrevista | **VAL-03** |
 | Datos del participante | Gabriel Mendoza. 22 años. San Miguel, Lima. Propietario / socio votante. |
 | Hora de inicio y duración | Inicio: 00:00 \| Duración: 06:50 min (demostración: 00:00 – 02:50; preguntas y respuestas: 02:50 – 06:50) |
-| Enlace de grabación | [Grabación VAL-03](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt) |
+| Enlace de grabación | Grabación VAL-03 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310199_upc_edu_pe/IQDOTcxm7aZHTICQb4f1fK_AAZuCCFUZW6zu9Du1p6MaZNs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aESxFt |
 | Evidencia gráfica | <p align="center"><img src="./assets/VAL-03-captura.png" alt="Captura VAL-03" width="500"/></p> |
 | Consentimiento | El participante autorizó la realización y grabación de la entrevista de validación con fines académicos. |
 | Contexto narrado | En esta entrevista de validación, Gabriel Mendoza, propietario / socio votante de San Miguel, Lima, observa una demostración de VotoChain mediante pantalla compartida durante los primeros 02:50 minutos y luego responde las preguntas sobre registro, verificación y acceso. Considera que el propósito de la plataforma es claro, que la navegación desde el Landing hasta el registro es fluida y que el diseño transmite formalidad y confianza para participar en votaciones de su edificio o junta sin asistir presencialmente. Identifica oportunidades de mejora en la visibilidad del tiempo de vigencia del código OTP, los intentos restantes, la espera para reenviar el código y la orientación posterior a la verificación del correo. |
-| Observaciones por bloque temporal | Distribución temporal aproximada de las respuestas, pendiente de cotejo con la grabación.<br>• **00:00 – 02:50:** Demostración de la aplicación mediante pantalla compartida, previa al inicio de las preguntas.<br>• **02:50 – 03:25:** Valora el registro como fácil e intuitivo; comprende que VotoChain permite votar de forma transparente y remota en su edificio o junta. Describe la navegación desde el Landing como fluida y directa, con botones de acción visibles y un formulario que solicita lo necesario.<br>• **03:25 – 03:45:** Entiende que el código valida la titularidad de su correo y que tiene una vigencia limitada; propone una cuenta regresiva visible para reconocer cuánto tiempo falta para que expire.<br>• **03:45 – 04:05:** Señala que el contador de intentos pasó desapercibido hasta que ingresó un dígito incorrecto y apareció el aviso; sugiere mostrar los intentos disponibles desde el inicio, debajo de las casillas.<br>• **04:05 – 04:25:** Indica que el reenvío funcionó correctamente y que el nuevo código llegó rápido; recomienda mostrar un contador de espera, como «Reenviar en 30s», para evitar clics repetidos.<br>• **04:25 – 04:55:** Explica que al principio asoció verificar el correo con poder votar, pero al entrar al panel comprendió que también debe estar vinculado o aceptado en una junta. Propone explicar ese siguiente paso con un mensaje breve.<br>• **04:55 – 05:10:** Considera el Login claro y limpio; la estructura habitual de correo y contraseña le permite entender cómo ingresar sin dificultad.<br>• **05:10 – 05:30:** Comprende que iniciar sesión en otro dispositivo cierra la sesión anterior; percibe esta política como una medida de seguridad que le da control sobre su cuenta.<br>• **05:30 – 05:50:** Valora que «Mi cuenta / Seguridad» centralice el estado de verificación, el rol asignado y el historial de accesos; considera que esta información ayuda a reconocer si alguien más usa su cuenta.<br>• **05:50 – 06:10:** La paleta de colores, la tipografía y el orden de los elementos le transmiten seriedad y profesionalismo, acordes con decisiones importantes de una comunidad.<br>• **06:10 – 06:25:** Se siente cómodo verificando su correo desde la plataforma; el código de seis dígitos le resulta seguro y familiar por su similitud con trámites digitales y aplicaciones bancarias.<br>• **06:25 – 06:50:** Resume sus mejoras prioritarias: temporizador visible del código OTP, indicador fijo de intentos restantes y una guía breve de dos pasos tras verificar el correo para entender qué sigue mientras la directiva lo habilita en la comunidad. |
+| Observaciones por bloque temporal | Síntesis de respuestas por intervalos aproximados.<br>• **00:00 – 02:50:** Demostración de la aplicación mediante pantalla compartida, previa al inicio de las preguntas.<br>• **02:50 – 03:25:** Valora el registro como fácil e intuitivo; comprende que VotoChain permite votar de forma transparente y remota en su edificio o junta. Describe la navegación desde el Landing como fluida y directa, con botones de acción visibles y un formulario que solicita lo necesario.<br>• **03:25 – 03:45:** Entiende que el código valida la titularidad de su correo y que tiene una vigencia limitada; propone una cuenta regresiva visible para reconocer cuánto tiempo falta para que expire.<br>• **03:45 – 04:05:** Señala que el contador de intentos pasó desapercibido hasta que ingresó un dígito incorrecto y apareció el aviso; sugiere mostrar los intentos disponibles desde el inicio, debajo de las casillas.<br>• **04:05 – 04:25:** Indica que el reenvío funcionó correctamente y que el nuevo código llegó rápido; recomienda mostrar un contador de espera, como «Reenviar en 30s», para evitar clics repetidos.<br>• **04:25 – 04:55:** Explica que al principio asoció verificar el correo con poder votar, pero al entrar al panel comprendió que también debe estar vinculado o aceptado en una junta. Propone explicar ese siguiente paso con un mensaje breve.<br>• **04:55 – 05:10:** Considera el Login claro y limpio; la estructura habitual de correo y contraseña le permite entender cómo ingresar sin dificultad.<br>• **05:10 – 05:30:** Comprende que iniciar sesión en otro dispositivo cierra la sesión anterior; percibe esta política como una medida de seguridad que le da control sobre su cuenta.<br>• **05:30 – 05:50:** Valora que «Mi cuenta / Seguridad» centralice el estado de verificación, el rol asignado y el historial de accesos; considera que esta información ayuda a reconocer si alguien más usa su cuenta.<br>• **05:50 – 06:10:** La paleta de colores, la tipografía y el orden de los elementos le transmiten seriedad y profesionalismo, acordes con decisiones importantes de una comunidad.<br>• **06:10 – 06:25:** Se siente cómodo verificando su correo desde la plataforma; el código de seis dígitos le resulta seguro y familiar por su similitud con trámites digitales y aplicaciones bancarias.<br>• **06:25 – 06:50:** Resume sus mejoras prioritarias: temporizador visible del código OTP, indicador fijo de intentos restantes y una guía breve de dos pasos tras verificar el correo para entender qué sigue mientras la directiva lo habilita en la comunidad. |
 | Hallazgos | Se valida la claridad de la propuesta de valor para el votante, la facilidad del registro, la fluidez de la navegación desde el Landing, la comprensión del Login y de la política de sesión única, la utilidad de «Mi cuenta / Seguridad» y la confianza visual del diseño. La verificación del correo mediante código de seis dígitos se percibe como segura y familiar. Se detectan oportunidades de mejora en la visibilidad de la vigencia del OTP y los intentos restantes, la indicación del tiempo de espera para reenviar el código y la explicación de la diferencia entre correo verificado y habilitación para votar en una comunidad. |
 | Implicancia para requisitos y UX | 1) Mostrar una cuenta regresiva visible de la vigencia del código OTP en la pantalla de verificación.<br>2) Mantener visible el indicador de intentos restantes desde el inicio, debajo de las casillas de ingreso, sin esperar a que ocurra un error.<br>3) Mostrar el tiempo de espera para el reenvío con una etiqueta clara, como «Reenviar en Xs», para evitar clics repetidos.<br>4) Incorporar una guía breve de dos pasos tras verificar el correo que explique la vinculación o aceptación en la comunidad y la posterior habilitación para participar en sus votaciones. |
 
 
 #### **Segmento: Directivas y administradores de juntas de propietarios / cooperativas**
 
-*(Pendiente de incorporar las fichas y evidencias de validación correspondientes al segmento de directivas y administradores).*
-
-### **7.3.3. Evaluaciones según heurísticas.**
-
-##### SITE o APP A EVALUAR: VotoChain
-
-##### TAREAS A EVALUAR:
-
-- Comprender la propuesta de valor de VotoChain desde la Landing Page
-- Navegar desde la Landing Page hasta el registro de una cuenta
-- Comprender el envío y la vigencia del código OTP
-- Identificar los intentos restantes para ingresar el código de verificación
-- Utilizar la opción de reenvío del código OTP
-- Comprender la diferencia entre verificar el correo y estar habilitado para votar en una comunidad
-- Iniciar sesión y comprender la política de sesión única por dispositivo
-- Consultar el estado de la cuenta, los roles y el historial de sesiones
-
-#### ESCALA DE SEVERIDAD
-
-| Nivel | Descripción                                                                                   |
-| ----- | --------------------------------------------------------------------------------------------- |
-| 1     | Problema superficial: fácilmente superado o poco frecuente. No requiere corrección inmediata. |
-| 2     | Problema menor: puede dificultar algo la experiencia. Se recomienda corregir pronto.          |
-| 3     | Problema mayor: frecuente o difícil de superar. Debe corregirse con prioridad.                |
-| 4     | Problema muy grave: impide el uso normal. Requiere solución inmediata.                        |
-
-#### TABLA RESUMEN DE HALLAZGOS HEURÍSTICOS
-
-| #  | Problema                                                                                                        | Severidad | Heurística violada                                                  |
-| -- | --------------------------------------------------------------------------------------------------------------- | --------- | ------------------------------------------------------------------- |
-| 1  | El temporizador de vigencia del código OTP tiene poca visibilidad.                                              | 3         | Visibilidad del estado del sistema (Nielsen #1)                     |
-| 2  | El indicador de intentos restantes pasa desapercibido.                                                          | 3         | Visibilidad del estado del sistema (Nielsen #1)                     |
-| 3  | El estado de espera para reenviar el código OTP no es suficientemente claro.                                    | 2         | Visibilidad del estado del sistema (Nielsen #1)                     |
-| 4  | No se explica claramente que verificar el correo no habilita automáticamente al usuario para votar.             | 3         | Correspondencia entre el sistema y el mundo real (Nielsen #2)       |
-| 5  | El campo de ingreso del código OTP podría facilitar más su reconocimiento y digitación.                         | 2         | Reconocimiento antes que recuerdo (Nielsen #6)                      |
-| 6  | El botón «Ingresar» de la Landing Page no dirige directamente al acceso o registro.                             | 2         | Consistencia y estándares (Nielsen #4)                              |
-
-<br>
-
-#### PROBLEMA #1: Baja visibilidad del temporizador de vigencia del código OTP
-
-- Severidad: 3 <br>
-- Heurística violada: Visibilidad del estado del sistema (Nielsen #1) <br>
-- Descripción:
-Durante las entrevistas VAL-02 y VAL-03, las participantes identificaron que el tiempo de vigencia del código OTP no destacaba lo suficiente en la pantalla de verificación. Aunque el temporizador estaba presente, era necesario prestar atención para reconocer cuánto tiempo quedaba antes de que el código expirara. Esta situación puede generar incertidumbre, especialmente en usuarios que necesitan más tiempo para leer o ingresar el código, como propietarios de mayor edad.
-- Recomendación:
-Incrementar el tamaño y contraste visual del temporizador, incorporando una cuenta regresiva claramente visible que permita identificar cuánto tiempo queda para utilizar el código OTP.
-
-#### PROBLEMA #2: Baja visibilidad del indicador de intentos restantes
-
-- Severidad: 3 <br>
-- Heurística violada: Visibilidad del estado del sistema (Nielsen #1) <br>
-- Descripción:
-En las entrevistas VAL-02 y VAL-03 se identificó que el indicador de intentos restantes no resulta suficientemente visible desde el inicio del proceso de verificación. En el caso de VAL-03, el participante señaló que recién notó esta información después de ingresar un dígito incorrecto y recibir un aviso. Esto dificulta que el usuario conozca anticipadamente cuántas oportunidades tiene para ingresar correctamente su código, lo que puede generar inseguridad durante el proceso.
-- Recomendación:
-Mantener el indicador de intentos restantes en una posición visible debajo de las casillas del código OTP, utilizando un tamaño de fuente y contraste adecuados para que el usuario pueda reconocer esta información sin necesidad de cometer un error.
-
-#### PROBLEMA #3: Estado de espera poco claro al reenviar el código OTP
-
-- Severidad: 2 <br>
-- Heurística violada: Visibilidad del estado del sistema (Nielsen #1) <br>
-- Descripción:
-Durante las entrevistas VAL-02 y VAL-03 se observó que el botón de reenvío del código OTP puede generar confusión mientras se encuentra activo el tiempo de espera. Aunque la funcionalidad opera correctamente, el usuario puede interpretar que el botón no responde cuando intenta solicitar un nuevo código. La ausencia de una indicación suficientemente explícita sobre el tiempo que debe esperar puede provocar intentos repetidos de interacción.
-- Recomendación:
-Mostrar un contador visible en el propio botón o junto a él, utilizando un mensaje contextual como «Reenviar en 30s». Una vez finalizado el tiempo de espera, el botón debe recuperar su estado habilitado y permitir solicitar un nuevo código.
-
-#### PROBLEMA #4: Falta de orientación sobre la habilitación para votar después de verificar el correo
-
-- Severidad: 3 <br>
-- Heurística violada: Correspondencia entre el sistema y el mundo real (Nielsen #2) <br>
-- Descripción:
-En las entrevistas VAL-02 y VAL-03 se identificó una confusión inicial entre verificar la titularidad del correo electrónico y obtener acceso a las votaciones de una comunidad. Los participantes interpretaron inicialmente que completar la verificación del correo les permitiría acceder directamente a las votaciones. Sin embargo, posteriormente comprendieron que también necesitan estar vinculados o aceptados en el padrón de propietarios de su comunidad por parte de la directiva o administrador. Esta diferencia no se comunica de manera suficientemente explícita durante el flujo, lo que puede generar expectativas incorrectas sobre el funcionamiento de la plataforma.
-- Recomendación:
-Incorporar un mensaje contextual después de verificar el correo que explique que este proceso confirma la titularidad de la cuenta, pero que para participar en las votaciones el propietario debe estar previamente vinculado o aceptado en el padrón de su comunidad. También se recomienda incluir una breve guía de dos pasos que explique qué debe ocurrir después de la verificación.
-
-#### PROBLEMA #5: Distribución poco optimizada del campo de ingreso del código OTP
-
-- Severidad: 2 <br>
-- Heurística violada: Reconocimiento antes que recuerdo (Nielsen #6) <br>
-- Descripción:
-Durante la entrevista VAL-01, el participante propuso dividir el campo de ingreso del código OTP de seis dígitos en seis casillas individuales. Esta observación evidencia una oportunidad para mejorar la legibilidad y facilitar el reconocimiento de cada dígito durante la verificación. Aunque el participante comprendió el funcionamiento del código, una distribución visual más clara podría hacer que el proceso resulte más intuitivo y reducir posibles errores de digitación.
-- Recomendación:
-Implementar seis casillas individuales para el ingreso del código OTP, manteniendo una distribución ordenada y permitiendo que el usuario identifique fácilmente los dígitos ingresados. Se recomienda incorporar el avance automático entre casillas y permitir pegar el código completo.
-
-#### PROBLEMA #6: Acceso indirecto desde el botón «Ingresar» de la Landing Page
-
-- Severidad: 2 <br>
-- Heurística violada: Consistencia y estándares (Nielsen #4) <br>
-- Descripción:
-Durante la entrevista VAL-01, el participante sugirió que el botón «Ingresar», ubicado en el menú principal de la Landing Page, debería dirigir directamente hacia las opciones de inicio de sesión o registro. Aunque la navegación general desde la Landing Page fue considerada clara y fluida, esta interacción representa una oportunidad para hacer más directo el acceso de los usuarios que ya conocen la plataforma o desean crear una cuenta.
-- Recomendación:
-Configurar el botón «Ingresar» para que redirija directamente a la pantalla de inicio de sesión, incorporando desde allí una opción claramente visible para registrarse si el usuario todavía no tiene una cuenta.
-
-<br>
-
-#### SÍNTESIS DE LA EVALUACIÓN
-
-Las entrevistas de validación muestran una percepción favorable de los flujos de acceso de VotoChain. Los tres participantes comprendieron la finalidad de la plataforma y valoraron positivamente la navegación, el diseño visual y la formalidad que transmite el proceso de registro.
-
-También se identificaron aspectos positivos importantes:
-- La propuesta de valor de VotoChain se comprende con facilidad.
-- La navegación desde la Landing Page hasta el registro resulta fluida.
-- El código OTP se percibe como un mecanismo familiar y seguro.
-- La política de sesión única por dispositivo transmite una mayor sensación de seguridad.
-- La sección «Mi cuenta / Seguridad» permite consultar información relevante sobre el estado de la cuenta.
-
+El informe no registra entrevistas de **validación** de este segmento. Las entrevistas de descubrimiento del Capítulo II no se contabilizan como validación del prototipo.
 
 ## **7.4. Video About-the-Product.**
 
@@ -5916,13 +6433,21 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 
 **Figura 7.4-1.** Cuadro representativo del Video About-the-Product.
 
+![Captura del video: formulario de registro de comunidad de VotoChain con datos ficticios](assets/sprint-02-about-the-product.jpg)
+
+**Figura 7.4-2.** Demostración de la pantalla «Registrar comunidad» con datos ficticios. Se ve el formulario y la navegación prevista hacia Política, Administradores y Activación.
+
 | Elemento | Detalle |
 |---|---|
-| URL (Microsoft Stream, privado) | [Video About-the-Product — VotoChain](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318323_upc_edu_pe/IQCry4rUkzrVTYIeR6nOswjrASYDGEJAISL0yggopu-S_P8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KFR1Ho) |
-| Duración | 02:30 min |
+| URL de YouTube | https://youtu.be/sBtRhKzsH-Q |
+| Reproductor en la Landing Page | https://morocoders-arq-9056.github.io/votochain-web-landing/#video-producto |
+| URL (Microsoft Stream) | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQD4XRwn5MJIQI6EyjA2H92aAcqSh7wRQv0ZEDL3bMkqy_s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ZPdhK2 |
+| Duración | Por verificar para la versión actualizada con testimonio. |
 | Formato | .mp4, 1-3 min, orientación promocional según Anexo C |
 
-# **Conclusiones**
+La copia privada se conserva como referencia y la captura ilustra el recorrido de demostración. GitHub Pages publicó la actualización de la landing el 02/12/2026. El 03/12/2026 se verificó que la página pública respondía con HTTP 200 y contenía el reproductor incrustado. Registro de publicación: https://github.com/Morocoders-Arq-9056/votochain-web-landing/actions/runs/47003398536.
+
+# **Conclusiones y recomendaciones**
 
 **TP**
 
@@ -5930,7 +6455,7 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 
 2.- Coherencia arquitectónica y trazabilidad: Se alinearon los requisitos funcionales con los componentes del sistema, manteniendo la separación de responsabilidades y las decisiones de seguridad, privacidad y verificabilidad definidas en la arquitectura estratégica.
 
-3.- Experiencia de usuario estructurada (UX/UI): Se desarrollaron wireframes y mockups para las interfaces web y móviles, aplicando guías de estilo y una arquitectura de información orientada a facilitar la interacción de administradores y votantes.
+3.- Experiencia de usuario estructurada (UX/UI): Se desarrollaron wireframes y mock-ups para las interfaces web, con adaptaciones responsivas para pantallas móviles. No se desarrolló una aplicación móvil nativa.
 
 4.- Flujos funcionales y avance de implementación: Los Wireflow Diagrams y User Flow Diagrams permitieron representar los recorridos e interacciones del sistema. Asimismo, se implementó la Landing Page responsiva, estableciendo una base para el desarrollo posterior de la aplicación.
 
@@ -5944,15 +6469,60 @@ El Video About-the-Product presenta VotoChain a los usuarios de las aplicaciones
 
 4.- Validación con usuarios y oportunidades de mejora: Las entrevistas de validación aportan observaciones sobre los flujos de registro, verificación y acceso, y permiten contrastar la experiencia propuesta con las necesidades identificadas. La evidencia reunida constituye una base para priorizar ajustes de usabilidad y continuar la evaluación de los prototipos.
 
-5.- Alcance de las evidencias del entregable: El informe integra diseño, configuración, implementación y validación en una trazabilidad común. Para cerrar la revisión del producto, deben completarse las evidencias aún no incorporadas en las secciones de despliegue, colaboración del sprint, evaluación heurística y video About-the-Product; por tanto, esas actividades no se presentan como resultados concluidos.
+5.- Alcance de las evidencias del entregable: Se registraron pruebas BDD, la publicación de la landing y los videos del prototipo, About-the-Product y About-the-Team. El informe no acredita el despliegue integrado de la app y la API ni la confirmación del ledger en Amoy.
+
+### Contraste con el problema y las hipótesis Lean UX
+
+El problema de partida fue verificar cuórum e identidad, reducir impugnaciones y permitir participar a quienes no asisten presencialmente. La línea base ofrece diseño navegable y componentes para parte de ese problema. Las entrevistas de validación muestran que los participantes comprendieron la propuesta y el acceso, pero detectaron dificultades con la visibilidad de la vigencia del OTP, los intentos restantes y la diferencia entre verificar el correo y ser elegible para votar. Ese resultado orienta ajustes de UX; no mide impacto en una asamblea real.
+
+| Hipótesis | Criterio original | Resultado al corte |
+|---|---|---|
+| H1 · Confianza en la identidad | ≥80 % percibe mayor confianza que con el método anterior. | Se recogieron percepciones favorables del acceso y OTP; no se midió confianza en biometría mediante encuesta postasamblea. |
+| H2 · Menos impugnaciones | Reducción ≥50 % respecto del histórico manual. | El diseño y el código prevén evidencia de voto; no hay datos de una asamblea piloto ni comparación de reclamos. |
+| H3 · Mayor participación remota | Pasar de un cuórum histórico aproximado de 45 % a más de 65 %. | No se efectuó una medición de cuórum en piloto. La navegación web no demuestra aumento de participación. |
+| H4 · Adopción por directivas | ≥70 % configura una asamblea sin soporte adicional. | El prototipo representa la configuración, pero no se registraron pruebas de esa tarea con el segmento de directivas. |
+
+Los supuestos sobre acceso a cámara e internet, disposición a compartir datos bajo consentimiento, posibilidad de cogestión, reglas internas, costos y latencia tampoco quedan confirmados por las capturas o las pruebas automatizadas.
+
+### Papel de las tecnologías emergentes
+
+- **Polygon y EIP-712:** el contrato versionado — https://github.com/Morocoders-Arq-9056/votochain-api-backend/blob/b7d625b/contracts/contracts/VotoChainLedger.sol incorpora firma de datos de voto estructurados y registro de compromisos. EIP-712 vincula el mensaje al dominio del contrato y la cadena; no verifica identidad ni elegibilidad por sí solo. Polygon Amoy permite comprobar la entrega y el recibo en una red de pruebas, pero la configuración versionada no prueba que se haya ejecutado una transacción. Antes de un piloto se debe revisar la posibilidad de vincular una dirección con un voto revelado.
+- **Verificación biométrica:** el cambio de integración — https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/e5238c4 incorpora adaptadores para OCR documental y comparación facial. El OTP solo acredita acceso al canal de correo; no reemplaza la verificación de identidad. La precisión, la accesibilidad del flujo, el consentimiento y el tratamiento de datos deben validarse en un entorno controlado.
+
+### Recomendaciones para el Roadmap
+
+1. Cerrar primero la integración de ingreso, OTP, sesión y activación de comunidad en staging; documentar los casos de aceptación y el video de navegación.
+2. Validar el flujo de votación y su recibo en una red de pruebas, midiendo latencia, costo y fallos de entrega; revisar el diseño de privacidad antes de incorporar datos reales.
+3. Reclutar directivas y propietarios para un piloto consentido. Registrar una línea base de asambleas manuales y medir los cuatro criterios Lean UX sin extrapolar resultados de prototipo.
+
+### Video About-the-Team
+
+El Video About-the-Team presenta al equipo de VotoChain y sus aportes al proyecto. Se encuentra disponible en las siguientes versiones:
+
+![Captura de la portada del video About-the-Team de VotoChain](assets/about-the-team-captura.jpg)
+
+**Figura.** Portada del Video About-the-Team.
+
+| Versión | URL |
+|---|---|
+| Microsoft Stream| https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231c540_upc_edu_pe/IQDPR1LA5ATNRJTx_vO9VrzkAa7AsV7-kWixnLhWLFm-wfI?e=MFPDc7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D |
+| YouTube | https://youtu.be/F09OjlvHHDc |
+
+**TF**
+
+1. El Sprint 2 amplió el alcance del producto con gestión de membresías, propuestas y permisos. El código incorporó adaptadores HTTP para esos flujos y ajustes en la verificación de correo y el comprobante de voto.
+2. Las entrevistas con propietarios identificaron fricciones concretas en el acceso. Los cambios de frontend añadieron un temporizador visible para el reenvío y mejoraron el ingreso del OTP. La elegibilidad para votar también se consulta desde el padrón.
+3. Las pruebas de Vitest aprobaron 42 casos del frontend y 6 del backend. Los resultados respaldan las reglas locales y los contratos probados mediante respuestas simuladas. La landing pública incorporó el video About-the-Product en la sección de recursos.
 
 # **Anexos**
 
 ## Anexo A – Videos de Exposiciones
 | Entrega | Título | URL | Duración | Integrantes |
 |---|---|---|---|---|
-| TB1 | Sustentación TB1 – VotoChain | Pendiente TF | Pendiente TF | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
-| TF | Sustentación TF – VotoChain (presentación a cámara + demo en herramienta/YouTube) | Pendiente TF | Pendiente TF | Equipo completo |
+| TB1 | Sustentación TB1 – VotoChain | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310914_upc_edu_pe/IQDKKeLJl74xRItfopVy7RnYAVfZyr0b4REwYW6_xpaZpnA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LLaTnm | 15 minutos | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
+| TP1 | Sustentación de entrega parcial – VotoChain |https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310914_upc_edu_pe/IQC7AP4OjZu8RZd3OddaimVOAR-cGQr1grQCzI63r1Lv50s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=NOhYbN | 15:43 minutos | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
+| TB2 | Sustentación TB2 – VotoChain | No se realizo | No hubo | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
+| TF1 | Sustentación final – VotoChain | No consta enlace | No registrada | Aliaga, Bueno, Paredes, Ríos, Rodríguez |
 
 Nomenclatura exigida: `TF_1ASI0728_202620_TF`, `TF_1ASI0728_202620_KEYNOTE`, `TF_1ASI0728_202620_PERFORMANCE`, `TF_1ASI0728_202620_VIDEO`.
 
@@ -5969,7 +6539,7 @@ Nomenclatura exigida: `TF_1ASI0728_202620_TF`, `TF_1ASI0728_202620_KEYNOTE`, `TF
 
 https://youtu.be/T7yzk-yKodk
 
-# **Referencias**
+# **Bibliografía**
 
 | Referencia | Uso en el informe |
 |---|---|

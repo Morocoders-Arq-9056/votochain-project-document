@@ -6234,36 +6234,75 @@ La tabla reúne los métodos, parámetros y códigos HTTP declarados en los cont
 
 #### **7.2.2.7. Software Deployment Evidence for Sprint Review.**
 
+Durante el Sprint 2 se documentó la publicación del frontend en **Vercel** y de la landing en **GitHub Pages**. Las capturas distinguen la preparación, la confirmación de la plataforma y las verificaciones que aún no quedan acreditadas.
+
+##### Frontend — Vercel
+
+![Vercel: paso 1 del despliegue del frontend](assets/sprint-02-deploy-vercel-1.png)
+
+**Figura 7.2.2.7-1.** Vista inicial del espacio de Vercel. Los proyectos visibles son ajenos a VotoChain; la captura solo establece el punto de partida.
+
+![Vercel: paso 2 del despliegue del frontend](assets/sprint-02-deploy-vercel-2.png)
+
+**Figura 7.2.2.7-2.** Menú **Create New → Project**, desde el que se inicia la creación.
+
+![Vercel: paso 3 del despliegue del frontend](assets/sprint-02-deploy-vercel-3.png)
+
+**Figura 7.2.2.7-3.** Pantalla **New Project** mientras carga la lista para importar desde Git.
+
+![Vercel: paso 4 del despliegue del frontend](assets/sprint-02-deploy-vercel-4.png)
+
+**Figura 7.2.2.7-4.** Repositorios disponibles para importar. La presencia de la API en la lista no acredita su despliegue.
+
+![Vercel: paso 5 del despliegue del frontend](assets/sprint-02-deploy-vercel-5.png)
+
+**Figura 7.2.2.7-5.** Configuración del frontend desde `develop`, raíz `./` y preset **Next.js**. Los valores de las variables y ajustes de compilación no son visibles.
+
+![Vercel: paso 6 del despliegue del frontend](assets/sprint-02-deploy-vercel-6.png)
+
+**Figura 7.2.2.7-6.** Vercel muestra **Deployed to Production** en 49 segundos y una vista previa del inicio de sesión. La captura no identifica la URL, el SHA ni la conexión con la API.
+
+##### Landing — GitHub Pages
+
+![Ejecución exitosa de GitHub Pages](assets/sprint-02-deploy-pages-latest.jpg)
+
+**Figura 7.2.2.7-7.** La ejecución #6 de GitHub Actions publicó con éxito la landing desde `main`, commit `7b55d4a`. Ejecución: https://github.com/Morocoders-Arq-9056/votochain-web-landing/actions/runs/47186279088. Sitio: https://morocoders-arq-9056.github.io/votochain-web-landing/.
+
+##### Web Services — alcance de la evidencia
+
+Las regresiones del backend se integraron en `main` (`c2545fb`); ese merge no acredita una publicación. Las evidencias no muestran una URL pública de la API o Swagger ni una prueba de integración frontend–API en producción. Vercel muestra que el repositorio se importó desde `develop`; no se atribuye esa publicación a `574760e` de `develop-2`.
+
 #### **7.2.2.8. Team Collaboration Insights during Sprint.**
 
-Se revisó la actividad registrada en GitHub para el periodo del Sprint 2, del **16/11/2026 al 03/12/2026** (hora de Lima). El historial de cada producto permite identificar la rama, la fecha y la cuenta autora del cambio. Para el informe, GitHub Pulse complementa el historial con los pull requests integrados. Se distinguen los aportes de implementación de los aportes de documentación e integración.
+Se revisaron las ramas remotas y los cambios del 16/11 al 03/12/2026 (hora de Lima). Los historiales acreditan aportes versionados y GitHub Pulse muestra la actividad de integración; sus recuentos no miden el esfuerzo individual.
 
-| Autor registrado | Repositorio y rama de referencia | Aporte documentado | Evidencia |
-|---|---|---|---|
-| Héctor Ríos (`Khafna09`) | Landing · `main` | Incorporó el reproductor y el enlace de YouTube del About-the-Product en Recursos. | `db13ae3` — 02/12/2026 |
-| Ethan Aliaga (`MatFragg`) | Frontend · `develop` | Incorporó pantallas y adaptadores HTTP para padrón, propuestas y permisos, además de ajustes en acceso, OTP, examen documental y recibo. | `ac330f0` — 03/12/2026 |
-| Ethan Aliaga (`MatFragg`) | Backend · `main` | Ajustó los esquemas OpenAPI y el arranque de la API; corrigió la lectura del contrato y añadió pruebas del ABI. | `cc03987` — 03/12/2026 |
-| Mathias Bueno (`MathiasBueno`) | Informe · `feature/bueno` → `develop` | Incorporó la planificación, el backlog y la captura del tablero del Sprint 2. | `1627a3c` · PR #22 — 03/12/2026 |
-| Sebastián Rodríguez (`Shiftinnnnn` en la vista de GitHub) | Informe · `feature/rodriguez` → `develop` | Documentó la evidencia de desarrollo, pruebas y servicios del Sprint 2; añadió el sustento documental de la publicación de la landing y las conclusiones del TF. | `4f6b984`, `4a96d75` · PR #23 y #24 — 03/12/2026 |
-| Héctor Ríos (`Khafna09`) | Informe · `feat/rios` | Integró el trabajo de Sprint 2 procedente de `develop`, manteniendo las correcciones del TB2 y sus evidencias en Sprint 1. | `e1ae20a` — 03/12/2026 |
+| Integrante | Repositorio y rama | Aporte y evidencia |
+|---|---|---|
+| Ethan Aliaga Aguirre (`MatFragg`) | Frontend · `develop`, `develop-2`; backend · `main` | Incorporó vistas y adaptadores de padrón, propuestas y permisos (`ac330f0`); añadió cambios en cuenta, usuarios y solicitudes de membresía (`574760e`, solo en `develop-2` al corte). En el backend ajustó OpenAPI, el arranque y la lectura del contrato (`cc03987`). El proceso en su espacio de Vercel consta en 7.2.2.7. |
+| Sebastián Rodríguez Macedo | Backend · `test/main-backend-regressions` → `main`; informe · `feature/rodriguez` → `develop` | Añadió regresiones a la API (`8b8c83b`, PR #2, merge `c2545fb`). Documentó avances, servicios, conclusiones y pruebas del Sprint 2 (PR #23–#25). |
+| Mathias Bueno Perales | Informe · `feature/bueno` → `develop` | Incorporó planificación y backlog (PR #22), Student Outcome (PR #26), enlaces de exposición (PR #27) y evidencias de ejecución (PR #28). |
+| Héctor Ríos Pacheco | Landing · `main`; informe · `develop` | Incorporó los videos de la landing y actualizó el About-the-Product con el testimonio (`db13ae3`, `9ebbc48`, `7b55d4a`). Integró los aportes del equipo, documentó colaboración y n8n hipotético, y registró los videos del equipo, producto y prototipo. |
+| Fabrizio Paredes Santos (`psfa29`) | Informe · Student Outcome de TF1; backend · `develop` para el antecedente | El Student Outcome registra su participación en las correcciones de mejora continua y la sustentación de pruebas del Sprint 2 (7.2.2.4). No se identificó un commit nuevo de esa cuenta en las ramas remotas revisadas para el Sprint 2. El aporte BDD verificable (`ca55bc3`, PR #1) corresponde al Sprint 1. |
 
-![GitHub: historial de la landing con el commit db13ae3 del 02/12/2026](assets/sprint-02-colaboracion-landing.jpg)
+![Landing en main: incorporación de los videos y actualización del About-the-Product](assets/sprint-02-colaboracion-landing.jpg)
 
-**Figura 7.2.2.8-1.** Historial de la landing en `main`: el commit del Sprint 2 muestra la incorporación del About-the-Product. Fuente: https://github.com/Morocoders-Arq-9056/votochain-web-landing/commit/db13ae3
+**Figura 7.2.2.8-1.** Landing en main: incorporación de los videos y actualización del About-the-Product. Fuente: https://github.com/Morocoders-Arq-9056/votochain-web-landing/commits/main/?since=2026-11-16&until=2026-12-03
 
-![GitHub: historial del frontend con el commit ac330f0 del 03/12/2026](assets/sprint-02-colaboracion-frontend.jpg)
+![Frontend en develop-2: incremento 574760e; develop y main permanecen en ac330f0](assets/sprint-02-colaboracion-frontend.jpg)
 
-**Figura 7.2.2.8-2.** Historial del frontend en `develop`, filtrado al Sprint 2: commit `ac330f0` del 03/12/2026. Fuente: https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commit/ac330f0
+**Figura 7.2.2.8-2.** Frontend en develop-2: incremento 574760e; develop y main permanecen en ac330f0. Fuente: https://github.com/Morocoders-Arq-9056/votochain-web-frontend/commits/develop-2/?since=2026-11-16&until=2026-12-03
 
-![GitHub: historial del backend con el commit cc03987 del 03/12/2026](assets/sprint-02-colaboracion-backend.jpg)
+![Backend en main: ajuste de la API y merge del PR #2 de regresiones](assets/sprint-02-colaboracion-backend.jpg)
 
-**Figura 7.2.2.8-3.** Historial del backend en `main`: se identifica el commit de ajustes del 03/12. Fuente: https://github.com/Morocoders-Arq-9056/votochain-api-backend/commit/cc03987
+**Figura 7.2.2.8-3.** Backend en main: ajuste de la API y merge del PR #2 de regresiones. Fuente: https://github.com/Morocoders-Arq-9056/votochain-api-backend/commits/main/?since=2026-11-16&until=2026-12-03
 
-![Comparación de GitHub con siete commits del informe del 03/12/2026](assets/sprint-02-colaboracion-informe.jpg)
+![Historial de develop del informe hasta el merge del PR #28](assets/sprint-02-colaboracion-informe.jpg)
 
-**Figura 7.2.2.8-4.** Comparación entre `a5aa8b7` (base con las correcciones del TB2) y `e1ae20a` (integración del Sprint 2): siete commits del 03/12/2026 de tres colaboradores, incluidos los merges de los PR #22, #23 y #24. Fuente: https://github.com/Morocoders-Arq-9056/votochain-project-document/compare/a5aa8b7...e1ae20a
+**Figura 7.2.2.8-4.** Historial de develop del informe hasta el merge del PR #28. Fuente: https://github.com/Morocoders-Arq-9056/votochain-project-document/commits/develop/?since=2026-11-16&until=2026-12-03
 
-En los repositorios de producto, los historiales identifican los cambios publicados en las ramas de referencia. En documentación, los PR #22, #23 y #24 incorporaron la planificación y las evidencias a `develop`; el merge `e1ae20a` integró ese trabajo en `feat/rios` sin mezclar las evidencias de los dos sprints. Las capturas y los identificadores documentan la actividad versionada; no se usan como medida de esfuerzo individual.
+![GitHub Pulse del informe: siete PR integrados por dos personas en la ventana semanal mostrada](assets/sprint-02-colaboracion-pulse.jpg)
+
+**Figura 7.2.2.8-5.** GitHub Pulse del informe: siete PR integrados por dos personas en la ventana semanal mostrada. Fuente: https://github.com/Morocoders-Arq-9056/votochain-project-document/pulse
 
 ## **7.3. Validation Interviews.**
 
